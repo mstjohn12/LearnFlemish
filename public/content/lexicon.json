@@ -1,6 +1,6 @@
 {
  "_about": "Waregem dialect reference database. RULE: only forms a source attributes to Waregem go in 'dialect'. Generic West Flemish forms appear only in 'compare' fields. 'respelling' is our approximation for English speakers, derived from the source spelling, and is NOT native-verified. 'audio' lists recorded clips (files in /public/audio); empty = no authentic recording yet (the app then offers clearly-labelled synthetic speech or a family recording).",
- "version": 1,
+ "version": 2,
  "dialectId": "waregem",
  "features": {
   "aai": {
@@ -1522,6 +1522,4782 @@
    "asrHints": [
     "hij bedreigde mij met een stok",
     "hij verdreigde mij met een stok"
+   ]
+  },
+  {
+   "id": "noar",
+   "dialect": "noar",
+   "english": "to, towards",
+   "dutch": "naar",
+   "respelling": "NOAR",
+   "category": "core",
+   "pos": "particle",
+   "notes": "aa → oa, as in 'oasteblief'. Listed under 'naar' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "naar"
+   ]
+  },
+  {
+   "id": "ton",
+   "dialect": "ton",
+   "english": "then",
+   "dutch": "dan",
+   "respelling": "TON",
+   "category": "core",
+   "pos": "particle",
+   "notes": "Short and very common: 'ton' where standard Dutch says 'dan'. Listed under 'dan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "dan",
+    "ton"
+   ]
+  },
+  {
+   "id": "woar",
+   "dialect": "woar",
+   "english": "where; true",
+   "dutch": "waar",
+   "respelling": "WOAR",
+   "category": "core",
+   "pos": "particle",
+   "notes": "Same word covers 'where' and 'true' (''t es woar' = it's true). Listed under 'waar' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "waar"
+   ]
+  },
+  {
+   "id": "wig",
+   "dialect": "wig",
+   "english": "away",
+   "dutch": "weg",
+   "respelling": "WIG",
+   "category": "core",
+   "pos": "particle",
+   "notes": "e → i before g: 'wig' for 'weg'. Also in 'zet da wig' (put that away). Listed under 'weg' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "weg"
+   ]
+  },
+  {
+   "id": "nievers",
+   "dialect": "nievers",
+   "english": "nowhere",
+   "dutch": "nergens",
+   "respelling": "NEE-vurs",
+   "category": "core",
+   "pos": "particle",
+   "notes": "Also listed as 'nievrans nie'. Listed under 'nergens' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "nievranst nie",
+     "note": "listed alongside"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "nergens",
+    "nievers"
+   ]
+  },
+  {
+   "id": "noeit",
+   "dialect": "noeit",
+   "english": "never",
+   "dutch": "nooit",
+   "respelling": "NOO-eet",
+   "category": "core",
+   "pos": "particle",
+   "notes": "Pair: 'noeit / oeit' = nooit / ooit (never / ever). 'Noeit vanzeleev'n!' = never in my life! Listed under 'nooit / ooit' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "oeit",
+     "note": "= ooit (ever)"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "nooit"
+   ]
+  },
+  {
+   "id": "dikkels",
+   "dialect": "dikkels",
+   "english": "often",
+   "dutch": "dikwijls",
+   "respelling": "DIK-kuls",
+   "category": "core",
+   "pos": "particle",
+   "notes": "Listed under 'dikwijls' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "dikwijls",
+    "dikkels"
+   ]
+  },
+  {
+   "id": "somwiln",
+   "dialect": "somwil'n",
+   "english": "sometimes",
+   "dutch": "soms",
+   "respelling": "SOM-wil-n",
+   "category": "core",
+   "pos": "particle",
+   "notes": "Three forms are listed for 'soms'. Listed under 'soms' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "sommigste keeërn",
+     "note": "'some times'"
+    },
+    {
+     "form": "nui en ton",
+     "note": "'now and then'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "soms",
+    "somwijlen"
+   ]
+  },
+  {
+   "id": "ieeest",
+   "dialect": "ieeëst",
+   "english": "first",
+   "dutch": "eerst",
+   "respelling": "EE-uhst",
+   "category": "core",
+   "pos": "particle",
+   "notes": "ee breaks into 'ieë'. Also in 'van d'n ieest'n of' = from the very start. Listed under 'eerst' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "eerst"
+   ]
+  },
+  {
+   "id": "seffns",
+   "dialect": "seff'ns",
+   "english": "in a minute, straight away",
+   "dutch": "straks",
+   "respelling": "SEF-ns",
+   "category": "core",
+   "pos": "particle",
+   "notes": "From older Dutch 'terstond'; very Flemish. Listed with two other forms. Listed under 'straks' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "seffies",
+     "note": "also listed"
+    },
+    {
+     "form": "been' e letse",
+     "note": "also listed ('in a little while')"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "straks",
+    "seffens"
+   ]
+  },
+  {
+   "id": "allichte",
+   "dialect": "allichte",
+   "english": "soon, before long",
+   "dutch": "binnenkort",
+   "respelling": "ah-LICH-tuh",
+   "category": "core",
+   "pos": "particle",
+   "notes": "'Ch' is the throaty Dutch g/ch sound. Listed under 'straks, binnenkort' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "binnenkort"
+   ]
+  },
+  {
+   "id": "tieluk",
+   "dialect": "tieluk",
+   "english": "early",
+   "dutch": "vroeg",
+   "respelling": "TEE-luk",
+   "category": "core",
+   "pos": "adjective",
+   "notes": "Related to standard 'tijdig'. Listed under 'vroeg' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "vroeg",
+    "tijdelijk"
+   ]
+  },
+  {
+   "id": "enouft",
+   "dialect": "enouft",
+   "english": "enough",
+   "dutch": "genoeg",
+   "respelling": "uh-NOOFT",
+   "category": "core",
+   "pos": "particle",
+   "notes": "The g- has disappeared entirely. Listed under 'genoeg' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "genoeg"
+   ]
+  },
+  {
+   "id": "olleman",
+   "dialect": "olleman",
+   "english": "everybody",
+   "dutch": "iedereen",
+   "respelling": "OL-luh-man",
+   "category": "core",
+   "pos": "pronoun",
+   "notes": "Literally 'all-man'. Listed under 'iedereen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "elk'ndieën",
+     "note": "also listed ('each one')"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "iedereen",
+    "alleman"
+   ]
+  },
+  {
+   "id": "oltuupe",
+   "dialect": "oltuupe",
+   "english": "all together",
+   "dutch": "alles samen",
+   "respelling": "ol-TUU-puh",
+   "category": "core",
+   "pos": "particle",
+   "notes": "Listed as 'oltegoare, oltuuëpe' for 'allemaal samen' too. Listed under 'alles tesamen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "oltuuëpe",
+     "note": "listed under 'allemaal samen'"
+    },
+    {
+     "form": "oltegoare",
+     "note": "listed under 'allemaal samen'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "alles tesamen",
+    "allemaal samen"
+   ]
+  },
+  {
+   "id": "klieene",
+   "dialect": "klieëne",
+   "english": "small",
+   "dutch": "klein",
+   "respelling": "KLEE-uh-nuh",
+   "category": "core",
+   "pos": "adjective",
+   "notes": "ei → ieë: the 'breaking' vowel again. Listed under 'klein' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "klein",
+    "kleine"
+   ]
+  },
+  {
+   "id": "lank",
+   "dialect": "lank",
+   "english": "long",
+   "dutch": "lang",
+   "respelling": "LANK",
+   "category": "core",
+   "pos": "adjective",
+   "notes": "Final -ng becomes -nk. Listed under 'lang' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "lang"
+   ]
+  },
+  {
+   "id": "nief",
+   "dialect": "nief / nieve",
+   "english": "new",
+   "dutch": "nieuw / nieuwe",
+   "respelling": "NEEF / NEE-vuh",
+   "category": "core",
+   "pos": "adjective",
+   "notes": "'Nief' for masculine/neuter, 'nieve' for feminine words. Listed under 'nieuw (e)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "nieuw",
+    "nieuwe"
+   ]
+  },
+  {
+   "id": "voil",
+   "dialect": "voil",
+   "english": "dirty",
+   "dutch": "vuil",
+   "respelling": "VOYL",
+   "category": "core",
+   "pos": "adjective",
+   "notes": "ui → oi, as in 'ooys' (huis). Listed under 'vuil' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "vuil"
+   ]
+  },
+  {
+   "id": "drooe",
+   "dialect": "drooë",
+   "english": "dry",
+   "dutch": "droog",
+   "respelling": "DROH-uh",
+   "category": "core",
+   "pos": "adjective",
+   "notes": "Final g drops; long oo breaks. 'Poerdroëge' = bone dry. Listed under 'droog' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "g-h"
+   ],
+   "asrHints": [
+    "droog"
+   ]
+  },
+  {
+   "id": "kwoad",
+   "dialect": "kwoad",
+   "english": "angry",
+   "dutch": "kwaad",
+   "respelling": "KWOAT",
+   "category": "core",
+   "pos": "adjective",
+   "notes": "'Ie es vlamm'nde kwoad' = he's boiling with rage. Listed under 'kwaad' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "kwaad"
+   ]
+  },
+  {
+   "id": "moorn",
+   "dialect": "moor'n",
+   "english": "tomorrow",
+   "dutch": "morgen",
+   "respelling": "MOAR-n",
+   "category": "time",
+   "pos": "particle",
+   "notes": "The g vanishes in the middle: moor'n. Listed under 'morgen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en",
+    "g-h"
+   ],
+   "asrHints": [
+    "morgen"
+   ]
+  },
+  {
+   "id": "ruize",
+   "dialect": "ruize",
+   "english": "a quarrel",
+   "dutch": "ruzie",
+   "respelling": "ROY-zuh",
+   "category": "core",
+   "pos": "noun",
+   "notes": "'Er is daar ruzie' = 't zit doar skeeuf. Listed under 'ruzie' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "ruzie"
+   ]
+  },
+  {
+   "id": "gezontie",
+   "dialect": "gezontie",
+   "english": "health",
+   "dutch": "gezondheid",
+   "respelling": "huh-zon-TEE",
+   "category": "core",
+   "pos": "noun",
+   "notes": "Listed for the noun 'gezondheid'. For 'cheers' see 'ip de gezontiet'. Listed under 'gezondheid' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "gezondheid"
+   ]
+  },
+  {
+   "id": "kloitn",
+   "dialect": "kloitn",
+   "english": "money (slang)",
+   "dutch": "geld",
+   "respelling": "KLOYT-n",
+   "category": "core",
+   "pos": "noun",
+   "notes": "Informal – literally 'clods'. Three slang words are listed. Listed under 'geld' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "sijnzn",
+     "note": "also listed"
+    },
+    {
+     "form": "pings",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "geld",
+    "kluiten"
+   ]
+  },
+  {
+   "id": "wirk",
+   "dialect": "wirk",
+   "english": "work",
+   "dutch": "werk",
+   "respelling": "WIRK",
+   "category": "daily",
+   "pos": "noun",
+   "notes": "e → i before r, as in 'marjalankwirk'. Listed under 'werk' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "werk"
+   ]
+  },
+  {
+   "id": "voadre",
+   "dialect": "voadre",
+   "english": "father",
+   "dutch": "vader",
+   "respelling": "VOA-druh",
+   "category": "family",
+   "pos": "noun",
+   "notes": "Pairs with 'grooëfoadre' (grandfather). Listed under 'vader' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "vader"
+   ]
+  },
+  {
+   "id": "zustre",
+   "dialect": "zustre",
+   "english": "sister",
+   "dutch": "zus",
+   "respelling": "ZUS-truh",
+   "category": "family",
+   "pos": "noun",
+   "notes": "Like 'broere', the word keeps an extra ending. Listed under 'zus' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "zus",
+    "zuster"
+   ]
+  },
+  {
+   "id": "ond",
+   "dialect": "ond",
+   "english": "dog",
+   "dutch": "hond",
+   "respelling": "ONT",
+   "category": "core",
+   "pos": "noun",
+   "notes": "Initial h dropped. Listed under 'hond' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "hond"
+   ]
+  },
+  {
+   "id": "katte",
+   "dialect": "katte",
+   "english": "cat",
+   "dutch": "kat",
+   "respelling": "KAT-tuh",
+   "category": "core",
+   "pos": "noun",
+   "notes": "'De katte krauwt' = the cat is scratching. Listed under 'kat' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "kat",
+    "katte"
+   ]
+  },
+  {
+   "id": "veeloo",
+   "dialect": "veeloo",
+   "english": "bike",
+   "dutch": "fiets",
+   "respelling": "VAY-loh",
+   "category": "core",
+   "pos": "noun",
+   "notes": "From French 'vélo'. Plural 'veeloots'. Listed under 'fiets, fietsen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "fiets",
+    "velo"
+   ]
+  },
+  {
+   "id": "ootoo",
+   "dialect": "ootoo",
+   "english": "car",
+   "dutch": "auto",
+   "respelling": "OH-toh",
+   "category": "core",
+   "pos": "noun",
+   "notes": "Plural 'ootoots'. Listed under 'auto, auto's' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "auto"
+   ]
+  },
+  {
+   "id": "stroate",
+   "dialect": "stroate",
+   "english": "street",
+   "dutch": "straat",
+   "respelling": "STROA-tuh",
+   "category": "core",
+   "pos": "noun",
+   "notes": "Listed under 'straat' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "straat"
+   ]
+  },
+  {
+   "id": "zoone",
+   "dialect": "zoone",
+   "english": "sun",
+   "dutch": "zon",
+   "respelling": "ZOH-nuh",
+   "category": "weather",
+   "pos": "noun",
+   "notes": "Listed under 'zon' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "zon"
+   ]
+  },
+  {
+   "id": "weend",
+   "dialect": "weend",
+   "english": "wind",
+   "dutch": "wind",
+   "respelling": "WAYNT",
+   "category": "weather",
+   "pos": "noun",
+   "notes": "Short i → ee, as in 'keend' (kind). Listed under 'wind' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "wind"
+   ]
+  },
+  {
+   "id": "woatre",
+   "dialect": "woatre",
+   "english": "water",
+   "dutch": "water",
+   "respelling": "WOA-truh",
+   "category": "core",
+   "pos": "noun",
+   "notes": "Seen already in ''t giet woatre'. Listed under 'water' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "water"
+   ]
+  },
+  {
+   "id": "dust",
+   "dialect": "dust",
+   "english": "thirst",
+   "dutch": "dorst",
+   "respelling": "DUST",
+   "category": "core",
+   "pos": "noun",
+   "notes": "'Skeele van d'n dust zijn' = to be parched. Listed under 'dorst' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "dorst"
+   ]
+  },
+  {
+   "id": "ouwre",
+   "dialect": "ouw're",
+   "english": "hunger",
+   "dutch": "honger",
+   "respelling": "OW-ruh",
+   "category": "core",
+   "pos": "noun",
+   "notes": "Both h and g vanish. ''k ben skeel van d'n ouwre' = I'm starving. Listed under 'honger' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "g-h"
+   ],
+   "asrHints": [
+    "honger"
+   ]
+  },
+  {
+   "id": "ooege",
+   "dialect": "ooëge",
+   "english": "eye",
+   "dutch": "oog",
+   "respelling": "OH-uh-huh",
+   "category": "core",
+   "pos": "noun",
+   "notes": "Plural ooë'n. Listed under 'oog' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "ooë",
+     "note": "short form also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "g-h"
+   ],
+   "asrHints": [
+    "oog"
+   ]
+  },
+  {
+   "id": "tofle",
+   "dialect": "tofle",
+   "english": "table",
+   "dutch": "tafel",
+   "respelling": "TOF-luh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Two spellings listed. Listed under 'tafel' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "toafle",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "tafel"
+   ]
+  },
+  {
+   "id": "gloas",
+   "dialect": "gloas",
+   "english": "glass",
+   "dutch": "glas",
+   "respelling": "GLOAS",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Listed under 'glas' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "glas"
+   ]
+  },
+  {
+   "id": "vier",
+   "dialect": "vier",
+   "english": "fire",
+   "dutch": "vuur",
+   "respelling": "VEER",
+   "category": "home",
+   "pos": "noun",
+   "notes": "'''t Vier vuinst noo' = the fire is still smouldering. Listed under 'vuur' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "vuur"
+   ]
+  },
+  {
+   "id": "klappn",
+   "dialect": "klapp'n",
+   "english": "to talk, to chat",
+   "dutch": "praten / spreken",
+   "respelling": "KLAP-n",
+   "category": "core",
+   "pos": "verb",
+   "notes": "The everyday Flemish word for talking. 'Da 's klapp'n zie!' = now you're talking! Listed under 'spreken / praten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "praten",
+    "klappen"
+   ]
+  },
+  {
+   "id": "slobn",
+   "dialect": "slob'n",
+   "english": "to sleep",
+   "dutch": "slapen",
+   "respelling": "SLOB-n",
+   "category": "daily",
+   "pos": "verb",
+   "notes": "Long aa → short o here. Listed under 'slapen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "slapen"
+   ]
+  },
+  {
+   "id": "stoan",
+   "dialect": "stoan",
+   "english": "to stand",
+   "dutch": "staan",
+   "respelling": "STOAN",
+   "category": "core",
+   "pos": "verb",
+   "notes": "Listed under 'staan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "staan"
+   ]
+  },
+  {
+   "id": "tertn",
+   "dialect": "tert'n",
+   "english": "to walk, to step",
+   "dutch": "stappen / lopen / wandelen",
+   "respelling": "TERT-n",
+   "category": "daily",
+   "pos": "verb",
+   "notes": "One verb covers walking, stepping and strolling; also pedalling ('tert'n ip de veloo'). Listed under 'stappen, lopen, wandelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "stappen",
+    "lopen",
+    "wandelen"
+   ]
+  },
+  {
+   "id": "lutten",
+   "dialect": "lutten",
+   "english": "to drink",
+   "dutch": "drinken",
+   "respelling": "LUT-tun",
+   "category": "core",
+   "pos": "verb",
+   "notes": "Compare 'kaffielutte' (a big coffee drinker). Listed under 'drinken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "drinken"
+   ]
+  },
+  {
+   "id": "vroan",
+   "dialect": "vroa'n",
+   "english": "to ask",
+   "dutch": "vragen",
+   "respelling": "VROA-un",
+   "category": "core",
+   "pos": "verb",
+   "notes": "Past tense: ''k vrouwve' (I asked). Listed under 'vragen / ik vroeg' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'k vrouwve",
+     "note": "past tense 'I asked'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "g-h"
+   ],
+   "asrHints": [
+    "vragen"
+   ]
+  },
+  {
+   "id": "peizn",
+   "dialect": "peizn",
+   "english": "to think",
+   "dutch": "denken",
+   "respelling": "PAYZ-n",
+   "category": "core",
+   "pos": "verb",
+   "notes": "Also 'bepeizn' (to think something over). ''k peideg' één m'n eign' = I thought to myself. Listed under '(be)denken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "bepeizn",
+     "note": "'bedenken'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "denken",
+    "peinzen"
+   ]
+  },
+  {
+   "id": "geevn",
+   "dialect": "geevn",
+   "english": "to give",
+   "dutch": "geven",
+   "respelling": "HAY-vn",
+   "category": "core",
+   "pos": "verb",
+   "notes": "Past: goof, egoovn (gave, given). Listed under 'geven, gaf, gegeven' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "goof",
+     "note": "past 'gaf'"
+    },
+    {
+     "form": "egoovn",
+     "note": "participle 'gegeven'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "geven"
+   ]
+  },
+  {
+   "id": "dokn",
+   "dialect": "dokn",
+   "english": "to pay up",
+   "dutch": "betalen",
+   "respelling": "DOAK-n",
+   "category": "core",
+   "pos": "verb",
+   "notes": "Informal. Three verbs listed. Listed under 'betalen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "lammeren",
+     "note": "also listed"
+    },
+    {
+     "form": "neereteln",
+     "note": "also listed ('count it down')"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "betalen",
+    "dokken"
+   ]
+  },
+  {
+   "id": "heebben",
+   "dialect": "'k ee, g' eet, iej ee",
+   "english": "I have, you have, he has",
+   "dutch": "ik heb, jij hebt, hij heeft",
+   "respelling": "k-AY, hay-ET, ee-YAY",
+   "category": "core",
+   "pos": "verb",
+   "notes": "Full present tense listed: 'k ee, g' eet, iej ee, s' ee, 't ee, m' een, g' eet, z' een. The h of 'hebben' is gone completely. Listed under 'hebben (tegenw.tijd)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'k ee kik",
+     "note": "emphatic 'I do have'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "ik heb",
+    "jij hebt",
+    "hij heeft"
+   ]
+  },
+  {
+   "id": "ziezoog",
+   "dialect": "ik zie, ik zooëge, 'k ee gezien",
+   "english": "I see, I saw, I have seen",
+   "dutch": "ik zie, ik zag, ik heb gezien",
+   "respelling": "ik ZEE, ik ZOH-uh-huh, k-AY huh-ZEEN",
+   "category": "core",
+   "pos": "verb",
+   "notes": "Listed under 'Ik zie, ik zag, ik heb gezien' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "g-h"
+   ],
+   "asrHints": [
+    "ik zie",
+    "ik zag",
+    "ik heb gezien"
+   ]
+  },
+  {
+   "id": "thois",
+   "dialect": "'k komme zjuuste thois",
+   "english": "I've just got home",
+   "dutch": "ik kom net thuis",
+   "respelling": "k-KOM-muh ZHUU-stuh TOYS",
+   "category": "daily",
+   "pos": "sentence",
+   "notes": "''k' = ik, 'komme' = kom, 'zjuuste' = just (from French 'juste'), 'thois' = thuis. Listed under 'ik kom net thuis' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "french"
+   ],
+   "asrHints": [
+    "ik kom net thuis",
+    "ik kom juist thuis"
+   ]
+  },
+  {
+   "id": "vandierek",
+   "dialect": "'k komme van dierek",
+   "english": "I'm coming right away",
+   "dutch": "ik kom onmiddellijk",
+   "respelling": "k-KOM-muh van dee-REK",
+   "category": "core",
+   "pos": "sentence",
+   "notes": "'Van dierek' from French 'direct'. Listed under 'ik kom onmiddellijk' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "ik kom direct",
+    "ik kom van direct"
+   ]
+  },
+  {
+   "id": "zijjedrnoo",
+   "dialect": "zij je d'r noo?",
+   "english": "are you still there?",
+   "dutch": "ben je daar nog?",
+   "respelling": "ZAY yuh dur NOH",
+   "category": "core",
+   "pos": "sentence",
+   "notes": "'Zij je' = ben je; 'noo' = nog. Listed under 'ben je daar nog?' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "ben je daar nog",
+    "zij je daar nog"
+   ]
+  },
+  {
+   "id": "goajemee",
+   "dialect": "goaje mee mee mij?",
+   "english": "are you coming with me?",
+   "dutch": "ga je met me mee?",
+   "respelling": "HOA-yuh may may MAY",
+   "category": "core",
+   "pos": "sentence",
+   "notes": "'Mee' does double duty: 'with' and 'along'. Listed under 'ga je met me mee?' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "ga je mee met mij",
+    "ga je met mij mee"
+   ]
+  },
+  {
+   "id": "weetewa",
+   "dialect": "weete wa...",
+   "english": "you know what...",
+   "dutch": "weet je wat...",
+   "respelling": "WAY-tuh WAH",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "A conversation opener. Listed under 'weet je wat...' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "weet je wat",
+    "weet je wa"
+   ]
+  },
+  {
+   "id": "waskiltr",
+   "dialect": "wa skiltr an oi?",
+   "english": "what's the matter with you?",
+   "dutch": "wat scheelt er?",
+   "respelling": "wah SKILT-ur ahn OY",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "'Oi' = u/jou (you). Listed under 'wat scheelt er?' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "ooi"
+   ],
+   "asrHints": [
+    "wat scheelt er",
+    "wat scheelt er aan u"
+   ]
+  },
+  {
+   "id": "oestelde",
+   "dialect": "oe stelde't?",
+   "english": "how are you doing?",
+   "dutch": "hoe maakt u het?",
+   "respelling": "oo STEL-duht",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed for the polite 'hoe maakt u het'. 'Stellen' = to be doing (well or badly). Listed under 'hoe maakt u het' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "hoe stel je het",
+    "hoe maakt u het"
+   ]
+  },
+  {
+   "id": "stellegoe",
+   "dialect": "'k stell' het goe",
+   "english": "I'm doing well",
+   "dutch": "ik maak het goed",
+   "respelling": "k-STEL ut HOO",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "The natural answer to 'oe stelde't?'. Listed under 'ik maak het goed' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "ik stel het goed",
+    "ik maak het goed"
+   ]
+  },
+  {
+   "id": "oemeuglijk",
+   "dialect": "oe es 't meuglijk",
+   "english": "how is that possible!",
+   "dutch": "hoe is het mogelijk",
+   "respelling": "oo ess tuh MUH-luk",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "''Es' = is. Listed under 'hoe is het mogelijk' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "g-h"
+   ],
+   "asrHints": [
+    "hoe is het mogelijk"
+   ]
+  },
+  {
+   "id": "oeeettige",
+   "dialect": "oe eeëttige da oek weere?",
+   "english": "what was that called again?",
+   "dutch": "hoe heette dat ook weer?",
+   "respelling": "oo AY-uh-tuh-huh dah OOK WAY-ruh",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Very handy for a learner. Listed under 'hoe heette dat ook weer' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "ee-diph"
+   ],
+   "asrHints": [
+    "hoe heette dat ook weer"
+   ]
+  },
+  {
+   "id": "nienoynoo",
+   "dialect": "nieë noy noo nie",
+   "english": "no, not yet",
+   "dutch": "nee nu nog niet",
+   "respelling": "NEE-uh NOY NOH NEE",
+   "category": "core",
+   "pos": "sentence",
+   "notes": "'Noy' = nu, 'noo' = nog, 'nie' = niet. Listed under 'nee nu nog niet' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "nee nu nog niet"
+   ]
+  },
+  {
+   "id": "nuioofnoeit",
+   "dialect": "nui oof noeit",
+   "english": "now or never",
+   "dutch": "nu of nooit",
+   "respelling": "NOY oaf NOO-eet",
+   "category": "core",
+   "pos": "phrase",
+   "notes": "Listed under 'nu of nooit' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "nu of nooit"
+   ]
+  },
+  {
+   "id": "ontgoan",
+   "dialect": "'t es mij ontgoan",
+   "english": "I can't remember",
+   "dutch": "ik weet het niet meer",
+   "respelling": "tuss may ont-HOAN",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Literally 'it has escaped me'. Listed under 'ik weet het niet meer' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "het is mij ontgaan"
+   ]
+  },
+  {
+   "id": "ndoeniemer",
+   "dialect": "'k 'ndoe niemer mee",
+   "english": "I'm not joining in any more",
+   "dutch": "ik doe niet meer mee",
+   "respelling": "kun-DOO NEE-mur MAY",
+   "category": "core",
+   "pos": "sentence",
+   "notes": "Note the negative 'en/n' before the verb, typical of West Flemish negation: ''k 'n doe'. Listed under 'ik doe niet meer mee' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "ik doe niet meer mee"
+   ]
+  },
+  {
+   "id": "geenwoar",
+   "dialect": "'t 'n es geeën woar",
+   "english": "that's not true",
+   "dutch": "het is niet waar",
+   "respelling": "tuh-NESS HAY-un WOAR",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Double negation ''n … geeën' is normal here. Listed under 'het is niet waar' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'t 'n e gieën woar",
+     "note": "second listing"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph",
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "het is niet waar"
+   ]
+  },
+  {
+   "id": "juustazooe",
+   "dialect": "'t es juust azooë",
+   "english": "that's exactly how it is",
+   "dutch": "het is precies zo",
+   "respelling": "tuss ZHUUST ah-ZOH-uh",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed under 'het is precies zo' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "french"
+   ],
+   "asrHints": [
+    "het is juist zo",
+    "het is precies zo"
+   ]
+  },
+  {
+   "id": "vneigns",
+   "dialect": "v'neigns dadde",
+   "english": "yes, that's how it is",
+   "dutch": "ja, zo is 't",
+   "respelling": "VNAYNS DAD-duh",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "Listed with 'azoë' as an alternative. Listed under 'ja, zo is 't' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "azoë",
+     "note": "also listed ('just so')"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "ja zo is het"
+   ]
+  },
+  {
+   "id": "biechtewoar",
+   "dialect": "biechtewoar",
+   "english": "honestly! / it's the truth",
+   "dutch": "echt waar",
+   "respelling": "BEECH-tuh-woar",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "Literally 'confession-true'. Listed under 'echt waar' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "serieus da 't woar e",
+     "note": "also listed"
+    },
+    {
+     "form": "min ziele woar",
+     "note": "also listed ('my soul true')"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "echt waar",
+    "biechtwaar"
+   ]
+  },
+  {
+   "id": "inordre",
+   "dialect": "'t es in ordre",
+   "english": "it's fine, it's sorted",
+   "dutch": "het is in orde",
+   "respelling": "tuss in OR-druh",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed under ''t is in orde' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "het is in orde"
+   ]
+  },
+  {
+   "id": "oeveele",
+   "dialect": "oeveele moe j' en?",
+   "english": "how many do you need?",
+   "dutch": "hoeveel moet je hebben?",
+   "respelling": "oo-VAY-luh MOO yen",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Useful in the shop or at the table. Listed under 'hoeveel moet je hebben' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "hoeveel moet je hebben"
+   ]
+  },
+  {
+   "id": "oltijdazooe",
+   "dialect": "'t ee oltijd azooë eweest",
+   "english": "it's always been like that",
+   "dutch": "het is altijd zo geweest",
+   "respelling": "tay OL-tayt ah-ZOH-uh uh-WAYST",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Note 'ee' (heeft) used where standard Dutch has 'is'. Listed under 'het is altijd zo geweest' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai",
+    "oo-diph"
+   ],
+   "asrHints": [
+    "het is altijd zo geweest"
+   ]
+  },
+  {
+   "id": "trektier",
+   "dialect": "'t trekt ier",
+   "english": "there's a draught in here",
+   "dutch": "het tocht hier",
+   "respelling": "tuh TREKT EER",
+   "category": "home",
+   "pos": "sentence",
+   "notes": "Listed under 'het tocht hier' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "het trekt hier",
+    "het tocht hier"
+   ]
+  },
+  {
+   "id": "keenderspel",
+   "dialect": "dad es keenderspel",
+   "english": "that's child's play",
+   "dutch": "dat is een makkie",
+   "respelling": "DAD ess KAYN-dur-spel",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed under 'dat is een makkie' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "dat is kinderspel"
+   ]
+  },
+  {
+   "id": "alleetoe",
+   "dialect": "allee toe, gouw!",
+   "english": "come on!",
+   "dutch": "kom op!",
+   "respelling": "ah-LAY TOO, HOW",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "'Allee' (from French 'allez') is everywhere in Flanders. Listed under 'kom op!' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "allee toe",
+     "note": "listed under 'komaan zeg'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "french"
+   ],
+   "asrHints": [
+    "allee toe",
+    "allee"
+   ]
+  },
+  {
+   "id": "loatipdroai",
+   "dialect": "ge zijt loat' ip droai!",
+   "english": "you're out late!",
+   "dutch": "je bent laat op stap!",
+   "respelling": "huh zayt LOAT ip DROY",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "'Ip' = op. Listed under 'je bent laat op stap!' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "je bent laat op stap"
+   ]
+  },
+  {
+   "id": "missemij",
+   "dialect": "'k misse mij",
+   "english": "I said it wrong",
+   "dutch": "ik zeg het verkeerd",
+   "respelling": "k-MIS-suh MAY",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "A learner's best friend. Listed under 'Ik zeg het verkeerd' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "ik vergis mij",
+    "ik mis mij"
+   ]
+  },
+  {
+   "id": "geweune",
+   "dialect": "doe ne keeë geweune",
+   "english": "act normal for once",
+   "dutch": "doe eens gewoon",
+   "respelling": "DOO nuh KAY-uh huh-WUH-nuh",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "''Ne keeë' = eens (once). Listed under 'doe eens gewoon' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "doe eens gewoon"
+   ]
+  },
+  {
+   "id": "gieenroole",
+   "dialect": "dat 'n speel gieën roole",
+   "english": "that doesn't matter",
+   "dutch": "dat maakt niets uit",
+   "respelling": "dat un SPAYL HEE-un ROH-luh",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Literally 'that plays no role'. Listed under 'dat maakt niets uit' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "french"
+   ],
+   "asrHints": [
+    "dat speelt geen rol"
+   ]
+  },
+  {
+   "id": "gebrookn",
+   "dialect": "gieën'n droad an gebrookn",
+   "english": "nothing wrong, all good",
+   "dutch": "niets aan de hand",
+   "respelling": "HEE-un-n DROAT ahn huh-BROAK-n",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "Literally 'not a thread broken'. Listed under 'niets aan de hand' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "geen draad aan gebroken"
+   ]
+  },
+  {
+   "id": "akkooerd",
+   "dialect": "me zijn 't akkooërd",
+   "english": "we agree",
+   "dutch": "we gaan akkoord",
+   "respelling": "muh zayn tah-KOH-urt",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "'Me' = we. Listed under 'we gaan akkoord' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "french"
+   ],
+   "asrHints": [
+    "we zijn akkoord"
+   ]
+  },
+  {
+   "id": "bobijn",
+   "dialect": "mijn bobijn' es oof",
+   "english": "I'm completely worn out",
+   "dutch": "ik ben echt moe",
+   "respelling": "mayn boh-BAYN ess OAF",
+   "category": "daily",
+   "pos": "sentence",
+   "notes": "Literally 'my bobbin has run out'. Listed under 'ik ben echt moe' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "rat of",
+     "note": "listed for 'heel moe'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "mijn bobijn is af"
+   ]
+  },
+  {
+   "id": "zitterdeure",
+   "dialect": "'k zit er deure",
+   "english": "I'm exhausted",
+   "dutch": "ik ben doodmoe",
+   "respelling": "k-ZIT ur DUH-ruh",
+   "category": "daily",
+   "pos": "sentence",
+   "notes": "Listed under 'ik ben bekaf / doodmoe' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "ik zit erdoor"
+   ]
+  },
+  {
+   "id": "uregoans",
+   "dialect": "'t es 'n ure goans",
+   "english": "it's an hour's walk",
+   "dutch": "het is een uur stappen",
+   "respelling": "tuss un UU-ruh HOANS",
+   "category": "daily",
+   "pos": "sentence",
+   "notes": "Listed under 'het is een uur stappen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "het is een uur gaans"
+   ]
+  },
+  {
+   "id": "pakmij",
+   "dialect": "'t pakt mij",
+   "english": "that moves me",
+   "dutch": "ik ben ontroerd",
+   "respelling": "tuh PAKT may",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed under 'ik ben ontroerd' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "het pakt mij"
+   ]
+  },
+  {
+   "id": "deertmij",
+   "dialect": "'t dèèrt mij",
+   "english": "I'm sorry about that",
+   "dutch": "het doet me leed",
+   "respelling": "tuh DAIRT may",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed under 'het doet me leed' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "het deert mij"
+   ]
+  },
+  {
+   "id": "geeestig",
+   "dialect": "vroet geeëstig",
+   "english": "great fun",
+   "dutch": "zeer leuk",
+   "respelling": "VROOT HAY-uh-stuh",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "Listed as 'vroet (stijf) geeëstig'. Listed under 'zeer (erg) leuk' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "stijf geeëstig",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "ee-diph"
+   ],
+   "asrHints": [
+    "heel geestig",
+    "zeer leuk"
+   ]
+  },
+  {
+   "id": "wattewereld",
+   "dialect": "wattewèreld!",
+   "english": "well I never! (what odd news)",
+   "dutch": "wat 'n raar nieuws!",
+   "respelling": "WAT-tuh-WAIR-ult",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "An exclamation of surprise. Listed under 'wat 'n raar nieuws!' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "wat een wereld"
+   ]
+  },
+  {
+   "id": "ouwzeekre",
+   "dialect": "ouw zeekre!",
+   "english": "no way! / well!",
+   "dutch": "nee maar!",
+   "respelling": "OW ZAY-kruh",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "Other surprised replies listed: 'emmaar allee gouw zeg!', ''t en e nie woar ee!'. Listed under 'nee maar!' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "emmaar allee gouw zeg!",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "nee maar",
+    "oh zeker"
+   ]
+  },
+  {
+   "id": "geluueflijk",
+   "dialect": "nie geluuëflijk!",
+   "english": "unbelievable!",
+   "dutch": "niet te geloven!",
+   "respelling": "NEE huh-LUU-uf-luk",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "Listed under 'niet te geloven!' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "oo-diph"
+   ],
+   "asrHints": [
+    "niet geloofbaar",
+    "ongelooflijk"
+   ]
+  },
+  {
+   "id": "oudoikolm",
+   "dialect": "oud oi kolm",
+   "english": "stay calm",
+   "dutch": "wees toch kalm",
+   "respelling": "OWT oy KOLM",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed under 'wees toch kalm' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "ooi"
+   ],
+   "asrHints": [
+    "houd u kalm"
+   ]
+  },
+  {
+   "id": "pianekies",
+   "dialect": "pianekies",
+   "english": "easy does it, slowly",
+   "dutch": "zachtjes aan, langzaam aan",
+   "respelling": "pee-ah-NAY-kees",
+   "category": "conversation",
+   "pos": "phrase",
+   "notes": "From Italian/French 'piano'. Listed under 'zachtjes aan, langzaam aan...' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "piano",
+    "zachtjes aan"
+   ]
+  },
+  {
+   "id": "frisandevis",
+   "dialect": "'t es fris an de vis",
+   "english": "it's chilly out",
+   "dutch": "het is frisjes buiten",
+   "respelling": "tuss FRIS ahn duh VIS",
+   "category": "weather",
+   "pos": "sentence",
+   "notes": "Listed with ''t e killig'. Listed under 'het is frisjes buiten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'t e killig",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "het is fris aan de vis"
+   ]
+  },
+  {
+   "id": "zwijgmij",
+   "dialect": "zwijg mij doarvan",
+   "english": "don't get me started",
+   "dutch": "begin daar niet over",
+   "respelling": "ZWAYH may DOAR-van",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed under 'begin daar niet over' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "zwijg mij daarvan"
+   ]
+  },
+  {
+   "id": "ikeetswondre",
+   "dialect": "'k ee 't s(w)ondre",
+   "english": "I wonder",
+   "dutch": "ik vraag mij af",
+   "respelling": "k-AY tuh-SON-druh",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed as ''k ee 't s(w)ondre' and ''k (w)eet sondre'. Listed under 'ik vraag mij af' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'k (w)eet sondre",
+     "note": "second listing"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "ik vraag mij af"
+   ]
+  },
+  {
+   "id": "elknegoen",
+   "dialect": "elk ne goen da(g)",
+   "english": "hello everyone",
+   "dutch": "goedendag iedereen",
+   "respelling": "ELK nuh HOON DAH",
+   "category": "greetings",
+   "pos": "phrase",
+   "notes": "Listed as 'elk ne goen da(g)'. Walking into a room full of family. Listed under 'goedendag iedereen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "goedendag iedereen"
+   ]
+  },
+  {
+   "id": "goenovn",
+   "dialect": "goenov'n",
+   "english": "good evening",
+   "dutch": "goedenavond",
+   "respelling": "HOON-oav-n",
+   "category": "greetings",
+   "pos": "phrase",
+   "notes": "Same pattern as 'goenda'. Listed under 'goedenavond' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "goedenavond",
+    "goeienavond"
+   ]
+  },
+  {
+   "id": "totdroi",
+   "dialect": "tot één d'n droi",
+   "english": "see you later",
+   "dutch": "tot later",
+   "respelling": "tot ayn dun DROY",
+   "category": "greetings",
+   "pos": "phrase",
+   "notes": "Listed under 'tot later' and 'tot een volgende keer'. Listed under 'tot later' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "to no ne keêr",
+     "note": "also listed ('till another time')"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "tot later",
+    "tot in de draai"
+   ]
+  },
+  {
+   "id": "nooneekieer",
+   "dialect": "toot noo ne kieër",
+   "english": "until next time",
+   "dutch": "tot nog eens",
+   "respelling": "TOAT NOH nuh KEE-ur",
+   "category": "greetings",
+   "pos": "phrase",
+   "notes": "''Ne kieër' = once, one time. Listed under 'tot nog eens' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "tot nog eens"
+   ]
+  },
+  {
+   "id": "proficia",
+   "dialect": "proficia",
+   "english": "congratulations",
+   "dutch": "proficiat",
+   "respelling": "proh-fee-SEE-ah",
+   "category": "greetings",
+   "pos": "phrase",
+   "notes": "Also listed as 'purfiesja!'. Listed under 'proficiat' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "purfiesja!",
+     "note": "second listing"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "proficiat"
+   ]
+  },
+  {
+   "id": "ipdegezontiet",
+   "dialect": "ip de gezontiet!",
+   "english": "cheers!",
+   "dutch": "santé! / proost!",
+   "respelling": "IP duh huh-zon-TEET",
+   "category": "greetings",
+   "pos": "phrase",
+   "notes": "Raise your glass with this. Listed under 'proost / santé!' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "op de gezondheid",
+    "santé"
+   ]
+  },
+  {
+   "id": "gernedoan",
+   "dialect": "'t e niet / gèrn edoan",
+   "english": "you're welcome",
+   "dutch": "graag gedaan",
+   "respelling": "tuh NEET / HAIRN uh-DOAN",
+   "category": "politeness",
+   "pos": "phrase",
+   "notes": "Listed as the answer to 'ge zij merci' (thank you). Listed under 'je bent bedankt (antw.: graag gedaan)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "het is niets",
+    "graag gedaan",
+    "geen dank"
+   ]
+  },
+  {
+   "id": "wilteetsdrinken",
+   "dialect": "wa goa j' anvèrd'n?",
+   "english": "what will you have to drink?",
+   "dutch": "wil je iets drinken?",
+   "respelling": "WAH HOA yahn-VAIRD-n",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Hosting phrase. Two more ways are listed. Listed under 'wil je iets drinken?' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "zoej iets vermeugn?",
+     "note": "also listed ('would you like something?')"
+    },
+    {
+     "form": "wa ma 'k oidoln?",
+     "note": "also listed ('what can I get you?')"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa",
+    "french"
+   ],
+   "asrHints": [
+    "wil je iets drinken",
+    "wat ga je aanvaarden"
+   ]
+  },
+  {
+   "id": "stoeldoy",
+   "dialect": "stoeld oy",
+   "english": "have a seat",
+   "dutch": "ga zitten",
+   "respelling": "STOOLT oy",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed with 'zet oy'. 'Oy' = u. Listed under 'ga zitten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "zet oy",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "ga zitten",
+    "stoel u"
+   ]
+  },
+  {
+   "id": "speelduit",
+   "dialect": "speeld uit",
+   "english": "take your coat off",
+   "dutch": "doe je jas maar uit",
+   "respelling": "SPAYLT OYT",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "What the host says as you come in. Also 'speeld oof'. Listed under 'doe je jas maar uit (zegt de gastheer / gastvrouw)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "speeld oof",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "doe uit",
+    "speel uit"
+   ]
+  },
+  {
+   "id": "overkomste",
+   "dialect": "m' en overkomste",
+   "english": "we've got visitors",
+   "dutch": "we hebben bezoek",
+   "respelling": "men OH-vur-kom-stuh",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "'Overkomste' = visit, visitors. Listed under 'we hebben bezoek' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "bezouwk",
+     "note": "'bezoek' also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "we hebben bezoek",
+    "we hebben overkomst"
+   ]
+  },
+  {
+   "id": "overdevloer",
+   "dialect": "ie komt nui en ton over de vloer",
+   "english": "he drops by now and then",
+   "dutch": "hij komt af en toe op bezoek",
+   "respelling": "ee KOMT NOY en TON OH-vur duh VLOOR",
+   "category": "conversation",
+   "pos": "sentence",
+   "notes": "Listed under 'hij komt af en toe op bezoek' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "h-drop"
+   ],
+   "asrHints": [
+    "hij komt nu en dan over de vloer"
+   ]
+  },
+  {
+   "id": "eftuip",
+   "dialect": "eft ui ip",
+   "english": "get up (out of your chair)",
+   "dutch": "sta op (uit je stoel, zetel)",
+   "respelling": "EFT oy IP",
+   "category": "daily",
+   "pos": "sentence",
+   "notes": "From 'heffen' (lift) with the h dropped. Listed under 'sta op (uit je stoel, zetel)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "ooi"
+   ],
+   "asrHints": [
+    "hef u op",
+    "sta op"
+   ]
+  },
+  {
+   "id": "klucht",
+   "dialect": "klucht",
+   "english": "a joke, a funny story",
+   "dutch": "mop",
+   "respelling": "KLUCHT",
+   "category": "conversation",
+   "pos": "noun",
+   "notes": "Listed under 'mop' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "mop",
+    "klucht"
+   ]
+  },
+  {
+   "id": "kommeere",
+   "dialect": "kommeere",
+   "english": "a gossip",
+   "dutch": "roddeltante",
+   "respelling": "koh-MAY-ruh",
+   "category": "conversation",
+   "pos": "noun",
+   "notes": "From French 'commère'. Also listed: 'kletstante'. Listed under 'roddeltante' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "roddeltante",
+    "commère"
+   ]
+  },
+  {
+   "id": "parlesantn",
+   "dialect": "parlesant'n",
+   "english": "to waffle on",
+   "dutch": "niets zeggend praten",
+   "respelling": "par-luh-SANT-n",
+   "category": "conversation",
+   "pos": "verb",
+   "notes": "From French 'parler'. Listed under 'niets zeggend praten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "parlesanten"
+   ]
+  },
+  {
+   "id": "komre",
+   "dialect": "komre",
+   "english": "room",
+   "dutch": "kamer",
+   "respelling": "KOM-ruh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "The 'ch' of 'chambre' is long gone; just komre. Listed under 'kamer' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "kamer"
+   ]
+  },
+  {
+   "id": "veurploatse",
+   "dialect": "veurploatse",
+   "english": "front room, living room",
+   "dutch": "salon (huiskamer)",
+   "respelling": "VUR-ploat-suh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "The 'best room' at the front of the house. Listed under 'salon (huiskamer)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "voorplaats",
+    "salon"
+   ]
+  },
+  {
+   "id": "zoldre",
+   "dialect": "zoldre",
+   "english": "attic",
+   "dutch": "zolder",
+   "respelling": "ZOL-druh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Also listed: ''t ipperste' (the uppermost). Listed under 'zolder' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'t ipperste",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "zolder"
+   ]
+  },
+  {
+   "id": "keldre",
+   "dialect": "keldre",
+   "english": "cellar",
+   "dutch": "kelder",
+   "respelling": "KEL-druh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Listed under 'kelder' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "kelder"
+   ]
+  },
+  {
+   "id": "veistre",
+   "dialect": "veistre",
+   "english": "window",
+   "dutch": "venster",
+   "respelling": "VAYS-truh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "n disappears before s; vowel lengthens. Listed under 'venster' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "venster"
+   ]
+  },
+  {
+   "id": "skof",
+   "dialect": "skof",
+   "english": "drawer",
+   "dutch": "lade",
+   "respelling": "SKOF",
+   "category": "home",
+   "pos": "noun",
+   "notes": "sch → sk: compare 'schuif'. Listed under 'lade' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk"
+   ],
+   "asrHints": [
+    "schuif",
+    "lade"
+   ]
+  },
+  {
+   "id": "dresse",
+   "dialect": "'n dresse",
+   "english": "a dresser, tall cupboard",
+   "dutch": "lange rechte kast",
+   "respelling": "un DRES-suh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "From French 'dressoir'. 'Dreswaar' is listed for a sideboard. Listed under 'lange rechte kast' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "dreswaar",
+     "note": "'buffetkast' (sideboard)"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "dressoir"
+   ]
+  },
+  {
+   "id": "canapee",
+   "dialect": "canapee",
+   "english": "sofa, couch",
+   "dutch": "ligzetel",
+   "respelling": "ka-na-PAY",
+   "category": "home",
+   "pos": "noun",
+   "notes": "French loan. Listed under 'ligzetel' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "canapé",
+    "zetel"
+   ]
+  },
+  {
+   "id": "kaaele",
+   "dialect": "kaaële",
+   "english": "stove (heater)",
+   "dutch": "kachel",
+   "respelling": "KAA-uh-luh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Also 'stove' (in 'out klieën'n veur de stove' = chop kindling for the stove). Listed under 'kachel' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "kachel"
+   ]
+  },
+  {
+   "id": "furnoeis",
+   "dialect": "furnoeis",
+   "english": "cooker, range",
+   "dutch": "fornuis",
+   "respelling": "fur-NOO-eess",
+   "category": "home",
+   "pos": "noun",
+   "notes": "French 'fourneau'. Listed under 'fornuis' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "french"
+   ],
+   "asrHints": [
+    "fornuis"
+   ]
+  },
+  {
+   "id": "keetle",
+   "dialect": "keetle",
+   "english": "kettle",
+   "dutch": "ketel",
+   "respelling": "KAY-tluh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Listed under 'ketel' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "ketel"
+   ]
+  },
+  {
+   "id": "kaffietasse",
+   "dialect": "kaffietasse",
+   "english": "coffee cup",
+   "dutch": "kopje (voor koffie)",
+   "respelling": "KAF-fee-tas-suh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "'Tasse' from French. Listed under 'kopje (voor koffie)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "koffietas"
+   ]
+  },
+  {
+   "id": "tallooere",
+   "dialect": "tallooëre",
+   "english": "plate",
+   "dutch": "bord",
+   "respelling": "tal-LOH-uh-ruh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Listed under 'bord' twice, also 'assiete' (French 'assiette'). Listed under 'bord (keukengerei)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'n assiete",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "french"
+   ],
+   "asrHints": [
+    "tailloir",
+    "bord"
+   ]
+  },
+  {
+   "id": "verkette",
+   "dialect": "verkette",
+   "english": "fork",
+   "dutch": "vork",
+   "respelling": "vur-KET-tuh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "From French 'fourchette'. Also listed as 'fersjet, ferchette'. Listed under 'vork (maaltijd)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "fersjet",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "vork",
+    "fourchette"
+   ]
+  },
+  {
+   "id": "leeple",
+   "dialect": "leeple",
+   "english": "spoon",
+   "dutch": "lepel",
+   "respelling": "LAY-pluh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Listed under 'lepel' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "lepel"
+   ]
+  },
+  {
+   "id": "aokre",
+   "dialect": "aokre",
+   "english": "bucket",
+   "dutch": "emmer",
+   "respelling": "OAK-ruh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "An old word (aker) unrelated to standard 'emmer'. Listed under 'emmer' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "nen aok'r",
+     "note": "with article"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "emmer",
+    "aker"
+   ]
+  },
+  {
+   "id": "bustle",
+   "dialect": "bustle",
+   "english": "brush",
+   "dutch": "borstel",
+   "respelling": "BUS-tluh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "The r has dropped out. Listed under 'borstel' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "borstel"
+   ]
+  },
+  {
+   "id": "vogbusle",
+   "dialect": "vogbusle",
+   "english": "broom",
+   "dutch": "bezem",
+   "respelling": "VOH-bus-luh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Literally 'sweep-brush'. Also 'stroatvogre'. Listed under 'bezem' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "stroatvogre",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "veegborstel",
+    "bezem"
+   ]
+  },
+  {
+   "id": "spieele",
+   "dialect": "spieële",
+   "english": "mirror",
+   "dutch": "spiegel",
+   "respelling": "SPEE-uh-luh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "The g between vowels disappears. Listed under 'spiegel' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "spiegel"
+   ]
+  },
+  {
+   "id": "kroane",
+   "dialect": "kroane",
+   "english": "tap, faucet",
+   "dutch": "kraan",
+   "respelling": "KROA-nuh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Listed under 'kraan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "kraan"
+   ]
+  },
+  {
+   "id": "chooffoizje",
+   "dialect": "chooffoizje",
+   "english": "central heating",
+   "dutch": "centrale verwarming",
+   "respelling": "shoh-FWAH-zhuh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "From French 'chauffage'. Listed under 'centrale verwarming' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "chauffage",
+    "verwarming"
+   ]
+  },
+  {
+   "id": "koave",
+   "dialect": "de koave",
+   "english": "chimney",
+   "dutch": "schoorsteen",
+   "respelling": "duh KOA-vuh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "'De koave recht ouw'n' = keep the household budget straight. Listed under 'schoorsteen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "schoorsteen"
+   ]
+  },
+  {
+   "id": "garoizje",
+   "dialect": "garoizje",
+   "english": "garage",
+   "dutch": "garage",
+   "respelling": "ha-ROY-zhuh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Listed under 'garage' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "french"
+   ],
+   "asrHints": [
+    "garage"
+   ]
+  },
+  {
+   "id": "plankier",
+   "dialect": "plankier",
+   "english": "patio, paving outside the house",
+   "dutch": "terras, betegeling buiten",
+   "respelling": "plan-KEER",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Listed for both 'betegeling buiten, aan het huis' and 'houten vloer, stenen vloer buiten'. Listed under 'betegeling buiten, aan het huis' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "plankier",
+    "terras"
+   ]
+  },
+  {
+   "id": "pompesteen",
+   "dialect": "pompesteen",
+   "english": "kitchen sink",
+   "dutch": "afwasbak",
+   "respelling": "POM-puh-stayn",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Literally 'pump-stone' – from when water came from a hand pump. Listed under 'afwasbak' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "pompsteen",
+    "gootsteen"
+   ]
+  },
+  {
+   "id": "bassijn",
+   "dialect": "bassijn",
+   "english": "washing-up bowl",
+   "dutch": "afwasteil",
+   "respelling": "bas-SAYN",
+   "category": "home",
+   "pos": "noun",
+   "notes": "French 'bassin'. Listed under 'afwasteil' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai",
+    "french"
+   ],
+   "asrHints": [
+    "bassin",
+    "afwasteil"
+   ]
+  },
+  {
+   "id": "lochtink",
+   "dialect": "de lochtink",
+   "english": "vegetable garden",
+   "dutch": "moestuin",
+   "respelling": "duh LOCH-tink",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Old Flemish word for a kitchen garden. Listed under 'moestuin' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "moestuin",
+    "lochting"
+   ]
+  },
+  {
+   "id": "deuretoe",
+   "dialect": "deure toe!",
+   "english": "shut the door!",
+   "dutch": "deur dicht!",
+   "respelling": "DUH-ruh TOO",
+   "category": "home",
+   "pos": "phrase",
+   "notes": "Listed under 'deur dicht!' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "de deure toedoen",
+     "note": "'de deur dicht doen'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "deur toe",
+    "deur dicht"
+   ]
+  },
+  {
+   "id": "deurgerre",
+   "dialect": "de deur' ip 'n gerre",
+   "english": "the door ajar",
+   "dutch": "de deur op een kier",
+   "respelling": "duh DUR ip un HER-ruh",
+   "category": "home",
+   "pos": "phrase",
+   "notes": "Listed under 'de deur op een kier' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "de deur op een kier"
+   ]
+  },
+  {
+   "id": "luchtdooed",
+   "dialect": "doe de lucht dooëd",
+   "english": "switch the light off",
+   "dutch": "doe het licht uit",
+   "respelling": "DOO duh LUCHT DOH-uht",
+   "category": "home",
+   "pos": "sentence",
+   "notes": "Lights go 'dead' here. 'Es de lucht dood?' = is the light off? Listed under 'doe het licht uit' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "es de lucht dood?",
+     "note": "'is het licht uit?'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "doe het licht uit",
+    "doe de lucht dood"
+   ]
+  },
+  {
+   "id": "radiooed",
+   "dialect": "doe de radiejo of den teeleviezie dooëd",
+   "english": "turn off the radio or the TV",
+   "dutch": "zet de radio, de tv af",
+   "respelling": "DOO duh RAH-dee-yoh of dun tay-luh-VEE-zee DOH-uht",
+   "category": "home",
+   "pos": "sentence",
+   "notes": "Listed under 'zet de radio, de tv af' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "french"
+   ],
+   "asrHints": [
+    "doe de radio of de televisie dood"
+   ]
+  },
+  {
+   "id": "zetdawig",
+   "dialect": "zet da wig",
+   "english": "put that away",
+   "dutch": "plaats dat uit het zicht",
+   "respelling": "ZET dah WIG",
+   "category": "home",
+   "pos": "sentence",
+   "notes": "Listed under 'plaats dat uit het zicht' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "zet dat weg"
+   ]
+  },
+  {
+   "id": "vreefke",
+   "dialect": "'n vreefke geev'n",
+   "english": "give it a quick wipe",
+   "dutch": "even snel oppoetsen",
+   "respelling": "un VRAYF-kuh HAYV-n",
+   "category": "home",
+   "pos": "phrase",
+   "notes": "A lick-and-a-promise clean. Listed under 'even snel (niet grondig) oppoetsen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "een vreefje geven"
+   ]
+  },
+  {
+   "id": "komreurrecht",
+   "dialect": "die komre eej ur recht gad",
+   "english": "that room has had its clean",
+   "dutch": "die kamer heeft haar (poets)beurt gehad",
+   "respelling": "dee KOM-ruh AY-yur RECHT HAT",
+   "category": "home",
+   "pos": "sentence",
+   "notes": "Listed under 'die kamer heeft haar (poets) beurt gehad' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "g-h"
+   ],
+   "asrHints": [
+    "die kamer heeft haar recht gehad"
+   ]
+  },
+  {
+   "id": "alachtren",
+   "dialect": "alachtren",
+   "english": "at the back (of the house)",
+   "dutch": "achteraan (het huis)",
+   "respelling": "al-ACH-trun",
+   "category": "home",
+   "pos": "particle",
+   "notes": "Pair: 'alveurn' = at the front. Listed under 'achteraan (het huis)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "alveurn",
+     "note": "'vooraan (het huis)'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "achteraan"
+   ]
+  },
+  {
+   "id": "vanachtren",
+   "dialect": "nur vanacht'ren",
+   "english": "to the loo",
+   "dutch": "naar het toilet (gaan)",
+   "respelling": "nur van-ACHT-run",
+   "category": "home",
+   "pos": "phrase",
+   "notes": "Polite: 'going round the back'. Also 'nur 't vertrek', 'nur de koer goan'. Listed under 'naar het toilet gaan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "nur 't vertrek",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "naar achteren"
+   ]
+  },
+  {
+   "id": "kroipnest",
+   "dialect": "ik kroip' één mijn' nest",
+   "english": "I'm off to bed",
+   "dutch": "ik kruip in mijn bed",
+   "respelling": "ik KROYP ayn mayn NEST",
+   "category": "home",
+   "pos": "sentence",
+   "notes": "'Nest' for bed. Listed under 'ik kruip in mijn bed' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "ik kruip in mijn nest"
+   ]
+  },
+  {
+   "id": "urevanpolisie",
+   "dialect": "ure van polisie",
+   "english": "bedtime",
+   "dutch": "bedtijd",
+   "respelling": "UU-ruh van poh-LEE-see",
+   "category": "home",
+   "pos": "phrase",
+   "notes": "Joking: 'police hour', when the pubs used to close. Listed under 'bedtijd' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "uur van politie"
+   ]
+  },
+  {
+   "id": "sjakosse",
+   "dialect": "een sjakosse",
+   "english": "shopping bag",
+   "dutch": "winkeltas",
+   "respelling": "un sha-KOS-suh",
+   "category": "home",
+   "pos": "noun",
+   "notes": "From French 'sacoche'. Also 'kaba', 'nette'. Listed under 'winkeltas' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "kaba",
+     "note": "also listed"
+    },
+    {
+     "form": "nette",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "sacoche",
+    "boodschappentas"
+   ]
+  },
+  {
+   "id": "pielelucht",
+   "dialect": "pielelucht",
+   "english": "torch, flashlight",
+   "dutch": "zaklamp",
+   "respelling": "PEE-luh-lucht",
+   "category": "home",
+   "pos": "noun",
+   "notes": "'Lucht' = light. Listed under 'zaklamp' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "zaklamp"
+   ]
+  },
+  {
+   "id": "kot",
+   "dialect": "kot",
+   "english": "house (informal), place",
+   "dutch": "huis",
+   "respelling": "KOT",
+   "category": "home",
+   "pos": "noun",
+   "notes": "Casual. The normal form of 'huis' is 'ooys' (already in the app). Listed under 'huis' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "kot",
+    "huis"
+   ]
+  },
+  {
+   "id": "menoizje",
+   "dialect": "tes spel in de menoizje",
+   "english": "there's trouble in the household",
+   "dutch": "er heerst ruzie binnen het huishouden",
+   "respelling": "tess SPEL in duh muh-NOY-zhuh",
+   "category": "home",
+   "pos": "sentence",
+   "notes": "'Menoizje' from French 'ménage' (household). Listed under 'er heerst ruzie binnen het huishouden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "french"
+   ],
+   "asrHints": [
+    "ruzie in het huishouden",
+    "spel in de ménage"
+   ]
+  },
+  {
+   "id": "tsnuchties",
+   "dialect": "tsnuchties",
+   "english": "in the morning",
+   "dutch": "'s morgens",
+   "respelling": "TSNUCH-tees",
+   "category": "time",
+   "pos": "particle",
+   "notes": "Part of a listed series: tsnuchties, tsveurnoens, tsnoens, tsachternoens, tsovies. Listed under ''s morgens, 's voormiddags, 's middags, 's namiddags, 's avonds' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "'s morgens",
+    "snuchtens"
+   ]
+  },
+  {
+   "id": "tsveurnoens",
+   "dialect": "tsveurnoens",
+   "english": "in the late morning",
+   "dutch": "'s voormiddags",
+   "respelling": "tsvur-NOONS",
+   "category": "time",
+   "pos": "particle",
+   "notes": "'Noene' = noon. See tsnuchties. Listed under ''s morgens, 's voormiddags, 's middags, 's namiddags, 's avonds' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "'s voormiddags"
+   ]
+  },
+  {
+   "id": "tsnoens",
+   "dialect": "tsnoens",
+   "english": "at midday",
+   "dutch": "'s middags",
+   "respelling": "TSNOONS",
+   "category": "time",
+   "pos": "particle",
+   "notes": "See tsnuchties. Listed under ''s morgens, 's voormiddags, 's middags, 's namiddags, 's avonds' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "'s middags",
+    "'s noens"
+   ]
+  },
+  {
+   "id": "tsachternoens",
+   "dialect": "tsachternoens",
+   "english": "in the afternoon",
+   "dutch": "'s namiddags",
+   "respelling": "tsach-tur-NOONS",
+   "category": "time",
+   "pos": "particle",
+   "notes": "'After-noon', word for word. See tsnuchties. Listed under ''s morgens, 's voormiddags, 's middags, 's namiddags, 's avonds' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "'s namiddags",
+    "'s achternoens"
+   ]
+  },
+  {
+   "id": "tsovies",
+   "dialect": "tsovies",
+   "english": "in the evening",
+   "dutch": "'s avonds",
+   "respelling": "TSOH-vees",
+   "category": "time",
+   "pos": "particle",
+   "notes": "See tsnuchties. Listed under ''s morgens, 's voormiddags, 's middags, 's namiddags, 's avonds' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "'s avonds"
+   ]
+  },
+  {
+   "id": "noene",
+   "dialect": "noene",
+   "english": "midday, noon",
+   "dutch": "middag",
+   "respelling": "NOO-nuh",
+   "category": "time",
+   "pos": "noun",
+   "notes": "Old word 'noen'. 'Noenestondeke' = afternoon nap. Listed under 'middag' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "noen",
+    "middag"
+   ]
+  },
+  {
+   "id": "noenestondeke",
+   "dialect": "noenestondeke",
+   "english": "afternoon nap",
+   "dutch": "middagdutje",
+   "respelling": "NOO-nuh-ston-duh-kuh",
+   "category": "daily",
+   "pos": "noun",
+   "notes": "Literally 'little noon-hour'. Listed under 'middagdutje' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "middagdutje",
+    "noenstondje"
+   ]
+  },
+  {
+   "id": "zoonda",
+   "dialect": "zoonda(g)",
+   "english": "Sunday",
+   "dutch": "zondag",
+   "respelling": "ZOAN-dah",
+   "category": "time",
+   "pos": "noun",
+   "notes": "The final g is barely there. Listed under 'zondag' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "g-h"
+   ],
+   "asrHints": [
+    "zondag"
+   ]
+  },
+  {
+   "id": "moanda",
+   "dialect": "moanda(g)",
+   "english": "Monday",
+   "dutch": "maandag",
+   "respelling": "MOAN-dah",
+   "category": "time",
+   "pos": "noun",
+   "notes": "Listed under 'maandag' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "g-h"
+   ],
+   "asrHints": [
+    "maandag"
+   ]
+  },
+  {
+   "id": "dijssenda",
+   "dialect": "dijssenda",
+   "english": "Tuesday",
+   "dutch": "dinsdag",
+   "respelling": "DAYS-sun-dah",
+   "category": "time",
+   "pos": "noun",
+   "notes": "Old form 'dijsendag'. Listed under 'dinsdag' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "dinsdag"
+   ]
+  },
+  {
+   "id": "woeinsda",
+   "dialect": "woeinsda(g)",
+   "english": "Wednesday",
+   "dutch": "woensdag",
+   "respelling": "WOO-eens-dah",
+   "category": "time",
+   "pos": "noun",
+   "notes": "Listed under 'woensdag' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "woensdag"
+   ]
+  },
+  {
+   "id": "doonderda",
+   "dialect": "doonderda(g)",
+   "english": "Thursday",
+   "dutch": "donderdag",
+   "respelling": "DOAN-dur-dah",
+   "category": "time",
+   "pos": "noun",
+   "notes": "Listed under 'donderdag' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "g-h"
+   ],
+   "asrHints": [
+    "donderdag"
+   ]
+  },
+  {
+   "id": "zoatrda",
+   "dialect": "zoatrda(g)",
+   "english": "Saturday",
+   "dutch": "zaterdag",
+   "respelling": "ZOA-tur-dah",
+   "category": "time",
+   "pos": "noun",
+   "notes": "Friday is not in the source yet (only 'Goefrijda' = Good Friday) – ask the family. Listed under 'zaterdag' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "g-h"
+   ],
+   "asrHints": [
+    "zaterdag"
+   ]
+  },
+  {
+   "id": "noastejoare",
+   "dialect": "'t noaste joare",
+   "english": "next year",
+   "dutch": "volgend jaar",
+   "respelling": "tuh NOA-stuh YOA-ruh",
+   "category": "time",
+   "pos": "phrase",
+   "notes": "'Noaste' = next (naaste). Listed under 'volgend jaar' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "het naaste jaar",
+    "volgend jaar"
+   ]
+  },
+  {
+   "id": "pusseerde",
+   "dialect": "pusseerde weke",
+   "english": "last week",
+   "dutch": "verleden week",
+   "respelling": "pus-SAYR-duh WAY-kuh",
+   "category": "time",
+   "pos": "phrase",
+   "notes": "From French 'passer'. Also 'pusseerde joare' (last year). Listed under 'verleden week, vorig jaar' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "pusseerde joare",
+     "note": "'vorig jaar'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "passeerde week",
+    "verleden week"
+   ]
+  },
+  {
+   "id": "kieeteweke",
+   "dialect": "ne kieë te weke",
+   "english": "once a week",
+   "dutch": "een maal per week",
+   "respelling": "nuh KEE-uh tuh WAY-kuh",
+   "category": "time",
+   "pos": "phrase",
+   "notes": "Listed under 'een maal per week' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "een keer per week"
+   ]
+  },
+  {
+   "id": "korsdrachtre",
+   "dialect": "kors drachtre",
+   "english": "shortly afterwards",
+   "dutch": "korte tijd daarna",
+   "respelling": "KORS DRACH-truh",
+   "category": "time",
+   "pos": "phrase",
+   "notes": "Listed under 'korte tijd daarna' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "dobbe d'r achtre",
+     "note": "'vlak daarna'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "kort daarachter"
+   ]
+  },
+  {
+   "id": "winkelwoare",
+   "dialect": "mijn winkelwoare goan oln",
+   "english": "go and get my shopping",
+   "dutch": "mijn boodschappen doen",
+   "respelling": "mayn WIN-kul-woa-ruh HOAN OLN",
+   "category": "daily",
+   "pos": "sentence",
+   "notes": "Literally 'go fetch my shop-wares'. Listed under 'mijn boodschappen doen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "h-drop",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "mijn winkelwaren gaan halen"
+   ]
+  },
+  {
+   "id": "moart",
+   "dialect": "de moart",
+   "english": "the market (square)",
+   "dutch": "de markt",
+   "respelling": "duh MOART",
+   "category": "daily",
+   "pos": "noun",
+   "notes": "Also 'de ploatse' (the square). Listed under 'markt, marktplein' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "de ploatse",
+     "note": "'marktplein'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "markt"
+   ]
+  },
+  {
+   "id": "kaffiemoakn",
+   "dialect": "kaffie moakn",
+   "english": "make coffee",
+   "dutch": "koffie zetten",
+   "respelling": "KAF-fee MOAK-n",
+   "category": "daily",
+   "pos": "phrase",
+   "notes": "Listed under 'koffie zetten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "koffie maken",
+    "koffie zetten"
+   ]
+  },
+  {
+   "id": "zjattekaffie",
+   "dialect": "'n zjatte kaffie",
+   "english": "a cup of coffee",
+   "dutch": "kop koffie",
+   "respelling": "un ZHAT-tuh KAF-fee",
+   "category": "food",
+   "pos": "phrase",
+   "notes": "'Zjatte' from French 'jatte' (bowl). Also 'taske kaffie'. Listed under 'kop koffie' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "taske kaffie",
+     "note": "'kopje koffie'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "een tas koffie",
+    "kop koffie"
+   ]
+  },
+  {
+   "id": "bootramn",
+   "dialect": "bootramn brieën",
+   "english": "make sandwiches",
+   "dutch": "boterhammen smeren",
+   "respelling": "BOAT-ram-n BREE-un",
+   "category": "daily",
+   "pos": "phrase",
+   "notes": "'Brieën' = spread (butter). Listed under 'boterhammen smeren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "boterhammen breien",
+    "boterhammen smeren"
+   ]
+  },
+  {
+   "id": "dinee",
+   "dialect": "dinee",
+   "english": "(festive) midday dinner",
+   "dutch": "middagmaal (feestelijk)",
+   "respelling": "dee-NAY",
+   "category": "food",
+   "pos": "noun",
+   "notes": "French 'dîner' – in Flanders, the big midday meal. Listed under 'middagmaal (feestelijk)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "diner"
+   ]
+  },
+  {
+   "id": "veelorijn",
+   "dialect": "mee de veelo rij'n",
+   "english": "to cycle",
+   "dutch": "fietsen",
+   "respelling": "may duh VAY-loh RAY-n",
+   "category": "daily",
+   "pos": "phrase",
+   "notes": "'Rijn' = ride. Listed under 'fietsen (ww.)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french",
+    "aai"
+   ],
+   "asrHints": [
+    "met de velo rijden"
+   ]
+  },
+  {
+   "id": "sjettegeven",
+   "dialect": "sjette geven",
+   "english": "to go full speed",
+   "dutch": "snel rijden, fietsen, lopen",
+   "respelling": "SHET-tuh HAY-vun",
+   "category": "daily",
+   "pos": "phrase",
+   "notes": "Listed for driving, cycling or running fast. Listed under 'snel rijden, fietsen, lopen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "french"
+   ],
+   "asrHints": [
+    "tjette geven"
+   ]
+  },
+  {
+   "id": "skern",
+   "dialect": "skèrn",
+   "english": "to shave",
+   "dutch": "scheren",
+   "respelling": "SKAIRN",
+   "category": "daily",
+   "pos": "verb",
+   "notes": "sch → sk. Listed under 'scheren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk"
+   ],
+   "asrHints": [
+    "scheren"
+   ]
+  },
+  {
+   "id": "kroidkabbn",
+   "dialect": "kroid kabb'n",
+   "english": "to hoe weeds",
+   "dutch": "schoffelen (in de tuin)",
+   "respelling": "KROYT KAB-n",
+   "category": "daily",
+   "pos": "phrase",
+   "notes": "'Kroid' = kruid (weeds). Listed under 'schoffelen (in de tuin)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "kruid kabben",
+    "schoffelen"
+   ]
+  },
+  {
+   "id": "gezedde",
+   "dialect": "de gezedde",
+   "english": "the newspaper",
+   "dutch": "de krant",
+   "respelling": "duh huh-ZED-duh",
+   "category": "daily",
+   "pos": "noun",
+   "notes": "From French 'gazette'. Listed under 'krant' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "french"
+   ],
+   "asrHints": [
+    "gazet",
+    "krant"
+   ]
+  },
+  {
+   "id": "affeseern",
+   "dialect": "affeseern",
+   "english": "to get on with it (work)",
+   "dutch": "opschieten (bij het werk)",
+   "respelling": "ah-fuh-SAYRN",
+   "category": "daily",
+   "pos": "verb",
+   "notes": "Verb form of ''t affeseert' (already in the app). Listed under 'opschieten (bij het werk)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "opschieten",
+    "affeseren"
+   ]
+  },
+  {
+   "id": "eprisseerd",
+   "dialect": "'i es eprisseerd",
+   "english": "he's in a hurry",
+   "dutch": "hij heeft haast",
+   "respelling": "ee-YESS uh-pris-SAYRT",
+   "category": "daily",
+   "pos": "sentence",
+   "notes": "From French 'pressé'. Listed under 'hij heeft haast' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "french"
+   ],
+   "asrHints": [
+    "hij is gepresseerd"
+   ]
+  },
+  {
+   "id": "travoo",
+   "dialect": "me zitt'n and'n travoo",
+   "english": "we're in the middle of big works",
+   "dutch": "we zijn aan grote werken bezig",
+   "respelling": "muh ZIT-n AN-dun trah-VOH",
+   "category": "daily",
+   "pos": "sentence",
+   "notes": "French 'travaux' – renovations at home. Listed under 'we zijn aan grote werken bezig' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "we zitten aan de travaux"
+   ]
+  },
+  {
+   "id": "seenewoarietsje",
+   "dialect": "'n seenewoarietsje",
+   "english": "a little blessing cross (on the forehead, at bedtime)",
+   "dutch": "kruisje op het voorhoofd voor het slapengaan",
+   "respelling": "un SAY-nuh-woa-reet-shuh",
+   "category": "daily",
+   "pos": "noun",
+   "notes": "A bedtime custom. Also 'tseentewoareke'. Listed under 'kruisje op het voorhoofd voor het slapengaan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'n tseentewoareke",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "kruisje",
+    "seinewaarietje"
    ]
   }
  ]

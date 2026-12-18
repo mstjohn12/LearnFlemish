@@ -38,3 +38,20 @@ No licensed authentic audio. No native-speaker validation yet → Family Lab.
 - https://blog.seniorennet.be/waasland_dialect/1715265-harelbeke-harelbeeks-dialect
 - https://www.9lives.be/forum/algemene-discussies/900795-mooiste-dialect-vlaanderen-6.html
 - https://www.dialectbachtendekupe.be/files/cms/schrijfwijzer(1).pdf (comparison only)
+
+## Vocabulary expansion – 18 Dec 2026
+
+The full Waregems list on mijnwoordenboek.nl (1,959 words, 921 sayings) was read directly and matched against
+~230 high-frequency spoken Dutch words plus three topics (around the house, casual conversation, daily activities).
+187 entries were added (community tier, `nativeVerified: false`), each traceable to its Dutch headword in the notes,
+in 7 new units: Little words, Everyday things, Doing words, Around the house, Days & times, Casual conversation,
+Daily activities.
+
+What could **not** be attested and is left for the family (Family Lab / awaiting nodes), rather than invented:
+- the commonest function words as standalone forms: ik, je/gij, het, niet, wat, wie, wanneer, waarom, misschien,
+  natuurlijk, oké, ook, nog (they occur only inside phrases, which the app teaches instead);
+- vrijdag; clock times; numbers; 'hoe gaat het', 'tot ziens', 'sorry', 'smakelijk';
+- house words: keuken, slaapkamer, badkamer, trap, deur (as a noun alone), stoel, bed, lamp, sleutel, gordijn,
+  handdoek, zeep, wasmachine, stofzuiger; verbs kuisen/poetsen/afwassen/strijken/koken;
+- daily: opstaan, ontbijt, avondeten, tv kijken, lezen, bellen, werken.
+Skipped on purpose: joke or crude entries and items that look like sayings mis-filed as words.

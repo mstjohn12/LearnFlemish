@@ -33,7 +33,7 @@ export function Shell({ active, children }: { active: string; children: ReactNod
   return (
     <div className="flex min-h-full">
       <nav className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col gap-1 border-r-2 border-ink-300/30 p-4 lg:flex" aria-label="Main">
-        <div className="mb-6 px-3 text-3xl font-black tracking-tight text-leie-500">taayd<span className="text-zon-400">.</span></div>
+        <div className="mb-6 px-3 text-3xl font-black tracking-tight text-leie-500">LearnFlemish<span className="text-zon-400">.</span></div>
         {TABS.map((t) => (
           <button key={t.id} onClick={() => go(t.id)} aria-current={active === t.id ? 'page' : undefined}
             className={`focus-ring flex items-center gap-3 rounded-xl border-2 px-3 py-2.5 text-sm font-black uppercase tracking-wide ${active === t.id ? 'border-leie-300 bg-leie-50 text-leie-700' : 'border-transparent text-ink-500 hover:bg-ink-300/10'}`}>

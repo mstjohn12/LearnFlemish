@@ -1,6 +1,6 @@
 {
-  "name": "taayd — learn Waregems",
-  "short_name": "taayd",
+  "name": "LearnFlemish — learn Waregems",
+  "short_name": "LearnFlemish",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

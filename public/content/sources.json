@@ -1,0 +1,82 @@
+{
+  "_about": "Source registry for the Waregem dialect database. Every lexicon entry cites one or more of these ids. Confidence tiers: academic = peer-reviewed / university dialectology naming Waregem; community = Waregem-labelled community dictionary (user-contributed, unvetted); anecdotal = forum/blog remark naming Waregem; family = verified in-app by a native Waregem speaker.",
+  "sources": [
+    {
+      "id": "dialectenboek7",
+      "title": "Het Dialectenboek 7: Aan taal herkend (2003), Stichting Nederlandse Dialecten",
+      "url": "https://nederlandsedialecten.org/wp-content/uploads/2015/09/2003_het-dialectenboek-7.pdf",
+      "tier": "academic",
+      "note": "States that Waregem dialect differs from non-diphthongising West Flemish mainly by over-diphthongisation: Middle Dutch long ij > 'aei', uu (huis) > 'oi'. Consulted via search excerpt; full text not yet read in-app."
+    },
+    {
+      "id": "rys2003",
+      "title": "Kathy Rys, 'Secundaire verwerving van fonologische elementen van een dialect', Taal en Tongval 55 (2003)",
+      "url": "https://www.dbnl.org/tekst/_taa007200301_01/_taa007200301_01_0003.php",
+      "tier": "academic",
+      "note": "Ghent University research on dialect levelling in Waregem: most informants realise the typical over-diphthongisation of the vowel in 'broek' (trousers), a local shibboleth."
+    },
+    {
+      "id": "hidd",
+      "title": "HIDD – Hidden Dialect Database (Ghent University), Waregem (Kloeke O080p)",
+      "url": "https://www.hidd.ugent.be/waregem",
+      "tier": "academic",
+      "note": "Dialect sentences from the Blancquaert survey given in 'light Dutchified' spelling. Two sentences used here; remaining 12 should be added after reading the page."
+    },
+    {
+      "id": "blancquaert",
+      "title": "Dialectzinnen (Blancquaert survey), Waregem O080 – scanned transcription",
+      "url": "https://www.dialectzinnen.ugent.be/wp-content/uploads/2016/05/O080_Waregem.pdf",
+      "tier": "academic",
+      "note": "Phonetic transcriptions of ~140 sentences in Waregem dialect (mid-20th c.). Not yet transcribed into this app; prime source for future units."
+    },
+    {
+      "id": "mwb",
+      "title": "mijnwoordenboek.nl – Waregems dialect (≈1,959 words, ≈921 sayings)",
+      "url": "https://www.mijnwoordenboek.nl/dialect/Waregems",
+      "tier": "community",
+      "note": "User-contributed ('alle woorden zijn toegevoegd door onze bezoekers'); describes Waregems as a transitional dialect between Kortrijk and Deinze. Entries were read via search excerpts because the site is not reachable from the build sandbox; spellings copied verbatim."
+    },
+    {
+      "id": "woordenorg",
+      "title": "woorden.org spreekwoordenboek – entries labelled '(Waregems)'",
+      "url": "https://www.woorden.org/spreekwoord.php?woord=woorden",
+      "tier": "community",
+      "note": "User-submitted sayings explicitly tagged Waregems."
+    },
+    {
+      "id": "deboosere",
+      "title": "Frank Deboosere – dialect weather sayings, Waregem section",
+      "url": "https://www.frankdeboosere.be/vragen/vraag232a.php",
+      "tier": "community",
+      "note": "Listener-submitted weather expressions per town; Waregem entries seen via search excerpt."
+    },
+    {
+      "id": "seniorennet",
+      "title": "Vlaamse dialecten blog (SeniorenNet) – Waregem / Harelbeke entries",
+      "url": "https://blog.seniorennet.be/waasland_dialect/1715265-harelbeke-harelbeeks-dialect",
+      "tier": "anecdotal",
+      "note": "Hobbyist blog: 'Men spreekt er bvb. van taayd, ooys, kouwsn, brieëd, buuëm i.p.v. tied, uus, koesen, brèèd, booëm'. Also notes Beveren-Leie (a Waregem borough) sounds more West Flemish."
+    },
+    {
+      "id": "9lives",
+      "title": "9lives.be forum – 'Mooiste dialect in Vlaanderen' thread",
+      "url": "https://www.9lives.be/forum/algemene-discussies/900795-mooiste-dialect-vlaanderen-6.html",
+      "tier": "anecdotal",
+      "note": "Forum users from the area: Waregem is 'niet zo plat als het echte West-Vlaams'; example 'Kga uij nen duij geven'."
+    },
+    {
+      "id": "bachtendekupe",
+      "title": "Dialectgenootschap Bachten de Kupe – Schrijfwijzer (2026)",
+      "url": "https://www.dialectbachtendekupe.be/files/cms/schrijfwijzer(1).pdf",
+      "tier": "academic",
+      "note": "Used ONLY for comparison with far-western West Flemish (e.g. conjugated 'nink'). Not Waregem data."
+    },
+    {
+      "id": "family",
+      "title": "Family Lab – native Waregem speaker (in-app verification)",
+      "url": "#/family",
+      "tier": "family",
+      "note": "Entries added, corrected or recorded by a native speaker inside the app. The speaker's name and home village are stored with each recording."
+    }
+  ]
+}

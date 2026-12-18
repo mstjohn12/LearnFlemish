@@ -1,0 +1,1528 @@
+{
+ "_about": "Waregem dialect reference database. RULE: only forms a source attributes to Waregem go in 'dialect'. Generic West Flemish forms appear only in 'compare' fields. 'respelling' is our approximation for English speakers, derived from the source spelling, and is NOT native-verified. 'audio' lists recorded clips (files in /public/audio); empty = no authentic recording yet (the app then offers clearly-labelled synthetic speech or a family recording).",
+ "version": 1,
+ "dialectId": "waregem",
+ "features": {
+  "aai": {
+   "label": "ij → 'aai'",
+   "tip": "Waregem stretches standard Dutch 'ij' into a wide 'aai' (like English 'eye' but opened further: 'taayd'). Generic West Flemish says 'ie' (tied); standard Dutch says 'ei'.",
+   "sources": [
+    "dialectenboek7",
+    "seniorennet"
+   ]
+  },
+  "ooi": {
+   "label": "ui → 'ooi'",
+   "tip": "Where standard Dutch has 'ui' (huis) Waregem has an 'ooi' glide ('ooys'), not the West Flemish 'uu' (uus). Start rounded on 'oo' and glide to 'ee'.",
+   "sources": [
+    "dialectenboek7",
+    "seniorennet"
+   ]
+  },
+  "oe-ouw": {
+   "label": "oe → 'ouw'",
+   "tip": "The 'oe' of 'broek' is over-diphthongised to 'brouwk' – the classic Waregem shibboleth. Glide from 'o' to 'oo'.",
+   "sources": [
+    "rys2003",
+    "mwb"
+   ]
+  },
+  "oo-diph": {
+   "label": "long oo → 'ooë/uuë'",
+   "tip": "Long 'oo' (brood, boom) is rarely a pure 'oo' in Waregem: it breaks into two parts, 'brooëd', 'buuëm'. Let the vowel slide into a short 'uh'.",
+   "sources": [
+    "mwb",
+    "seniorennet"
+   ]
+  },
+  "ee-diph": {
+   "label": "long ee → 'ieë'",
+   "tip": "Long 'ee' (breed) becomes 'ieë' (brieëd): start high like 'ee' in 'see' and drop to 'uh'.",
+   "sources": [
+    "seniorennet"
+   ]
+  },
+  "aa-oa": {
+   "label": "aa → 'oa'",
+   "tip": "Long 'aa' darkens to 'oa' – between English 'law' and 'la' – and may glide to 'ë' (boaërd).",
+   "sources": [
+    "mwb"
+   ]
+  },
+  "g-h": {
+   "label": "g sounds like h",
+   "tip": "A Waregem 'g' is a soft, breathy 'h' sound, never the scraping Dutch 'g'. Contributors note g and h are pronounced alike.",
+   "sources": [
+    "mwb"
+   ]
+  },
+  "h-drop": {
+   "label": "dropped h",
+   "tip": "Initial 'h' is often silent: 'ij' for 'hij', 'ooys' for 'huis'.",
+   "sources": [
+    "hidd",
+    "seniorennet"
+   ]
+  },
+  "sk": {
+   "label": "sch → 'sk'",
+   "tip": "Standard Dutch 'sch' does not exist in Waregems; say 'sk' (skwoan).",
+   "sources": [
+    "mwb"
+   ]
+  },
+  "reduced-en": {
+   "label": "swallowed -en",
+   "tip": "Unstressed '-en' endings shrink to a syllabic 'n': friezn, koaërt'n.",
+   "sources": [
+    "mwb"
+   ]
+  },
+  "french": {
+   "label": "French loan",
+   "tip": "Many everyday words come from French; say them the Flemish way, not with French nasal vowels.",
+   "sources": [
+    "mwb"
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "goenda",
+   "dialect": "goenda",
+   "english": "hello / good day",
+   "dutch": "goedendag",
+   "respelling": "GOON-dah",
+   "category": "greetings",
+   "pos": "phrase",
+   "notes": "Everyday greeting, a contraction of 'goedendag'. In standard Dutch (Netherlands) 'goedendag' sounds stiff; in Waregem 'goenda' is the normal friendly greeting.",
+   "variants": [
+    {
+     "form": "bzoers",
+     "note": "Also listed for 'goedendag' in the same dictionary."
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "goeiendag",
+    "goedendag",
+    "goeie dag",
+    "goenda"
+   ]
+  },
+  {
+   "id": "bzoers",
+   "dialect": "bzoers",
+   "english": "hi / hello",
+   "dutch": "goedendag",
+   "respelling": "bzoors",
+   "category": "greetings",
+   "pos": "phrase",
+   "notes": "Listed as an alternative greeting. It looks like a clipped form of French 'bonjour' (our inference – ask the family whether they use it and for whom).",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "bonjour",
+    "zoers"
+   ]
+  },
+  {
+   "id": "oasteblief",
+   "dialect": "oasteblief",
+   "english": "please / here you go",
+   "dutch": "alstublieft",
+   "respelling": "OAH-stuh-bleef",
+   "category": "politeness",
+   "pos": "phrase",
+   "notes": "Used both for 'please' and when handing something over ('here you are'). Note the dark 'oa' at the start where standard Dutch has 'als-'.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "alstublieft",
+    "asteblieft",
+    "astublieft"
+   ]
+  },
+  {
+   "id": "mirsie",
+   "dialect": "ge zijt mirsie",
+   "english": "thank you (very much)",
+   "dutch": "dank u wel",
+   "respelling": "guh zayt MEER-see",
+   "category": "politeness",
+   "pos": "phrase",
+   "literal": "you are thanks",
+   "notes": "'Mirsie' comes from French 'merci'. 'Ge' is the Flemish 'you'. Standard Dutch would say 'dank u wel'.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "ge zijt merci",
+    "ge zijt mersi",
+    "je zijt merci"
+   ]
+  },
+  {
+   "id": "joak",
+   "dialect": "joak",
+   "english": "yes (I do / I am)",
+   "dutch": "ja (ik)",
+   "respelling": "yoak",
+   "category": "basics",
+   "pos": "particle",
+   "notes": "West Flemish 'conjugates' yes and no for the person you are talking about. Waregem forms listed: joak (I), joagt (you), jojie (he), joas (she), joat (it), joam (we), joagt (you all), joans (they). Answer 'joak' when someone asks whether YOU did something.",
+   "variants": [
+    {
+     "form": "joagt",
+     "note": "yes, you (do)"
+    },
+    {
+     "form": "jojie",
+     "note": "yes, he (does)"
+    },
+    {
+     "form": "joas",
+     "note": "yes, she (does)"
+    },
+    {
+     "form": "joat",
+     "note": "yes, it (does)"
+    },
+    {
+     "form": "joam",
+     "note": "yes, we (do)"
+    },
+    {
+     "form": "joans",
+     "note": "yes, they (do)"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "ja ik",
+    "jaak",
+    "joak"
+   ]
+  },
+  {
+   "id": "neenik",
+   "dialect": "neenik",
+   "english": "no (I don't / I'm not)",
+   "dutch": "nee(n) (ik)",
+   "respelling": "NAY-nik",
+   "category": "basics",
+   "pos": "particle",
+   "notes": "The conjugated 'no'. Waregem forms listed: neenik (I), neegt (you), neenie (he), neez (she), neent (it), neem (we), neenz (they). Further west (e.g. Kortrijk, the Westhoek) you will hear 'nink' instead – a nice example of Waregem sitting between Kortrijk and Deinze.",
+   "variants": [
+    {
+     "form": "neegt",
+     "note": "no, you (don't)"
+    },
+    {
+     "form": "neenie",
+     "note": "no, he (doesn't)"
+    },
+    {
+     "form": "neez",
+     "note": "no, she (doesn't)"
+    },
+    {
+     "form": "neent",
+     "note": "no, it (doesn't)"
+    },
+    {
+     "form": "neem",
+     "note": "no, we (don't)"
+    },
+    {
+     "form": "neenz",
+     "note": "no, they (don't)"
+    }
+   ],
+   "compare": {
+    "westFlemish": "nink (Kortrijk / Westhoek)",
+    "sources": [
+     "bachtendekupe"
+    ]
+   },
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "nee ik",
+    "neen ik",
+    "nenik"
+   ]
+  },
+  {
+   "id": "guldre",
+   "dialect": "guldre",
+   "english": "you (plural), you all",
+   "dutch": "jullie",
+   "respelling": "HUL-druh",
+   "category": "basics",
+   "pos": "pronoun",
+   "notes": "Plural 'you'. The g is the soft Waregem g (close to an h).",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "gulder",
+    "gulle",
+    "gullie",
+    "jullie"
+   ]
+  },
+  {
+   "id": "grooefoadre",
+   "dialect": "grooëfoadre",
+   "english": "grandfather",
+   "dutch": "grootvader",
+   "respelling": "GROO-uh-foa-druh",
+   "category": "family",
+   "pos": "noun",
+   "notes": "Note both features at once: the broken 'ooë' and the dark 'oa'. The 't' of 'groot' disappears.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "grootvader",
+    "grote vader"
+   ]
+  },
+  {
+   "id": "grooemoedre",
+   "dialect": "grooëmoedre",
+   "english": "grandmother",
+   "dutch": "grootmoeder",
+   "respelling": "GROO-uh-moo-druh",
+   "category": "family",
+   "pos": "noun",
+   "notes": "Same pattern as grooëfoadre: '-moedre' with the final -er flipped to -re.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "grootmoeder",
+    "grote moeder"
+   ]
+  },
+  {
+   "id": "broere",
+   "dialect": "broere",
+   "english": "brother",
+   "dutch": "broer",
+   "respelling": "BROO-ruh",
+   "category": "family",
+   "pos": "noun",
+   "notes": "Two syllables, with a final 'uh'.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "broer",
+    "broere"
+   ]
+  },
+  {
+   "id": "kintse",
+   "dialect": "kintse",
+   "english": "little child, kiddo",
+   "dutch": "kindje",
+   "respelling": "KINT-suh",
+   "category": "family",
+   "pos": "noun",
+   "notes": "West Flemish diminutives end in '-tse/-se' where standard Dutch has '-tje/-je'.",
+   "variants": [
+    {
+     "form": "klieën kieneke",
+     "note": "'little kid' – another listed form"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "kindje",
+    "kintse",
+    "kinse"
+   ]
+  },
+  {
+   "id": "kakkernest",
+   "dialect": "de kakkernest",
+   "english": "the youngest child (of a family)",
+   "dutch": "het jongste kind",
+   "respelling": "duh KAK-ker-nest",
+   "category": "family",
+   "pos": "noun",
+   "notes": "Affectionate-teasing word for the baby of the family. Great for family dinners.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "de kakkernest",
+    "kakker nest"
+   ]
+  },
+  {
+   "id": "dzjeezuke",
+   "dialect": "dzjeezuke",
+   "english": "a very well-behaved child, little angel",
+   "dutch": "een heel braaf kind",
+   "respelling": "JAY-zoo-kuh",
+   "category": "family",
+   "pos": "noun",
+   "literal": "little Jesus",
+   "notes": "Literally a diminutive of 'Jezus'. Often said with a wink.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "jezuke",
+    "jeesuke"
+   ]
+  },
+  {
+   "id": "ruffe",
+   "dialect": "ruffe",
+   "english": "rascal, naughty kid (who plays pranks)",
+   "dutch": "deugniet",
+   "respelling": "RUFF-uh",
+   "category": "family",
+   "pos": "noun",
+   "notes": "Listed together with 'loebas' for a child who plays pranks.",
+   "variants": [
+    {
+     "form": "loebas",
+     "note": "also listed (rascal)"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "ruffe",
+    "roffe"
+   ]
+  },
+  {
+   "id": "keendkeel",
+   "dialect": "'t keend zet zijn keel' oopn",
+   "english": "the child is crying its head off",
+   "dutch": "het kind huilt luid",
+   "respelling": "tuh KAYND zet zayn KAYL OHP-n",
+   "category": "family",
+   "pos": "sentence",
+   "literal": "the child sets its throat open",
+   "notes": "'Keend' = kind (child). Note 'oopn' with a swallowed -en.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "het kind zet zijn keel open"
+   ]
+  },
+  {
+   "id": "pintse",
+   "dialect": "pintse",
+   "english": "a small beer, a pint",
+   "dutch": "biertje",
+   "respelling": "PINT-suh",
+   "category": "food",
+   "pos": "noun",
+   "notes": "A 'pint' in Flanders is a small glass of pils (25 cl), not an English pint.",
+   "variants": [
+    {
+     "form": "peentje",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "pintje",
+    "pintse",
+    "pinse"
+   ]
+  },
+  {
+   "id": "pintelieren",
+   "dialect": "pintelieren",
+   "english": "to go drinking beers, have a few pints",
+   "dutch": "bier drinken",
+   "respelling": "pin-tuh-LEE-ruhn",
+   "category": "food",
+   "pos": "verb",
+   "notes": "A playful verb made from 'pint'.",
+   "variants": [
+    {
+     "form": "pottn lekkn",
+     "note": "also listed for 'bier drinken'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "pintelieren",
+    "pinteleren"
+   ]
+  },
+  {
+   "id": "gekooksle",
+   "dialect": "gekooksle",
+   "english": "a hot (cooked) meal",
+   "dutch": "warme maaltijd",
+   "respelling": "huh-KOAK-sluh",
+   "category": "food",
+   "pos": "noun",
+   "notes": "Related to 'koken' (to cook). The initial g is the soft Waregem g.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "gekookte",
+    "gekooksel"
+   ]
+  },
+  {
+   "id": "brooed",
+   "dialect": "brooëd",
+   "english": "bread",
+   "dutch": "brood",
+   "respelling": "BROH-uhd",
+   "category": "food",
+   "pos": "noun",
+   "notes": "The 'oo' of brood is 'almost never a pure oo-sound in Waregem and around' but a diphthong.",
+   "variants": [],
+   "example": {
+    "dialect": "un mesluinie brooëd",
+    "english": "a brown (mixed-grain) bread",
+    "dutch": "een bruin brood"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "brood"
+   ]
+  },
+  {
+   "id": "mesluinie",
+   "dialect": "un mesluinie brooëd",
+   "english": "a brown (mixed-grain) bread",
+   "dutch": "een bruin brood",
+   "respelling": "un mes-LOY-nee BROH-uhd",
+   "category": "food",
+   "pos": "phrase",
+   "notes": "Likely related to Dutch 'masteluin' (mixed wheat-and-rye grain) – our etymological note, not from the source. 'Un' = een (a).",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "ooi"
+   ],
+   "asrHints": [
+    "een bruin brood",
+    "masteluin brood"
+   ]
+  },
+  {
+   "id": "mijnntand",
+   "dialect": "'t es mijn'n tand",
+   "english": "it tastes good / it's just to my taste",
+   "dutch": "het smaakt lekker",
+   "respelling": "tuss MAYN-n TAHNT",
+   "category": "food",
+   "pos": "sentence",
+   "literal": "it is my tooth",
+   "notes": "Say it after the first bite at your in-laws' table. 'Es' = is.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "het is mijn tand",
+    "'t is mijn tand",
+    "tis mijn tand"
+   ]
+  },
+  {
+   "id": "bolf",
+   "dialect": "zijnen bolf vull'n",
+   "english": "to eat a lot, stuff yourself",
+   "dutch": "veel eten",
+   "respelling": "zay-nun BOLF VUL-n",
+   "category": "food",
+   "pos": "phrase",
+   "notes": "'Vull'n' = vullen (to fill). 'Zijnen' is the old masculine possessive.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "woordenorg"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "zijn buik vullen",
+    "zijnen bolf vullen"
+   ]
+  },
+  {
+   "id": "skwoanwere",
+   "dialect": "'t es skwoan were",
+   "english": "it's nice weather",
+   "dutch": "het is mooi weer",
+   "respelling": "tuss SKWAHN WAY-ruh",
+   "category": "weather",
+   "pos": "sentence",
+   "notes": "'Skwoan' = schoon (beautiful, nice): sch → sk and oo → oa. 'Were' = weer (weather), two syllables.",
+   "variants": [
+    {
+     "form": "Tes skwoan were",
+     "note": "spelling as submitted"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "deboosere"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "het is schoon weer",
+    "'t is schoon weer",
+    "tis schoon weer"
+   ]
+  },
+  {
+   "id": "tsievert",
+   "dialect": "'t zievert",
+   "english": "it's drizzling",
+   "dutch": "het motregent",
+   "respelling": "tsee-vert",
+   "category": "weather",
+   "pos": "sentence",
+   "notes": "Submitted as one word 'Tsievert' = 't zievert ('t + zievert). Belgian weather's favourite mode.",
+   "variants": [
+    {
+     "form": "tsievert",
+     "note": "spelling as submitted"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "deboosere"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "het zievert",
+    "'t zievert",
+    "zievert"
+   ]
+  },
+  {
+   "id": "gietwoatre",
+   "dialect": "'t giet woatre",
+   "english": "it's pouring (raining hard)",
+   "dutch": "het regent hard",
+   "respelling": "tuh HEET WOA-truh",
+   "category": "weather",
+   "pos": "sentence",
+   "literal": "it pours water",
+   "notes": "'Giet' (pours) with the soft g; 'woatre' = water with oa.",
+   "variants": [
+    {
+     "form": "'t ree(g)nt goe deure",
+     "note": "'it's raining right through' – also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb",
+    "woordenorg"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "het giet water",
+    "'t giet water"
+   ]
+  },
+  {
+   "id": "goaereenen",
+   "dialect": "'t goaë goaën reeënen",
+   "english": "it's going to rain",
+   "dutch": "het zal gaan regenen",
+   "respelling": "tuh HOA-uh HOA-un RAY-uh-nun",
+   "category": "weather",
+   "pos": "sentence",
+   "notes": "'Goaë goaën' = will go / going to. The g of 'regenen' disappears: 'reeënen'.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "g-h"
+   ],
+   "asrHints": [
+    "het gaat gaan regenen",
+    "het gaat regenen"
+   ]
+  },
+  {
+   "id": "friezn",
+   "dialect": "'t es an 't friezn",
+   "english": "it's freezing",
+   "dutch": "het is aan het vriezen",
+   "respelling": "tuss AHN tuh FREEZ-n",
+   "category": "weather",
+   "pos": "sentence",
+   "notes": "From the listed entry ''t es an 't friezn, reeënen, snieën' (it's freezing, raining, snowing). Flemish uses 'aan het' + verb for 'is ...-ing'.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "het is aan het vriezen",
+    "'t is aan het vriezen"
+   ]
+  },
+  {
+   "id": "reeenen",
+   "dialect": "reeënen",
+   "english": "to rain",
+   "dutch": "regenen",
+   "respelling": "RAY-uh-nun",
+   "category": "weather",
+   "pos": "verb",
+   "notes": "The g between the vowels drops out completely.",
+   "variants": [],
+   "example": {
+    "dialect": "'t goaë goaën reeënen",
+    "english": "it's going to rain",
+    "dutch": "het zal gaan regenen"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "regenen",
+    "reenen"
+   ]
+  },
+  {
+   "id": "snieen",
+   "dialect": "snieën",
+   "english": "to snow",
+   "dutch": "sneeuwen",
+   "respelling": "SNEE-un",
+   "category": "weather",
+   "pos": "verb",
+   "notes": "Compare standard 'sneeuwen'.",
+   "variants": [],
+   "example": {
+    "dialect": "'t es an 't friezn, reeënen, snieën",
+    "english": "it's freezing, raining, snowing",
+    "dutch": "het is aan het vriezen, regenen, sneeuwen"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "sneeuwen",
+    "snieen"
+   ]
+  },
+  {
+   "id": "kousijn",
+   "dialect": "'t wèrd kou sijn",
+   "english": "it's going to be cold",
+   "dutch": "het wordt koud",
+   "respelling": "tuh WERT KOW sayn",
+   "category": "weather",
+   "pos": "sentence",
+   "notes": "A contributor notes Waregem adds 'zijn' ('sijn') in expressions about time and weather ('het wordt koud, nat, zwoel'). Their claim that this is unique to Waregem is unverified.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "het wordt koud zijn",
+    "'t wordt koud"
+   ]
+  },
+  {
+   "id": "taayd",
+   "dialect": "taayd",
+   "english": "time",
+   "dutch": "tijd",
+   "respelling": "taa-eed (like 'tide' with a wider 'a')",
+   "category": "sounds",
+   "pos": "noun",
+   "notes": "Waregem's signature sound. Standard Dutch 'tijd' (ei), generic West Flemish 'tied' (ie), Waregem 'taayd' (aai).",
+   "compare": {
+    "westFlemish": "tied",
+    "sources": [
+     "seniorennet"
+    ]
+   },
+   "variants": [],
+   "example": null,
+   "sources": [
+    "seniorennet",
+    "dialectenboek7"
+   ],
+   "confidence": "academic",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "tijd",
+    "taid"
+   ]
+  },
+  {
+   "id": "ooys",
+   "dialect": "ooys",
+   "english": "house",
+   "dutch": "huis",
+   "respelling": "OH-eess",
+   "category": "sounds",
+   "pos": "noun",
+   "notes": "No h (dropped) and 'ui' → 'ooi'. Generic West Flemish says 'uus'.",
+   "compare": {
+    "westFlemish": "uus",
+    "sources": [
+     "seniorennet"
+    ]
+   },
+   "variants": [],
+   "example": null,
+   "sources": [
+    "seniorennet",
+    "dialectenboek7"
+   ],
+   "confidence": "academic",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "h-drop"
+   ],
+   "asrHints": [
+    "huis",
+    "ooies",
+    "oois"
+   ]
+  },
+  {
+   "id": "brouwk",
+   "dialect": "brouwk",
+   "english": "trousers, pants",
+   "dutch": "broek",
+   "respelling": "BROWK (rhymes with 'cow' + k)",
+   "category": "sounds",
+   "pos": "noun",
+   "notes": "Ghent University research found most Waregem speakers over-diphthongise the vowel of 'broek' – it is a local shibboleth that marks you as Waregem.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "rys2003",
+    "mwb"
+   ],
+   "confidence": "academic",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oe-ouw"
+   ],
+   "asrHints": [
+    "broek",
+    "brouwk",
+    "brouk"
+   ]
+  },
+  {
+   "id": "kouwsn",
+   "dialect": "kouwsn",
+   "english": "socks, stockings",
+   "dutch": "kousen",
+   "respelling": "KOWS-n",
+   "category": "sounds",
+   "pos": "noun",
+   "notes": "Generic West Flemish: 'koesen'. The -en ending is swallowed.",
+   "compare": {
+    "westFlemish": "koesen",
+    "sources": [
+     "seniorennet"
+    ]
+   },
+   "variants": [],
+   "example": null,
+   "sources": [
+    "seniorennet"
+   ],
+   "confidence": "anecdotal",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "kousen"
+   ]
+  },
+  {
+   "id": "brieed",
+   "dialect": "brieëd",
+   "english": "wide, broad",
+   "dutch": "breed",
+   "respelling": "BREE-uhd",
+   "category": "sounds",
+   "pos": "adjective",
+   "notes": "Generic West Flemish: 'brèèd'.",
+   "compare": {
+    "westFlemish": "brèèd",
+    "sources": [
+     "seniorennet"
+    ]
+   },
+   "variants": [],
+   "example": null,
+   "sources": [
+    "seniorennet"
+   ],
+   "confidence": "anecdotal",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "breed",
+    "brieed"
+   ]
+  },
+  {
+   "id": "buuem",
+   "dialect": "buuëm",
+   "english": "tree",
+   "dutch": "boom",
+   "respelling": "BUU-uhm",
+   "category": "sounds",
+   "pos": "noun",
+   "notes": "Generic West Flemish: 'booëm'.",
+   "compare": {
+    "westFlemish": "booëm",
+    "sources": [
+     "seniorennet"
+    ]
+   },
+   "variants": [],
+   "example": null,
+   "sources": [
+    "seniorennet"
+   ],
+   "confidence": "anecdotal",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "boom"
+   ]
+  },
+  {
+   "id": "boaerd",
+   "dialect": "boaërd",
+   "english": "beard",
+   "dutch": "baard",
+   "respelling": "BOA-uhrt",
+   "category": "sounds",
+   "pos": "noun",
+   "notes": "Contributors note long aa is pronounced like this in Waregem.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "baard"
+   ]
+  },
+  {
+   "id": "koaertn",
+   "dialect": "koaërt'n",
+   "english": "(playing) cards; to play cards",
+   "dutch": "kaarten",
+   "respelling": "KOA-uhrt-n",
+   "category": "sounds",
+   "pos": "noun",
+   "notes": "Same aa → oaë pattern as boaërd, with swallowed -en. Card games are a staple of Flemish café life.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "kaarten"
+   ]
+  },
+  {
+   "id": "blomme",
+   "dialect": "blomme",
+   "english": "flower",
+   "dutch": "bloem",
+   "respelling": "BLOM-muh",
+   "category": "sounds",
+   "pos": "noun",
+   "notes": "Short 'o' where standard Dutch has 'oe', plus a final -e.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "bloem",
+    "blomme"
+   ]
+  },
+  {
+   "id": "booen",
+   "dialect": "booën",
+   "english": "beans",
+   "dutch": "bonen",
+   "respelling": "BOH-un",
+   "category": "food",
+   "pos": "noun",
+   "notes": "The n between the vowels disappears and the oo breaks.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "bonen"
+   ]
+  },
+  {
+   "id": "duij",
+   "dialect": "'k ga uij nen duij geven",
+   "english": "I'm going to give you a push",
+   "dutch": "ik ga jou een duw geven",
+   "respelling": "k-HAH OO-ee nun DOO-ee HAY-vun",
+   "category": "sounds",
+   "pos": "sentence",
+   "notes": "Quoted by a local on a forum to show the Waregem sound: 'uij' (you) and 'duij' (push) where West Flemish says 'joe' and 'duw'. Playful, between friends.",
+   "variants": [
+    {
+     "form": "Kga uij nen duij geven",
+     "note": "spelling as posted"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "9lives"
+   ],
+   "confidence": "anecdotal",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "g-h"
+   ],
+   "asrHints": [
+    "ik ga u een duw geven",
+    "ik ga jou een duw geven"
+   ]
+  },
+  {
+   "id": "antijds",
+   "dialect": "an tijds",
+   "english": "right on time",
+   "dutch": "stipt op tijd",
+   "respelling": "ahn TAAYTS",
+   "category": "expressions",
+   "pos": "phrase",
+   "notes": "Spelled with standard 'ij' by the contributor; given Waregem's 'aai' for ij it is probably pronounced 'an taayds' (our inference – check with family).",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "woordenorg"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "aan tijd",
+    "an tijds",
+    "op tijd"
+   ]
+  },
+  {
+   "id": "toppuint",
+   "dialect": "dad es 't toppuint!",
+   "english": "that's the limit! / unbelievable!",
+   "dutch": "dat is het toppunt!",
+   "respelling": "DAHT ess tuh TOP-poynt",
+   "category": "expressions",
+   "pos": "sentence",
+   "notes": "Exasperation or amazement. 'Puint' = punt.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "woordenorg"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "dat is het toppunt",
+    "dat is toppunt"
+   ]
+  },
+  {
+   "id": "marjalankwirk",
+   "dialect": "'t es Màrja lànkwirk",
+   "english": "it's dragging on forever / slow going",
+   "dutch": "het gaat traag vooruit, het sleept lang aan",
+   "respelling": "tuss MAR-ya LANK-wirk",
+   "category": "expressions",
+   "pos": "sentence",
+   "literal": "it's Maria's long-work",
+   "notes": "For anything that takes ages – roadworks, a long speech, waiting for the soup.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "het is maria langwerk"
+   ]
+  },
+  {
+   "id": "keelgat",
+   "dialect": "'t es 'em in 't verkeeërde keelgat uskootn",
+   "english": "it really got to him / he took it badly",
+   "dutch": "het heeft hem zwaar gestoord",
+   "respelling": "tuss um in tuh vur-KAY-ur-duh KAYL-hat us-KOAT-n",
+   "category": "expressions",
+   "pos": "sentence",
+   "literal": "it shot into his wrong throat",
+   "notes": "Compare standard Dutch 'in het verkeerde keelgat schieten'. Note h-drop ('em) and sch → sk in 'uskootn'.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "woordenorg"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "h-drop",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "het is hem in het verkeerde keelgat geschoten"
+   ]
+  },
+  {
+   "id": "meennswa",
+   "dialect": "'t es meen'ns WA da 'k zegge",
+   "english": "what I say goes / my word is law",
+   "dutch": "mijn gedacht is wet",
+   "respelling": "tuss MAYN-ns WAH da k-ZEG-guh",
+   "category": "expressions",
+   "pos": "sentence",
+   "notes": "Said by someone who will not be contradicted – often jokingly by the head of the table.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "woordenorg"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "het is mijn wat dat ik zeg"
+   ]
+  },
+  {
+   "id": "affeseert",
+   "dialect": "'t en affeseert hier nie",
+   "english": "this isn't getting anywhere",
+   "dutch": "het schiet hier niet op",
+   "respelling": "tun ah-fuh-SAYRT eer NEE",
+   "category": "expressions",
+   "pos": "sentence",
+   "notes": "Shows Flemish double negation: 'en ... nie'. 'Hier' loses its h ('ier').",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "french"
+   ],
+   "asrHints": [
+    "het schiet hier niet op"
+   ]
+  },
+  {
+   "id": "apipgeetn",
+   "dialect": "'k oa d'n ap ipgeetn",
+   "english": "my words fell on deaf ears",
+   "dutch": "mijn woorden vielen niet in goede aarde",
+   "respelling": "k-OA dun AHP IP-hayt-n",
+   "category": "expressions",
+   "pos": "sentence",
+   "notes": "Idiomatic; a literal reading would be misleading, so learn it as a whole. 'Ip' = op (on/up) is typical of the region.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "woordenorg"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "ik had den aap opgegeten"
+   ]
+  },
+  {
+   "id": "kuyl",
+   "dialect": "ne kuyl",
+   "english": "a mess, a muddle",
+   "dutch": "warboel",
+   "respelling": "nuh KOYL",
+   "category": "expressions",
+   "pos": "noun",
+   "notes": "'Ne' is the masculine 'a/an'.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "een kuil",
+    "ne kuil"
+   ]
+  },
+  {
+   "id": "triekoo",
+   "dialect": "triekoo",
+   "english": "knitting, knitwear",
+   "dutch": "breiwerk",
+   "respelling": "tree-KOH",
+   "category": "home",
+   "pos": "noun",
+   "notes": "From French 'tricot'.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "tricot",
+    "triko"
+   ]
+  },
+  {
+   "id": "schippere",
+   "dialect": "den schippere lekte zijn lippen af",
+   "english": "the skipper licked his lips",
+   "dutch": "de schipper likte zijn lippen af",
+   "respelling": "dun SKIP-puh-ruh LEK-tuh zayn LIP-pun AF",
+   "category": "older-speech",
+   "pos": "sentence",
+   "notes": "From Ghent University's dialect survey for Waregem, given in 'light Dutchified' spelling (so 'sch' and 'zijn' are written the standard way but spoken the Waregem way). Older-generation speech.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "hidd"
+   ],
+   "confidence": "academic",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "aai"
+   ],
+   "asrHints": [
+    "de schipper likte zijn lippen af"
+   ]
+  },
+  {
+   "id": "verdreigde",
+   "dialect": "ij verdreigde mij me ne stok",
+   "english": "he threatened me with a stick",
+   "dutch": "hij verdreigde mij met een stok",
+   "respelling": "ee vur-DRAY-duh may muh nuh STOK",
+   "category": "older-speech",
+   "pos": "sentence",
+   "notes": "Survey sentence (Ghent University). 'Ij' = hij (h-drop); 'me ne' = met een. 'Verdreigen' is an older word for 'bedreigen' (to threaten).",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "hidd"
+   ],
+   "confidence": "academic",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "hij bedreigde mij met een stok",
+    "hij verdreigde mij met een stok"
+   ]
+  }
+ ]
+}

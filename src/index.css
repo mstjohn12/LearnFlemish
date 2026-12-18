@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply font-display text-ink-900 antialiased; -webkit-tap-highlight-color: transparent; }
+button { touch-action: manipulation; }
+.btn3d { @apply relative select-none rounded-2xl font-extrabold uppercase tracking-wide transition-all duration-100 active:translate-y-[3px] disabled:cursor-not-allowed disabled:opacity-60; }
+.btn3d:active { box-shadow: none !important; }
+.card { @apply rounded-2xl border-2 border-ink-300/40 bg-white; }
+.focus-ring { @apply outline-none focus-visible:ring-4 focus-visible:ring-leie-300; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

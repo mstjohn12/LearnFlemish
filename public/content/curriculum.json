@@ -1,0 +1,245 @@
+{
+  "_about": "Curriculum for the Waregem course. Lessons reference lexicon entry ids. Node kinds: lesson | speaking | review | checkpoint | scenario | awaiting. 'awaiting' nodes are honest placeholders for topics where no Waregem-attested content exists yet: they open the Family Lab so a native speaker can add it. Add units/lessons here without rebuilding the app.",
+  "dialectId": "waregem",
+  "levels": [
+    {
+      "id": "L1", "title": "Foundations", "color": "leie",
+      "units": [
+        {
+          "id": "u-hello", "title": "Hello, Waregem", "subtitle": "Greet people and be polite",
+          "nodes": [
+            { "id": "hello-1", "kind": "lesson", "title": "Greetings", "entries": ["goenda", "bzoers", "oasteblief"] },
+            { "id": "hello-2", "kind": "lesson", "title": "Thank you!", "entries": ["mirsie", "oasteblief", "goenda"] },
+            { "id": "hello-speak", "kind": "speaking", "title": "Say it out loud", "entries": ["goenda", "oasteblief", "mirsie"] },
+            { "id": "hello-yesno", "kind": "lesson", "title": "Yes & no, Flemish style", "entries": ["joak", "neenik", "guldre"],
+              "grammar": "In West Flanders, yes and no are conjugated: you say WHO you are agreeing about. 'Joak' = yes, I (do). 'Jojie' = yes, he (does). 'Neenik' = no, I (don't). Standard Dutch just says 'ja' / 'nee'." },
+            { "id": "hello-review", "kind": "review", "title": "Quick review", "entries": ["goenda", "bzoers", "oasteblief", "mirsie", "joak", "neenik", "guldre"] }
+          ]
+        },
+        {
+          "id": "u-sound", "title": "The Waregem sound", "subtitle": "Vowels that give you away",
+          "intro": "Linguists describe Waregem speech as 'over-diphthongising': where generic West Flemish keeps a long pure vowel (tied, uus), Waregem glides (taayd, ooys). Master these and you will sound local rather than 'Brugs'.",
+          "nodes": [
+            { "id": "sound-1", "kind": "lesson", "title": "taayd & ooys", "entries": ["taayd", "ooys", "brouwk"] },
+            { "id": "sound-speak-1", "kind": "speaking", "title": "Shibboleth: brouwk", "entries": ["brouwk", "taayd", "ooys"] },
+            { "id": "sound-2", "kind": "lesson", "title": "Long vowels that break", "entries": ["brooed", "buuem", "brieed", "kouwsn"] },
+            { "id": "sound-3", "kind": "lesson", "title": "The dark 'oa'", "entries": ["boaerd", "koaertn", "blomme", "booen"] },
+            { "id": "sound-speak-2", "kind": "speaking", "title": "Vowel workout", "entries": ["brooed", "buuem", "brieed", "boaerd", "koaertn"] },
+            { "id": "sound-check", "kind": "checkpoint", "title": "Checkpoint: Foundations", "entries": ["goenda", "oasteblief", "mirsie", "joak", "neenik", "taayd", "ooys", "brouwk", "brooed", "buuem", "boaerd", "kouwsn"] }
+          ]
+        },
+        {
+          "id": "u-numbers", "title": "Numbers & questions", "subtitle": "Counting and asking",
+          "nodes": [
+            { "id": "await-numbers", "kind": "awaiting", "title": "Numbers 1–20", "need": "Waregem forms of the numbers 1–20 (e.g. how do you say 'een, twee, drie', 'vijf' with the aai sound?)" },
+            { "id": "await-questions", "kind": "awaiting", "title": "Basic questions", "need": "Wat? Waar? Hoe? Wanneer? Hoeveel? – and 'Hoe gaat het?' / 'Tot ziens' as your family says them." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2", "title": "Everyday life", "color": "zon",
+      "units": [
+        {
+          "id": "u-family", "title": "The family", "subtitle": "Grandparents, brothers & little rascals",
+          "nodes": [
+            { "id": "family-1", "kind": "lesson", "title": "Grandparents", "entries": ["grooefoadre", "grooemoedre", "broere"] },
+            { "id": "family-2", "kind": "lesson", "title": "The kids", "entries": ["kintse", "kakkernest", "dzjeezuke", "ruffe"] },
+            { "id": "family-speak", "kind": "speaking", "title": "Family names out loud", "entries": ["grooefoadre", "grooemoedre", "kintse", "kakkernest"] },
+            { "id": "await-inlaws", "kind": "awaiting", "title": "In-laws & partners", "need": "Words for wife/husband, schoonmoeder/schoonvader, schoonbroer/schoonzus, nonkel/tante as used in the family." },
+            { "id": "family-review", "kind": "review", "title": "Family review", "entries": ["grooefoadre", "grooemoedre", "broere", "kintse", "kakkernest", "dzjeezuke", "ruffe", "keendkeel"] }
+          ]
+        },
+        {
+          "id": "u-food", "title": "Food & drinks", "subtitle": "Bread, beans & a pintse",
+          "nodes": [
+            { "id": "food-1", "kind": "lesson", "title": "At the table", "entries": ["brooed", "mesluinie", "booen", "gekooksle"] },
+            { "id": "food-2", "kind": "lesson", "title": "A pintse", "entries": ["pintse", "pintelieren", "mijnntand"] },
+            { "id": "food-speak", "kind": "speaking", "title": "Compliment the cook", "entries": ["mijnntand", "pintse", "gekooksle", "oasteblief"] },
+            { "id": "food-3", "kind": "lesson", "title": "Eating well", "entries": ["bolf", "mijnntand", "gekooksle"] }
+          ]
+        },
+        {
+          "id": "u-weather", "title": "Weather talk", "subtitle": "Every Flemish conversation starts here",
+          "nodes": [
+            { "id": "weather-1", "kind": "lesson", "title": "Nice or not?", "entries": ["skwoanwere", "tsievert", "gietwoatre"] },
+            { "id": "weather-2", "kind": "lesson", "title": "Rain, frost & snow", "entries": ["goaereenen", "friezn", "reeenen", "snieen", "kousijn"] },
+            { "id": "weather-speak", "kind": "speaking", "title": "Weather sentences", "entries": ["skwoanwere", "tsievert", "gietwoatre", "goaereenen"] },
+            { "id": "weather-check", "kind": "checkpoint", "title": "Checkpoint: Everyday life", "entries": ["grooefoadre", "grooemoedre", "kintse", "ruffe", "pintse", "mijnntand", "brooed", "skwoanwere", "tsievert", "gietwoatre", "goaereenen", "friezn"] }
+          ]
+        },
+        {
+          "id": "u-home", "title": "Home, shops & time", "subtitle": "Around the house and in town",
+          "nodes": [
+            { "id": "home-1", "kind": "lesson", "title": "Around the house", "entries": ["ooys", "triekoo", "kouwsn", "brouwk"] },
+            { "id": "await-shop", "kind": "awaiting", "title": "In the shop", "need": "Phrases your family uses at the bakker, beenhouwer, supermarket: asking for things, 'hoeveel is 't?', paying." },
+            { "id": "await-time", "kind": "awaiting", "title": "Days & times", "need": "Days of the week, 'vandaag/morgen/gisteren', telling the time – with Waregem pronunciation." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3", "title": "Everyday conversations", "color": "koraal",
+      "units": [
+        {
+          "id": "u-conv1", "title": "First conversations", "subtitle": "Put it together",
+          "nodes": [
+            { "id": "scn-inlaws", "kind": "scenario", "title": "Sunday at the in-laws", "scenario": "sunday-inlaws" },
+            { "id": "scn-cafe", "kind": "scenario", "title": "In the café", "scenario": "cafe" },
+            { "id": "scn-neighbour", "kind": "scenario", "title": "Over the hedge", "scenario": "neighbour-weather" },
+            { "id": "conv-review", "kind": "review", "title": "Conversation review", "entries": ["goenda", "mirsie", "oasteblief", "pintse", "mijnntand", "skwoanwere", "tsievert", "goaereenen", "joak", "neenik"] }
+          ]
+        },
+        {
+          "id": "u-about-me", "title": "About yourself", "subtitle": "Introductions, work, likes",
+          "nodes": [
+            { "id": "await-intro", "kind": "awaiting", "title": "Introducing yourself", "need": "'Ik ben ...', 'ik woon in ...', 'ik kom van ...' – how would your family introduce you?" },
+            { "id": "await-work", "kind": "awaiting", "title": "Talking about work", "need": "'Wat doe je voor werk?', 'ik werk bij ...', 'ik ben moe'." },
+            { "id": "await-likes", "kind": "awaiting", "title": "Likes & dislikes", "need": "'Ik doe dat graag', 'dat is lekker', 'dat zie ik niet zitten'." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L4", "title": "Family & social life", "color": "pruim",
+      "units": [
+        {
+          "id": "u-kids", "title": "Kids & family humour", "subtitle": "Teasing with love",
+          "nodes": [
+            { "id": "kids-1", "kind": "lesson", "title": "Angels & rascals", "entries": ["dzjeezuke", "ruffe", "kakkernest", "keendkeel"] },
+            { "id": "kids-speak", "kind": "speaking", "title": "Say it at dinner", "entries": ["keendkeel", "dzjeezuke", "ruffe"] },
+            { "id": "await-jokes", "kind": "awaiting", "title": "Family jokes", "need": "Jokes, teasing phrases and nicknames the family really uses." },
+            { "id": "await-invite", "kind": "awaiting", "title": "Invitations & visits", "need": "'Kom binnen', 'zet u', 'wilt ge iets drinken?', 'tot de volgende keer'." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L5", "title": "Intermediate conversations", "color": "leie",
+      "units": [
+        {
+          "id": "u-older", "title": "Listening to older speakers", "subtitle": "Survey sentences from Ghent University",
+          "intro": "These sentences come from the Blancquaert dialect survey for Waregem (Kloeke O080). They are written in a 'light Dutchified' spelling – the spoken form is more dialectal than it looks.",
+          "nodes": [
+            { "id": "older-1", "kind": "lesson", "title": "Survey sentences", "entries": ["schippere", "verdreigde", "duij"] },
+            { "id": "older-speak", "kind": "speaking", "title": "Long sentences", "entries": ["schippere", "verdreigde", "duij", "keelgat"] },
+            { "id": "await-past", "kind": "awaiting", "title": "Past & future", "need": "How the family talks about yesterday and tomorrow: 'ik heb ... gedaan', 'we gaan ...'." },
+            { "id": "await-feelings", "kind": "awaiting", "title": "Feelings & opinions", "need": "'Ik ben content', 'ik vind dat ...', 'da's spijtig'." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L6", "title": "Local fluency", "color": "koraal",
+      "units": [
+        {
+          "id": "u-idioms", "title": "Idioms & sayings", "subtitle": "Sound like you grew up here",
+          "nodes": [
+            { "id": "idioms-1", "kind": "lesson", "title": "Exasperation", "entries": ["toppuint", "marjalankwirk", "affeseert"] },
+            { "id": "idioms-2", "kind": "lesson", "title": "Strong opinions", "entries": ["meennswa", "keelgat", "apipgeetn"] },
+            { "id": "idioms-3", "kind": "lesson", "title": "Odds & ends", "entries": ["antijds", "kuyl", "triekoo", "bolf"] },
+            { "id": "idioms-speak", "kind": "speaking", "title": "Idioms out loud", "entries": ["toppuint", "marjalankwirk", "meennswa", "affeseert"] },
+            { "id": "final-check", "kind": "checkpoint", "title": "Final checkpoint", "entries": ["toppuint", "marjalankwirk", "affeseert", "meennswa", "keelgat", "apipgeetn", "antijds", "kuyl", "schippere", "verdreigde", "taayd", "brouwk"] }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "sunday-inlaws": {
+      "title": "Sunday at the in-laws",
+      "setting": "You ring the bell of your in-laws' house in Waregem. Your father-in-law opens the door.",
+      "note": "Dialogue lines use only attested Waregem phrases; the English narration fills the gaps. Ask your family how THEY would say the rest – then add it in the Family Lab.",
+      "steps": [
+        { "type": "line", "speaker": "Father-in-law", "entry": "goenda" },
+        { "type": "choice", "prompt": "Greet him back.", "options": [
+          { "entry": "goenda", "correct": true, "feedback": "Perfect – 'goenda' back is the natural reply." },
+          { "entry": "mirsie", "correct": false, "feedback": "'Ge zijt mirsie' means thank you – nothing to thank him for yet!" },
+          { "entry": "tsievert", "correct": false, "feedback": "That means 'it's drizzling'. A greeting first!" }
+        ] },
+        { "type": "narration", "text": "Inside, he glances at the grey sky through the window and grumbles:" },
+        { "type": "line", "speaker": "Father-in-law", "entry": "tsievert" },
+        { "type": "choice", "prompt": "Keep the weather talk going.", "options": [
+          { "entry": "goaereenen", "correct": true, "feedback": "Natural follow-up: 'it's going to rain'. Flemish small talk loves pessimism about the weather." },
+          { "entry": "skwoanwere", "correct": false, "feedback": "'It's nice weather' – he just said it's drizzling. You'd get a funny look." },
+          { "entry": "kakkernest", "correct": false, "feedback": "That's 'the youngest child' – a bit random here." }
+        ] },
+        { "type": "narration", "text": "Your mother-in-law brings you a small glass of beer:" },
+        { "type": "line", "speaker": "Mother-in-law", "entry": "oasteblief" },
+        { "type": "choice", "prompt": "Thank her.", "options": [
+          { "entry": "mirsie", "correct": true, "feedback": "'Ge zijt mirsie' – thank you very much." },
+          { "entry": "oasteblief", "correct": false, "feedback": "She said 'here you go'; you answer with thanks, not 'please'." },
+          { "entry": "neenik", "correct": false, "feedback": "'Neenik' = no, I don't. Refusing a pintse? Brave." }
+        ] },
+        { "type": "narration", "text": "Later, at the table, you taste her soup. Time for a compliment:" },
+        { "type": "choice", "prompt": "Say it tastes great.", "options": [
+          { "entry": "mijnntand", "correct": true, "feedback": "''t Es mijn'n tand' – literally 'it's my tooth'. She'll beam." },
+          { "entry": "toppuint", "correct": false, "feedback": "'That's the limit!' – sounds like a complaint about the soup." },
+          { "entry": "kuyl", "correct": false, "feedback": "'A mess'. Not what you want to call the soup." }
+        ] },
+        { "type": "narration", "text": "Your youngest nephew is running laps round the table, giggling." },
+        { "type": "choice", "prompt": "What could you call him (affectionately)?", "options": [
+          { "entry": "ruffe", "correct": true, "feedback": "'Ruffe' – a little rascal. And if he is the youngest, he's also 'de kakkernest'." },
+          { "entry": "dzjeezuke", "correct": false, "feedback": "'Dzjeezuke' is a perfectly behaved child – not this one!" },
+          { "entry": "grooefoadre", "correct": false, "feedback": "That's grandfather." }
+        ] }
+      ]
+    },
+    "cafe": {
+      "title": "In the café",
+      "setting": "A brown café near the Waregem market square. Your brother-in-law waves you over.",
+      "note": "Built only from attested phrases. Orders and prices are pending native input.",
+      "steps": [
+        { "type": "line", "speaker": "Brother-in-law", "entry": "goenda" },
+        { "type": "choice", "prompt": "Reply.", "options": [
+          { "entry": "goenda", "correct": true, "feedback": "Goenda!" },
+          { "entry": "friezn", "correct": false, "feedback": "'It's freezing' – maybe true, but greet him first." }
+        ] },
+        { "type": "narration", "text": "He asks if you're up for a few beers tonight – using the Waregem verb:" },
+        { "type": "line", "speaker": "Brother-in-law", "entry": "pintelieren" },
+        { "type": "choice", "prompt": "Say 'yes, I am'.", "options": [
+          { "entry": "joak", "correct": true, "feedback": "'Joak' – yes, I (am). The conjugated yes!" },
+          { "text": "jojie", "english": "yes, he (does)", "correct": false, "feedback": "'Jojie' = yes, HE does. You're talking about yourself: 'joak'." },
+          { "entry": "neenik", "correct": false, "feedback": "'Neenik' = no, I'm not. He'll be disappointed." }
+        ] },
+        { "type": "narration", "text": "The waiter puts two small glasses down." },
+        { "type": "line", "speaker": "Waiter", "entry": "oasteblief" },
+        { "type": "choice", "prompt": "What did the waiter bring?", "options": [
+          { "entry": "pintse", "correct": true, "feedback": "Two 'pintses' – small Flemish beers." },
+          { "entry": "gekooksle", "correct": false, "feedback": "That's a hot meal." },
+          { "entry": "triekoo", "correct": false, "feedback": "That's knitting!" }
+        ] },
+        { "type": "narration", "text": "Two hours and several rounds later, the card game is still going…" },
+        { "type": "choice", "prompt": "Grumble that it's dragging on forever.", "options": [
+          { "entry": "marjalankwirk", "correct": true, "feedback": "''t Es Màrja lànkwirk!' Everyone laughs." },
+          { "entry": "antijds", "correct": false, "feedback": "'Right on time' – the opposite of what you mean." }
+        ] }
+      ]
+    },
+    "neighbour-weather": {
+      "title": "Over the hedge",
+      "setting": "Your in-laws' neighbour is trimming the hedge as you walk past.",
+      "note": "Weather small talk using attested phrases only.",
+      "steps": [
+        { "type": "line", "speaker": "Neighbour", "entry": "skwoanwere" },
+        { "type": "choice", "prompt": "What did she say?", "mode": "meaning", "options": [
+          { "entry": "skwoanwere", "text": "It's nice weather", "correct": true, "feedback": "Yes – 'skwoan' = schoon = nice." },
+          { "entry": "gietwoatre", "text": "It's pouring", "correct": false, "feedback": "That would be ''t giet woatre'." },
+          { "entry": "friezn", "text": "It's freezing", "correct": false, "feedback": "That would be ''t es an 't friezn'." }
+        ] },
+        { "type": "narration", "text": "You see dark clouds rolling in from the Leie. Warn her:" },
+        { "type": "choice", "prompt": "Say it's going to rain.", "options": [
+          { "entry": "goaereenen", "correct": true, "feedback": "''t Goaë goaën reeënen.' Good eye." },
+          { "entry": "kousijn", "correct": false, "feedback": "That's 'it's going to be cold'. Close, but you meant rain." },
+          { "entry": "tsievert", "correct": false, "feedback": "'It's drizzling' – it isn't yet." }
+        ] },
+        { "type": "narration", "text": "Ten minutes later it is bucketing down. She shouts from the doorway:" },
+        { "type": "line", "speaker": "Neighbour", "entry": "gietwoatre" },
+        { "type": "choice", "prompt": "What's happening?", "mode": "meaning", "options": [
+          { "entry": "gietwoatre", "text": "It's pouring with rain", "correct": true, "feedback": "Literally 'it pours water'." },
+          { "entry": "tsievert", "text": "It's drizzling a little", "correct": false, "feedback": "Drizzle is ''t zievert'." }
+        ] }
+      ]
+    }
+  }
+}

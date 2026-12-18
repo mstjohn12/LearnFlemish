@@ -5,7 +5,7 @@ import type { Content, Curriculum, LexEntry, Lexicon, Source, Unit } from './typ
  * added without rebuilding. Family-Lab entries (stored locally / in Supabase) are
  * merged on top and get their own unit at the end of the path.
  */
-export async function fetchContent(base = '/content'): Promise<{ lexicon: Lexicon; curriculum: Curriculum; sources: Source[] }> {
+export async function fetchContent(base = `${import.meta.env.BASE_URL}content`): Promise<{ lexicon: Lexicon; curriculum: Curriculum; sources: Source[] }> {
   const [lexicon, curriculum, sources] = await Promise.all([
     fetch(`${base}/lexicon.json`).then((r) => r.json()),
     fetch(`${base}/curriculum.json`).then((r) => r.json()),

@@ -73,7 +73,8 @@ export const curatedProvider: AudioProvider = {
   async resolve(entry) {
     const clip = entry.audio.find((a) => !a.src.startsWith('idb:'));
     if (!clip) return null;
-    return elementPlayable('curated', clip, async () => clip.src, async () => fetch(clip.src).then((r) => (r.ok ? r.blob() : null)).catch(() => null));
+    const url = clip.src.startsWith('/') ? import.meta.env.BASE_URL + clip.src.slice(1) : clip.src;
+    return elementPlayable('curated', clip, async () => url, async () => fetch(url).then((r) => (r.ok ? r.blob() : null)).catch(() => null));
   },
 };
 

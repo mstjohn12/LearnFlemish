@@ -1,6 +1,6 @@
 {
  "_about": "Waregem dialect reference database. RULE: only forms a source attributes to Waregem go in 'dialect'. Generic West Flemish forms appear only in 'compare' fields. 'respelling' is our approximation for English speakers, derived from the source spelling, and is NOT native-verified. 'audio' lists recorded clips (files in /public/audio); empty = no authentic recording yet (the app then offers clearly-labelled synthetic speech or a family recording).",
- "version": 2,
+ "version": 3,
  "dialectId": "waregem",
  "features": {
   "aai": {
@@ -6298,6 +6298,4833 @@
    "asrHints": [
     "kruisje",
     "seinewaarietje"
+   ]
+  },
+  {
+   "id": "v-goan",
+   "dialect": "goan",
+   "english": "to go",
+   "dutch": "gaan",
+   "respelling": "HOAN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Everywhere in the list: 'goan dien'n', 'ip skok goan', ''t goa doar 'n wiel ofluuëpn'. Listed under 'op stap gaan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "ip skok goan",
+    "english": "to go out on the town"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "gaan"
+   ]
+  },
+  {
+   "id": "v-doen",
+   "dialect": "doen",
+   "english": "to do",
+   "dutch": "doen",
+   "respelling": "DOON",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Same as standard Dutch, but note West Flemish 'doen' for 'make': ''n pieske doen' (have a wee), ''n toerke doen' (go for a spin). Listed under 'een rondritje maken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "'n toerke doen",
+    "english": "go for a little ride"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "doen"
+   ]
+  },
+  {
+   "id": "v-moakn",
+   "dialect": "moakn",
+   "english": "to make",
+   "dutch": "maken",
+   "respelling": "MOAK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also spelt 'mokn' / 'mok'n' in other phrases ('ne zwoai mok'n' = take a bend). Listed under 'koffie zetten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "mokn",
+     "note": "in 'de flasse soldoat mokn'"
+    },
+    {
+     "form": "mok'n",
+     "note": "in 'ne zwoai mok'n'"
+    }
+   ],
+   "example": {
+    "dialect": "kaffie moakn",
+    "english": "make coffee"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "maken"
+   ]
+  },
+  {
+   "id": "v-zegn",
+   "dialect": "zegn",
+   "english": "to say",
+   "dutch": "zeggen",
+   "respelling": "ZEG-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'zegg'n', 'zeg'n'. 'G' eet ier niets te zegn!' = you've no say here! Listed under 'jij hebt hier geen spreekrecht!' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "zegg'n",
+     "note": "in 'dad es tooch iets te zegg'n'"
+    },
+    {
+     "form": "zeg'n",
+     "note": "in 'oe zoe 'k 't moet'n zeg'n'"
+    }
+   ],
+   "example": {
+    "dialect": "g' eet ier niets te zegn!",
+    "english": "you've got no say here!"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "zeggen"
+   ]
+  },
+  {
+   "id": "v-weetn",
+   "dialect": "weet'n",
+   "english": "to know",
+   "dutch": "weten",
+   "respelling": "WAYT-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from the listed phrase 'niemer weet'n hoe dat 't skeeët' (not knowing what's going on any more). Also 'weetn'. Listed under 'beginnen te dementeren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "weetn",
+     "note": "in 'van wantn weetn'"
+    }
+   ],
+   "example": {
+    "dialect": "entwa weet'n van oor'n ze(g)n",
+    "english": "to know something via the grapevine"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "weten"
+   ]
+  },
+  {
+   "id": "v-koomn",
+   "dialect": "koomn",
+   "english": "to come; to become",
+   "dutch": "komen",
+   "respelling": "KOAM-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from 'rooë koomn van skomte' (go red with shame). Also 'koom'n'. Listed under 'beschaamd worden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "koom'n",
+     "note": "in 'ge moet 'r moar ip koom'n'"
+    }
+   ],
+   "example": {
+    "dialect": "rooë koomn van skomte",
+    "english": "to go red with shame"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "komen"
+   ]
+  },
+  {
+   "id": "v-zittn",
+   "dialect": "zitt'n",
+   "english": "to sit; to be (somewhere)",
+   "dutch": "zitten",
+   "respelling": "ZIT-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Zitt'n' is used much like 'be': 'me zitt'n and'n travoo' = we're in the middle of works. Also 'zitn'. Listed under 'we zijn aan grote werken bezig' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "zitn",
+     "note": "in 'in dn truk zitn' (sit in a draught)"
+    }
+   ],
+   "example": {
+    "dialect": "in dn truk zitn",
+    "english": "to sit in a draught"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "zitten"
+   ]
+  },
+  {
+   "id": "v-loatn",
+   "dialect": "loat'n",
+   "english": "to let, to leave",
+   "dutch": "laten",
+   "respelling": "LOAT-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from 'loat'n skied'n' (let it be). Listed under 'er niet mee voortdoen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "loat'n skied'n",
+    "english": "to let it go, drop it"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "laten"
+   ]
+  },
+  {
+   "id": "v-kuinn",
+   "dialect": "kuinn",
+   "english": "can, to be able to",
+   "dutch": "kunnen",
+   "respelling": "KOYN-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from 'iemand nie kuinn zien' (can't stand someone). Note ui-like vowel where Dutch has u. Listed under 'afkeer voelen voor iemand' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "iemand nie kuinn zien",
+    "english": "can't stand someone"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "kunnen"
+   ]
+  },
+  {
+   "id": "v-oln",
+   "dialect": "oln",
+   "english": "to fetch, to get",
+   "dutch": "halen",
+   "respelling": "OLN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from 'mijn winkelwoare goan oln' (go and get my shopping). h dropped, aa → o. Listed under 'mijn boodschappen doen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "mijn winkelwoare goan oln",
+    "english": "go and get my shopping"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "halen"
+   ]
+  },
+  {
+   "id": "v-sloan",
+   "dialect": "sloan",
+   "english": "to hit, to strike",
+   "dutch": "slaan",
+   "respelling": "SLOAN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from listed phrases. Listed under 'spijkers met koppen slaan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "'n kruise sloan",
+    "english": "to make a quick sign of the cross"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "slaan"
+   ]
+  },
+  {
+   "id": "v-voln",
+   "dialect": "voln",
+   "english": "to fall",
+   "dutch": "vallen",
+   "respelling": "VOLN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from 'slaggelings omverre voln' (fall flat on your back). Listed under 'achterover vallen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "slaggelings omverre voln",
+    "english": "to fall flat on your back"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "vallen"
+   ]
+  },
+  {
+   "id": "v-krijn",
+   "dialect": "krij'n",
+   "english": "to get, to receive",
+   "dutch": "krijgen",
+   "respelling": "KRAY-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "The g between vowels disappears. Listed under 'klap om de oren krijgen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "lap rond ui ooër'n krij'n",
+    "english": "to get a clip round the ear"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai",
+    "g-h"
+   ],
+   "asrHints": [
+    "krijgen"
+   ]
+  },
+  {
+   "id": "v-trekkn",
+   "dialect": "trekk'n",
+   "english": "to pull; to leave",
+   "dutch": "trekken",
+   "respelling": "TREK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'D'r vanonder trekk'n' = to slip away from a party. Listed under 'het gezelschap, het feest, verlaten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "trek'n",
+     "note": "in 'stroeitsje trek'n'"
+    }
+   ],
+   "example": {
+    "dialect": "d'r vanonder trekk'n",
+    "english": "to slip away (from a party)"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "trekken"
+   ]
+  },
+  {
+   "id": "v-rijn",
+   "dialect": "rij'n",
+   "english": "to ride, to drive",
+   "dutch": "rijden",
+   "respelling": "RAY-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "The d disappears: rij'n. Listed under 'fietsen (ww.)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "mee de veelo rij'n",
+    "english": "to go by bike"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "rijden"
+   ]
+  },
+  {
+   "id": "v-speeln",
+   "dialect": "speel'n",
+   "english": "to play",
+   "dutch": "spelen",
+   "respelling": "SPAYL-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'speeln'. Listed under 'verstoppertje spelen (kinderen)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "speeln",
+     "note": "in 'duikske speeln'"
+    }
+   ],
+   "example": {
+    "dialect": "doikske speel'n",
+    "english": "to play hide-and-seek"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "spelen"
+   ]
+  },
+  {
+   "id": "v-smijtn",
+   "dialect": "smijt'n",
+   "english": "to throw",
+   "dutch": "smijten / gooien",
+   "respelling": "SMAYT-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from ''k goa mij smijt'n' (I'm going to take the plunge). 'Zwier'n' is also used for throwing ('zwiert em boit'n'). Listed under 'ik ga mij riskeren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "'k goa mij smijt'n",
+    "english": "I'm going for it"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "smijten"
+   ]
+  },
+  {
+   "id": "v-zwijn",
+   "dialect": "zwij'n",
+   "english": "to be quiet",
+   "dutch": "zwijgen",
+   "respelling": "ZWAY-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from 'goi je nui allemolle ne keè zwij'n' (will you all be quiet for once). Listed under 'wilt u nu allemaal eens zwijgen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "goi je nui allemolle ne keè zwij'n",
+    "english": "will you all be quiet for once!"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai",
+    "g-h"
+   ],
+   "asrHints": [
+    "zwijgen"
+   ]
+  },
+  {
+   "id": "v-eetn",
+   "dialect": "eet'n",
+   "english": "to eat",
+   "dutch": "eten",
+   "respelling": "AYT-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'eetn'. Listed under 'grote porties eten verorberen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "eetn",
+     "note": "in ''t eetn vol frieë in de smoake'"
+    }
+   ],
+   "example": {
+    "dialect": "eet'n link nen dijkedelvre",
+    "english": "to eat like a ditch-digger"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "eten"
+   ]
+  },
+  {
+   "id": "v-skietn",
+   "dialect": "skietn",
+   "english": "to shoot",
+   "dutch": "schieten",
+   "respelling": "SKEET-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "sch → sk. 'Oyt zijn kramm'n skietn' = to fly off the handle. Listed under 'driftig worden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "oyt zijn kramm'n skietn",
+    "english": "to lose your temper"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "schieten"
+   ]
+  },
+  {
+   "id": "v-ouwn",
+   "dialect": "ouwn",
+   "english": "to hold, to keep",
+   "dutch": "houden",
+   "respelling": "OWN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "h dropped, d dropped. Also 'ouw'n': 'de koave recht ouw'n' = keep the household budget straight. Listed under 'zijn paasplicht vervullen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "ouw'n",
+     "note": "in 'de koave recht ouw'n'"
+    }
+   ],
+   "example": {
+    "dialect": "de koave recht ouw'n",
+    "english": "to keep the household budget straight"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "houden"
+   ]
+  },
+  {
+   "id": "v-vangn",
+   "dialect": "vang'n",
+   "english": "to catch",
+   "dutch": "vangen",
+   "respelling": "VANG-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'verkoudheid opdoen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "een kouwe vang'n",
+    "english": "to catch a cold"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "vangen"
+   ]
+  },
+  {
+   "id": "v-zettn",
+   "dialect": "zett'n",
+   "english": "to put, to set",
+   "dutch": "zetten",
+   "respelling": "ZET-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Zet oy' = sit down; 'zet da wig' = put that away. Listed under 'iemand met iets opschepen (sluw)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "iemand bij de viede zett'n",
+    "english": "to saddle someone with something"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "zetten"
+   ]
+  },
+  {
+   "id": "v-kennn",
+   "dialect": "kenn'n",
+   "english": "to know (a person, a skill)",
+   "dutch": "kennen",
+   "respelling": "KEN-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'er handeling van hebben' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "zijne stiel kenn'n",
+    "english": "to know your trade"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "kennen"
+   ]
+  },
+  {
+   "id": "v-werrn",
+   "dialect": "werr'n",
+   "english": "to become",
+   "dutch": "worden",
+   "respelling": "WER-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'wird'n': ''t goë agank zoomre wird'n zijn' = it'll soon be summer. Listed under 'gewaarworden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "wird'n",
+     "note": "in ''t goë agank zoomre wird'n zijn'"
+    }
+   ],
+   "example": {
+    "dialect": "gewoare werr'n",
+    "english": "to notice, become aware"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "worden",
+    "werden"
+   ]
+  },
+  {
+   "id": "v-laen",
+   "dialect": "la'en",
+   "english": "to laugh",
+   "dutch": "lachen",
+   "respelling": "LAH-un",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "The ch disappears completely. Listed under 'gul en hartelijk lachen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "la'en link 'n paptoarte",
+    "english": "to laugh heartily"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "lachen"
+   ]
+  },
+  {
+   "id": "v-leeern",
+   "dialect": "leeërn",
+   "english": "to learn; to teach",
+   "dutch": "leren",
+   "respelling": "LAY-urn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from 'ie goa 't noeit leeërn' (he'll never learn). Listed under 'iemand tevergeefs iets aanleren / aantonen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "ie goa 't noeit leeërn",
+    "english": "he'll never learn"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "leren"
+   ]
+  },
+  {
+   "id": "v-zien",
+   "dialect": "zien",
+   "english": "to see",
+   "dutch": "zien",
+   "respelling": "ZEEN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "See also the full 'ik zie, ik zooëge, 'k ee gezien'. Listed under 'afkeer voelen voor iemand' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "iemand nie kuinn zien",
+    "english": "can't stand someone"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "zien"
+   ]
+  },
+  {
+   "id": "v-zoukn",
+   "dialect": "zouk'n",
+   "english": "to look for",
+   "dutch": "zoeken",
+   "respelling": "ZOWK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "oe → ou, as in 'brouwk'. Listed under 'vitten, twisten, ruzie zoeken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "mizeerie zouk'n",
+    "english": "to look for trouble"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oe-ouw",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "zoeken"
+   ]
+  },
+  {
+   "id": "v-bekijkn",
+   "dialect": "bekijk'n",
+   "english": "to look at",
+   "dutch": "bekijken",
+   "respelling": "buh-KAYK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'iemand minachtend ontwijken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "iemand skeeëf bekijk'n",
+    "english": "to look askance at someone"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "bekijken"
+   ]
+  },
+  {
+   "id": "v-gietn",
+   "dialect": "gietn",
+   "english": "to pour",
+   "dutch": "gieten",
+   "respelling": "HEET-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Compare ''t giet woatre' (it's pouring). Listed under 'opdrinken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "in zijn lèze gietn",
+    "english": "to knock back a drink"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "gieten"
+   ]
+  },
+  {
+   "id": "v-stekkn",
+   "dialect": "stekk'n",
+   "english": "to put; to catch",
+   "dutch": "steken",
+   "respelling": "STEK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Vaste stekken' = to grab hold. Listed under 'ik kon hem vangen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "'k oad'n te stekk'n",
+    "english": "I had him (caught him)"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "steken"
+   ]
+  },
+  {
+   "id": "v-helpn",
+   "dialect": "help'n",
+   "english": "to help",
+   "dutch": "helpen",
+   "respelling": "HELP-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Form taken from 'noar de voantjes help'n' (to mess up). Listed under 'verknoeien' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "noar de voantjes help'n",
+    "english": "to mess something up"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "helpen"
+   ]
+  },
+  {
+   "id": "v-ipeffn",
+   "dialect": "ipeff'n",
+   "english": "to get up, to lift",
+   "dutch": "opheffen / opstaan",
+   "respelling": "IP-ef-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Informal phrase: 'me goan oes gat ipeff'n' = time we got going (literally lift our behinds). Listed under 'we gaan opstaan (om te vertrekken)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "me goan oes gat ipeff'n",
+    "english": "time we made a move"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "opheffen"
+   ]
+  },
+  {
+   "id": "v-droan",
+   "dialect": "droa'n",
+   "english": "to wear, to carry",
+   "dutch": "dragen",
+   "respelling": "DROA-un",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "g disappears between vowels. Listed under 'Iemand is lelijk' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "Ie mag woapens droa'n",
+    "english": "he's no oil painting (jokey)"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "g-h"
+   ],
+   "asrHints": [
+    "dragen"
+   ]
+  },
+  {
+   "id": "v-toedoen",
+   "dialect": "toedoen",
+   "english": "to close, to shut",
+   "dutch": "sluiten",
+   "respelling": "TOO-doon",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Literally 'to-do': 'de deure toedoen'. Listed under 'sluiten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": {
+    "dialect": "de deure toedoen",
+    "english": "to close the door"
+   },
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "toedoen",
+    "sluiten"
+   ]
+  },
+  {
+   "id": "v-weunn",
+   "dialect": "weun'n",
+   "english": "to live (somewhere)",
+   "dutch": "wonen",
+   "respelling": "WUHN-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Waar woon je?' isn't listed yet – ask the family. Listed under 'wonen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "wonen"
+   ]
+  },
+  {
+   "id": "v-beguinn",
+   "dialect": "beguin'n",
+   "english": "to begin",
+   "dutch": "beginnen",
+   "respelling": "buh-HOYN-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Past tense 'begoste' (began). Listed under 'beginnen, begon, begonnen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "begoste",
+     "note": "past tense"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "beginnen"
+   ]
+  },
+  {
+   "id": "v-irbeguinn",
+   "dialect": "irbeguin'n",
+   "english": "to start again",
+   "dutch": "herbeginnen",
+   "respelling": "ir-buh-HOYN-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "h dropped, e → i: 'ir-'. Listed under 'herbeginnen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "g-h"
+   ],
+   "asrHints": [
+    "herbeginnen"
+   ]
+  },
+  {
+   "id": "v-genaokn",
+   "dialect": "genaok'n",
+   "english": "to touch",
+   "dutch": "aanraken",
+   "respelling": "huh-NOAK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'toesjeer'n' (French 'toucher') and 'ankoom'n'. Listed under 'aanraken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "toesjeer'n",
+     "note": "also listed"
+    },
+    {
+     "form": "ankoom'n",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "aanraken",
+    "genaken"
+   ]
+  },
+  {
+   "id": "v-ofklapn",
+   "dialect": "ofklapn",
+   "english": "to talk someone out of",
+   "dutch": "afraden",
+   "respelling": "OF-klap-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Af-talk' – from 'klapp'n' (to talk). Listed under 'afraden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "afraden"
+   ]
+  },
+  {
+   "id": "v-vermoann",
+   "dialect": "vermoan'n",
+   "english": "to tell off",
+   "dutch": "berispen",
+   "respelling": "vur-MOAN-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'bestrij'n'. Listed under 'berispen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "bestrij'n",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "vermanen",
+    "berispen"
+   ]
+  },
+  {
+   "id": "v-leezn",
+   "dialect": "leezn",
+   "english": "to pray",
+   "dutch": "bidden",
+   "respelling": "LAY-zn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Literally 'to read' (prayers). Listed under 'bidden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "bidden",
+    "lezen"
+   ]
+  },
+  {
+   "id": "v-bassen",
+   "dialect": "bassen",
+   "english": "to bark",
+   "dutch": "blaffen",
+   "respelling": "BAS-sun",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'blaffen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "blaffen",
+    "bassen"
+   ]
+  },
+  {
+   "id": "v-bloejn",
+   "dialect": "bloejn",
+   "english": "to bloom",
+   "dutch": "bloeien",
+   "respelling": "BLOO-yn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'bloeien' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "bloeien"
+   ]
+  },
+  {
+   "id": "v-bleuzn",
+   "dialect": "bleuz'n",
+   "english": "to blush",
+   "dutch": "blozen",
+   "respelling": "BLUH-zn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'blozen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "blozen"
+   ]
+  },
+  {
+   "id": "v-puffn",
+   "dialect": "puff'n",
+   "english": "to burp",
+   "dutch": "boeren, oprispen",
+   "respelling": "PUF-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Polite option. Listed under 'boeren, oprispen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "boeren"
+   ]
+  },
+  {
+   "id": "v-overgeevn",
+   "dialect": "overgeev'n",
+   "english": "to be sick, to vomit",
+   "dutch": "braken",
+   "respelling": "OH-vur-hay-vn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'spoojn'. Listed under 'braken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "spoojn",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "overgeven"
+   ]
+  },
+  {
+   "id": "v-dojn",
+   "dialect": "dojn",
+   "english": "to push",
+   "dutch": "duwen",
+   "respelling": "DOY-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'steekn'. Compare 'duij' (a shove). Listed under 'duwen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "steekn",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "duwen"
+   ]
+  },
+  {
+   "id": "v-angoan",
+   "dialect": "angoan",
+   "english": "to dare",
+   "dutch": "durven / wagen",
+   "respelling": "AN-hoan",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Past of 'durven': 'ik dorste' (I dared), 'ik 'n dorste nie' (I didn't dare). Listed under 'durven / wagen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "aangaan",
+    "durven"
+   ]
+  },
+  {
+   "id": "v-veezlen",
+   "dialect": "veez'len",
+   "english": "to whisper",
+   "dutch": "fluisteren",
+   "respelling": "VAYZ-luhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'fluisteren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "fluisteren",
+    "vezelen"
+   ]
+  },
+  {
+   "id": "v-skoiflen",
+   "dialect": "skoiflen",
+   "english": "to whistle",
+   "dutch": "fluiten",
+   "respelling": "SKOYF-luhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'De vinke skoifelt' = the finch is singing. Listed under 'fluiten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "ooi"
+   ],
+   "asrHints": [
+    "fluiten",
+    "schuifelen"
+   ]
+  },
+  {
+   "id": "v-slieern",
+   "dialect": "slieërn",
+   "english": "to slide, to slip",
+   "dutch": "glijden",
+   "respelling": "SLEE-urn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'glijden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "glijden",
+    "sleren"
+   ]
+  },
+  {
+   "id": "v-girneen",
+   "dialect": "girnéén",
+   "english": "to be fond of",
+   "dutch": "graag hebben",
+   "respelling": "hir-NAYN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Gaarne hebben' squeezed into one word. Listed under 'graag hebben' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "graag hebben",
+    "gaarne hebben"
+   ]
+  },
+  {
+   "id": "v-groejn",
+   "dialect": "groejn",
+   "english": "to grow",
+   "dutch": "groeien",
+   "respelling": "HROO-yn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'groeien' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "groeien"
+   ]
+  },
+  {
+   "id": "v-rappeleern",
+   "dialect": "rappeleern",
+   "english": "to remember",
+   "dutch": "herinneren",
+   "respelling": "rap-puh-LAYRN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "From French 'se rappeler'. Listed under 'herinneren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "herinneren",
+    "rappeleren"
+   ]
+  },
+  {
+   "id": "v-spakkn",
+   "dialect": "spakk'n",
+   "english": "to limp",
+   "dutch": "hinken, manken",
+   "respelling": "SPAK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'petchikk'n', 'petchink'n'. Listed under 'hinken, manken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "petchink'n",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "hinken",
+    "manken"
+   ]
+  },
+  {
+   "id": "v-jokn",
+   "dialect": "jok'n",
+   "english": "to itch",
+   "dutch": "jeuken",
+   "respelling": "YOAK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'juk'n'. Listed under 'jeuken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "juk'n",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "jeuken"
+   ]
+  },
+  {
+   "id": "v-kriepn",
+   "dialect": "kriep'n",
+   "english": "to moan with pain",
+   "dutch": "klagen van de pijn",
+   "respelling": "KREEP-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'klagen van de pijn' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "klagen",
+    "kreupen"
+   ]
+  },
+  {
+   "id": "v-kloavren",
+   "dialect": "kloavren",
+   "english": "to clamber",
+   "dutch": "klauteren",
+   "respelling": "KLOAV-ruhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'klauteren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "klauteren"
+   ]
+  },
+  {
+   "id": "v-klemmn",
+   "dialect": "klemmn",
+   "english": "to climb",
+   "dutch": "klimmen",
+   "respelling": "KLEM-mn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'klimmen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "klimmen"
+   ]
+  },
+  {
+   "id": "v-booisn",
+   "dialect": "booisn",
+   "english": "to bang, to hammer",
+   "dutch": "kloppen, hameren",
+   "respelling": "BOYS-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'kloppen, hameren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "kloppen",
+    "hameren",
+    "boksen"
+   ]
+  },
+  {
+   "id": "v-bricoleern",
+   "dialect": "bricoleern",
+   "english": "to do odd jobs, to tinker",
+   "dutch": "klusjes doen",
+   "respelling": "bree-koh-LAYRN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "From French 'bricoler'. Also 'briekoleren' (to make things). Listed under 'klusjes doen (onhandig / slordig)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "briekoleren",
+     "note": "listed under 'knutselen'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "klussen",
+    "bricoleren"
+   ]
+  },
+  {
+   "id": "v-brieln",
+   "dialect": "briel'n",
+   "english": "to make a mess, to botch",
+   "dutch": "knoeien",
+   "respelling": "BREEL-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'kallebukk'n'. Listed under 'knoeien' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "kallebukk'n",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "knoeien"
+   ]
+  },
+  {
+   "id": "v-skartn",
+   "dialect": "skart'n",
+   "english": "to scratch",
+   "dutch": "krabben",
+   "respelling": "SKART-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'krabben' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "reduced-en"
+   ],
+   "asrHints": [
+    "krabben",
+    "schrappen"
+   ]
+  },
+  {
+   "id": "v-krokn",
+   "dialect": "krokn",
+   "english": "to creak, to crack",
+   "dutch": "kraken",
+   "respelling": "KROAK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'kraken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "kraken"
+   ]
+  },
+  {
+   "id": "v-pieperen",
+   "dialect": "pieperen",
+   "english": "to kiss",
+   "dutch": "kussen",
+   "respelling": "PEE-puh-ruhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Ne piepre' / ''n piepke' = a kiss. Listed under 'kussen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "kussen"
+   ]
+  },
+  {
+   "id": "v-kotouwen",
+   "dialect": "kot ouwen",
+   "english": "to make a racket",
+   "dutch": "lawaai maken",
+   "respelling": "KOT OW-un",
+   "category": "verbs",
+   "pos": "phrase",
+   "notes": "Literally 'to hold house'. Listed under 'lawaai maken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "lawaai maken"
+   ]
+  },
+  {
+   "id": "v-ofstrijen",
+   "dialect": "ofstrij'en",
+   "english": "to deny",
+   "dutch": "loochenen, ontkennen",
+   "respelling": "OF-stray-un",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'loochenen, ontkennen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "ontkennen",
+    "afstrijden"
+   ]
+  },
+  {
+   "id": "v-tiern",
+   "dialect": "tier'n",
+   "english": "to shout",
+   "dutch": "luid roepen",
+   "respelling": "TEER-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'tuit'n', 'burr'len'. Listed under 'luid roepen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "tuit'n",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "tieren",
+    "roepen"
+   ]
+  },
+  {
+   "id": "v-ronsn",
+   "dialect": "rons'n",
+   "english": "to grumble",
+   "dutch": "mopperen, morren",
+   "respelling": "RONS-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'murmereern' (French 'murmurer'). Listed under 'mopperen, morren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "murmereern",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "mopperen",
+    "ronsen"
+   ]
+  },
+  {
+   "id": "v-mooesn",
+   "dialect": "mooës'n",
+   "english": "to spill",
+   "dutch": "morsen",
+   "respelling": "MOH-us-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'morsen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "morsen"
+   ]
+  },
+  {
+   "id": "v-smuikn",
+   "dialect": "smuik'n",
+   "english": "to drizzle",
+   "dutch": "motregenen",
+   "respelling": "SMOYK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Smuik' = fine drizzle. Listed under 'motregenen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "motregenen",
+    "smuiken"
+   ]
+  },
+  {
+   "id": "v-achterdoen",
+   "dialect": "achterdoen",
+   "english": "to imitate",
+   "dutch": "nabootsen",
+   "respelling": "ACH-tur-doon",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Literally 'after-do'. Listed under 'nabootsen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "nadoen",
+    "nabootsen"
+   ]
+  },
+  {
+   "id": "v-achterteinslen",
+   "dialect": "achterteins'len",
+   "english": "to repeat after someone",
+   "dutch": "nazeggen, herhalen",
+   "respelling": "ACH-tur-tayns-luhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Handy for a learner! Listed under 'nazeggen, herhalen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "nazeggen",
+    "herhalen"
+   ]
+  },
+  {
+   "id": "v-kruijn",
+   "dialect": "kruij'n",
+   "english": "to weed",
+   "dutch": "onkruid wieden",
+   "respelling": "KROY-yn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'onkruid wieden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "wieden",
+    "kruiden"
+   ]
+  },
+  {
+   "id": "v-gardevoe",
+   "dialect": "gardevoe",
+   "english": "look out! careful!",
+   "dutch": "opletten",
+   "respelling": "gar-duh-VOO",
+   "category": "verbs",
+   "pos": "phrase",
+   "notes": "From French 'garde à vous'. Also 'gardevouw' (watch out for that). Listed under 'opletten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "gardevouw",
+     "note": "listed under 'behoedt u ervoor'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "opletten",
+    "garde à vous"
+   ]
+  },
+  {
+   "id": "v-stoefen",
+   "dialect": "stoefen",
+   "english": "to show off, to brag",
+   "dutch": "opscheppen / pochen",
+   "respelling": "STOO-fun",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under both 'opscheppen' and 'pochen'. Listed under 'opscheppen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "opscheppen",
+    "stoeffen"
+   ]
+  },
+  {
+   "id": "v-kulln",
+   "dialect": "kull'n",
+   "english": "to tease",
+   "dutch": "plagen",
+   "respelling": "KUL-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'teinz'n', 'klooët'n'. 'Ie kul(t) mij' = he's teasing me. Listed under 'plagen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "teinz'n",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "plagen"
+   ]
+  },
+  {
+   "id": "v-ploein",
+   "dialect": "ploei'n",
+   "english": "to fold",
+   "dutch": "plooien",
+   "respelling": "PLOY-yn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed for both folding and pleating. Listed under 'plooien (ook in de zin van vouwen)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "plooien",
+    "vouwen"
+   ]
+  },
+  {
+   "id": "v-groan",
+   "dialect": "groan",
+   "english": "to guess",
+   "dutch": "raden",
+   "respelling": "HROAN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Groat ne kieeër' = have a guess! Listed under 'raden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "raden"
+   ]
+  },
+  {
+   "id": "v-rezonneern",
+   "dialect": "rezonneer'n",
+   "english": "to reason, to argue",
+   "dutch": "redeneren, discussiëren",
+   "respelling": "ray-zon-NAYR-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "French 'raisonner'. Listed under 'redeneren, discussiëren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "redeneren",
+    "raisonneren"
+   ]
+  },
+  {
+   "id": "v-rigleern",
+   "dialect": "rigleern",
+   "english": "to arrange, to sort out",
+   "dutch": "regelen",
+   "respelling": "ree-HLAYRN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'goe arranzjeern' (set it all right). Listed under 'regelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "regelen",
+    "regleren"
+   ]
+  },
+  {
+   "id": "v-frennn",
+   "dialect": "frenn'n",
+   "english": "to brake",
+   "dutch": "remmen",
+   "respelling": "FREN-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "From French 'freiner'. Listed under 'remmen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "remmen",
+    "freinen"
+   ]
+  },
+  {
+   "id": "v-rouwpn",
+   "dialect": "rouwpn",
+   "english": "to call, to shout",
+   "dutch": "roepen",
+   "respelling": "ROWP-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "oe → ouw. 'Rouwpt acht'ulpe' = call for help. Listed under 'roepen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oe-ouw"
+   ],
+   "asrHints": [
+    "roepen"
+   ]
+  },
+  {
+   "id": "v-smooern",
+   "dialect": "smooërn",
+   "english": "to smoke",
+   "dutch": "roken",
+   "respelling": "SMOH-urn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "''n Sigrette smoor'n' = smoke a cigarette. Listed under 'roken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "roken",
+    "smoren"
+   ]
+  },
+  {
+   "id": "v-tegoarekoomn",
+   "dialect": "tegoarekoom'n",
+   "english": "to get together",
+   "dutch": "samenkomen (vergaderen)",
+   "respelling": "tuh-HOA-ruh-koam-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'samenkomen (vergaderen)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "samenkomen",
+    "tegaarkomen"
+   ]
+  },
+  {
+   "id": "v-skoaverdijnn",
+   "dialect": "skoaverdijn'n",
+   "english": "to skate",
+   "dutch": "schaatsen",
+   "respelling": "SKOA-vur-dayn-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'schaatsen (wkw)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "schaatsen"
+   ]
+  },
+  {
+   "id": "v-skeln",
+   "dialect": "skel'n",
+   "english": "to peel",
+   "dutch": "schillen",
+   "respelling": "SKEL-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'schillen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk"
+   ],
+   "asrHints": [
+    "schillen"
+   ]
+  },
+  {
+   "id": "v-riedsn",
+   "dialect": "rieds'n",
+   "english": "to swing",
+   "dutch": "schommelen",
+   "respelling": "REETS-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "''n Riedse' = a swing. Listed under 'schommel, schommelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "schommelen"
+   ]
+  },
+  {
+   "id": "v-skrooilen",
+   "dialect": "skrooilen",
+   "english": "to scream",
+   "dutch": "schreeuwen",
+   "respelling": "SKROY-luhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'schreeuwen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "ooi"
+   ],
+   "asrHints": [
+    "schreeuwen"
+   ]
+  },
+  {
+   "id": "v-snoejn",
+   "dialect": "snoejn",
+   "english": "to prune",
+   "dutch": "snoeien",
+   "respelling": "SNOO-yn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'snoeien' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "snoeien"
+   ]
+  },
+  {
+   "id": "v-verlezen",
+   "dialect": "verlezen",
+   "english": "to sort",
+   "dutch": "sorteren",
+   "respelling": "vur-LAY-zun",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'sorteren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "sorteren",
+    "verlezen"
+   ]
+  },
+  {
+   "id": "v-spoarn",
+   "dialect": "spoarn",
+   "english": "to save (money)",
+   "dutch": "sparen",
+   "respelling": "SPOARN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'sparen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "sparen"
+   ]
+  },
+  {
+   "id": "v-spijtn",
+   "dialect": "spijtn",
+   "english": "to splash",
+   "dutch": "spatten",
+   "respelling": "SPAYT-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'speeëtn'. Listed under 'spatten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "speeëtn",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "spatten"
+   ]
+  },
+  {
+   "id": "v-delvn",
+   "dialect": "delv'n",
+   "english": "to dig",
+   "dutch": "spitten",
+   "respelling": "DELV-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'spitten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "spitten",
+    "delven"
+   ]
+  },
+  {
+   "id": "v-spieekn",
+   "dialect": "spieëk'n",
+   "english": "to spit",
+   "dutch": "spuwen",
+   "respelling": "SPEE-uk-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Spieëke' is also a bicycle spoke. Listed under 'spuwen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "spuwen",
+    "spuiten"
+   ]
+  },
+  {
+   "id": "v-ambeteern",
+   "dialect": "ambeteern",
+   "english": "to bother, to disturb",
+   "dutch": "storen",
+   "respelling": "am-buh-TAYRN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "From French 'embêter'. 'Ambetanterik' = an annoying bloke. Listed under 'storen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "storen",
+    "ambeteren"
+   ]
+  },
+  {
+   "id": "v-tsjaffelen",
+   "dialect": "tsjaffelen",
+   "english": "to stumble",
+   "dutch": "strompelen, struikelen",
+   "respelling": "TSHAF-fuh-luhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'strompelen, struikelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "strompelen",
+    "struikelen"
+   ]
+  },
+  {
+   "id": "v-stroein",
+   "dialect": "stroei'n",
+   "english": "to scatter",
+   "dutch": "strooien",
+   "respelling": "STROY-yn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'strooien (wkw)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "strooien"
+   ]
+  },
+  {
+   "id": "v-roespeteren",
+   "dialect": "roespeteren",
+   "english": "to mutter in protest",
+   "dutch": "tegenpruttelen",
+   "respelling": "roos-puh-TAY-ruhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also listed as 'roespeteern' (to protest under your breath). Listed under 'tegenpruttelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "protesteren"
+   ]
+  },
+  {
+   "id": "v-drbijdoen",
+   "dialect": "d'r bij doen",
+   "english": "to add",
+   "dutch": "toevoegen",
+   "respelling": "dur BAY doon",
+   "category": "verbs",
+   "pos": "phrase",
+   "notes": "Listed under 'toevoegen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "erbij doen",
+    "toevoegen"
+   ]
+  },
+  {
+   "id": "v-drentlen",
+   "dialect": "drentlen",
+   "english": "to dawdle along",
+   "dutch": "traag stappen",
+   "respelling": "DRENT-luhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'traag stappen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "drentelen"
+   ]
+  },
+  {
+   "id": "v-trutselen",
+   "dialect": "trutselen",
+   "english": "to dilly-dally",
+   "dutch": "treuzelen",
+   "respelling": "TRUT-suh-luhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'trutslen'. Listed under 'treuzelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "trutslen",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "treuzelen"
+   ]
+  },
+  {
+   "id": "v-dubbn",
+   "dialect": "dubbn",
+   "english": "to hesitate, to doubt",
+   "dutch": "twijfelen",
+   "respelling": "DUB-bn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'ip dub stoan'. Listed under 'twijfelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "twijfelen",
+    "dubben"
+   ]
+  },
+  {
+   "id": "v-gredn",
+   "dialect": "grèdn",
+   "english": "to laugh at",
+   "dutch": "uitlachen (denigrerend)",
+   "respelling": "HRAID-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "''Ne grètre' = someone who mocks. Listed under 'uitlachen (denigrerend)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "uitlachen"
+   ]
+  },
+  {
+   "id": "v-versmooern",
+   "dialect": "versmooër'n",
+   "english": "to drown",
+   "dutch": "verdrinken",
+   "respelling": "vur-SMOH-urn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'verdrinken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "verdrinken",
+    "versmoren"
+   ]
+  },
+  {
+   "id": "v-vurwen",
+   "dialect": "vurwen",
+   "english": "to paint",
+   "dutch": "verven",
+   "respelling": "VUR-wun",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "'Vurwe' = paint. Listed under 'verf, verven (wkw.)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "verven"
+   ]
+  },
+  {
+   "id": "v-verdestreweern",
+   "dialect": "verdestreweer'n",
+   "english": "to wreck",
+   "dutch": "vernielen",
+   "respelling": "vur-des-truh-WAYR-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "From French 'détruire'. Also 'verdestreweren' (break). Listed under 'vernielen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "vernielen",
+    "destrueren"
+   ]
+  },
+  {
+   "id": "v-verzetn",
+   "dialect": "verzetn",
+   "english": "to move (something)",
+   "dutch": "verplaatsen",
+   "respelling": "vur-ZET-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'verplaatsen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "verzetten",
+    "verplaatsen"
+   ]
+  },
+  {
+   "id": "v-wigsteekn",
+   "dialect": "wigsteekn",
+   "english": "to hide (something)",
+   "dutch": "verstoppen",
+   "respelling": "WIG-stayk-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'verdooykn'. Listed under 'verstoppen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "verdooykn",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "wegsteken",
+    "verstoppen"
+   ]
+  },
+  {
+   "id": "v-buzzegeevn",
+   "dialect": "buzze geev'n",
+   "english": "to go full throttle",
+   "dutch": "voluit gaan",
+   "respelling": "BUZ-zuh HAYV-n",
+   "category": "verbs",
+   "pos": "phrase",
+   "notes": "Listed under 'voluit gaan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "volle buis geven"
+   ]
+  },
+  {
+   "id": "v-lutsen",
+   "dialect": "lutsen",
+   "english": "to wobble",
+   "dutch": "waggelen, wiebelen",
+   "respelling": "LUT-sun",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'waggelen, wiebelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "wiebelen",
+    "waggelen"
+   ]
+  },
+  {
+   "id": "v-riffezeern",
+   "dialect": "riffezeern",
+   "english": "to refuse",
+   "dutch": "weigeren",
+   "respelling": "rif-fuh-ZAYRN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "From French 'refuser'. Listed under 'weigeren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "weigeren",
+    "refuseren"
+   ]
+  },
+  {
+   "id": "v-bletn",
+   "dialect": "blèt'n",
+   "english": "to cry",
+   "dutch": "wenen / schreien",
+   "respelling": "BLAIT-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'skrieëm'n'. ''n Blètkousse' = a crybaby. Listed under 'wenen / schreien' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "skrieëm'n",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "wenen",
+    "bleten"
+   ]
+  },
+  {
+   "id": "v-weinsn",
+   "dialect": "weinsn",
+   "english": "to wish",
+   "dutch": "wensen",
+   "respelling": "WAYNS-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'wensen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "wensen"
+   ]
+  },
+  {
+   "id": "v-klawieren",
+   "dialect": "klawieren",
+   "english": "to fiddle (with fingers)",
+   "dutch": "wriemelen",
+   "respelling": "kla-WEE-ruhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "From 'clavier' (keyboard). Listed under 'wriemelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "wriemelen",
+    "klavieren"
+   ]
+  },
+  {
+   "id": "v-golfren",
+   "dialect": "golfren",
+   "english": "to talk big",
+   "dutch": "zwetsen",
+   "respelling": "HOLF-ruhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'zwetsen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "zwetsen"
+   ]
+  },
+  {
+   "id": "v-tsjooln",
+   "dialect": "tsjooln",
+   "english": "to toil",
+   "dutch": "zwoegen",
+   "respelling": "TSHOOL-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'bjieètn'. Listed under 'zwoegen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "zwoegen"
+   ]
+  },
+  {
+   "id": "v-ruperop",
+   "dialect": "tuuëpe rop'n",
+   "english": "to gather up",
+   "dutch": "bijeen rapen",
+   "respelling": "TUU-uh-puh ROAP-n",
+   "category": "verbs",
+   "pos": "phrase",
+   "notes": "Also 'rammeseren'. Listed under 'bijeen rapen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "rammeseren",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph"
+   ],
+   "asrHints": [
+    "bijeen rapen",
+    "tezamen rapen"
+   ]
+  },
+  {
+   "id": "v-dempn",
+   "dialect": "dempn",
+   "english": "to dim (lights)",
+   "dutch": "dimmen",
+   "respelling": "DEMP-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'dimmen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "dimmen",
+    "dempen"
+   ]
+  },
+  {
+   "id": "v-leekn",
+   "dialect": "leek'n",
+   "english": "to drip",
+   "dutch": "druppen",
+   "respelling": "LAYK-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'druppen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "druppen",
+    "lekken"
+   ]
+  },
+  {
+   "id": "v-zjongleern",
+   "dialect": "zjongleer'n",
+   "english": "to do tricks",
+   "dutch": "goochelen",
+   "respelling": "zhong-LAYR-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also 'skammeteren'. Listed under 'goochelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "goochelen",
+    "jongleren"
+   ]
+  },
+  {
+   "id": "v-knobblen",
+   "dialect": "knobblen",
+   "english": "to tie knots",
+   "dutch": "knopen",
+   "respelling": "KNOB-luhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'knopen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "knopen"
+   ]
+  },
+  {
+   "id": "v-rotekootn",
+   "dialect": "rotekoot'n",
+   "english": "to bicker",
+   "dutch": "kibbelen, kirren",
+   "respelling": "ROH-tuh-koat-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Also listed for 'mopperen'. Listed under 'kibbelen, kirren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "kibbelen"
+   ]
+  },
+  {
+   "id": "v-errebekkn",
+   "dialect": "errebekk'n",
+   "english": "to argue back",
+   "dutch": "kijven, twisten, tegenspreken",
+   "respelling": "ER-ruh-bek-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'kijven, twisten, tegenspreken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "kijven",
+    "harrebekken"
+   ]
+  },
+  {
+   "id": "v-dieeflen",
+   "dialect": "dieëflen",
+   "english": "to pick at your food",
+   "dutch": "kieskauwen",
+   "respelling": "DEE-uf-luhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'kieskauwen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "kieskauwen"
+   ]
+  },
+  {
+   "id": "v-arranzjeern",
+   "dialect": "goe arranzjeern",
+   "english": "to sort it all out properly",
+   "dutch": "in orde brengen, goed regelen",
+   "respelling": "HOO ar-ran-ZHAYRN",
+   "category": "verbs",
+   "pos": "phrase",
+   "notes": "French 'arranger'. Listed under 'in orde brengen, goed regelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h",
+    "french"
+   ],
+   "asrHints": [
+    "goed arrangeren"
+   ]
+  },
+  {
+   "id": "v-knuffen",
+   "dialect": "knuffen",
+   "english": "to cough (short coughs)",
+   "dutch": "kuchen, hoesten",
+   "respelling": "KNUF-fun",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'kuchen, hoesten met korte stoten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "hoesten",
+    "kuchen"
+   ]
+  },
+  {
+   "id": "v-rateern",
+   "dialect": "rateer'n",
+   "english": "to miss, to fail",
+   "dutch": "mislukken, missen",
+   "respelling": "rah-TAYR-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "French 'rater'. Listed under 'mislukken, missen, er naast schieten, ketsen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "mislukken",
+    "rateren"
+   ]
+  },
+  {
+   "id": "v-beloan",
+   "dialect": "beloan",
+   "english": "to load up",
+   "dutch": "beladen",
+   "respelling": "buh-LOAN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'beladen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "beladen"
+   ]
+  },
+  {
+   "id": "v-vastestekken",
+   "dialect": "vaste stekken",
+   "english": "to grab hold",
+   "dutch": "vastgrijpen",
+   "respelling": "VAS-tuh STEK-kun",
+   "category": "verbs",
+   "pos": "phrase",
+   "notes": "Listed under 'vastgrijpen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "vast steken",
+    "vastgrijpen"
+   ]
+  },
+  {
+   "id": "v-irdn",
+   "dialect": "ird'n",
+   "english": "to put up with",
+   "dutch": "verdragen (smaad, mishandeling)",
+   "respelling": "IRD-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "From 'harden' (endure). Listed under 'verdragen (smaad, mishandeling)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "harden",
+    "verdragen"
+   ]
+  },
+  {
+   "id": "v-truintn",
+   "dialect": "truint'n",
+   "english": "to whine",
+   "dutch": "weeklagen (onnodig)",
+   "respelling": "TROYNT-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'weeklagen (onnodig)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "zeuren",
+    "weeklagen"
+   ]
+  },
+  {
+   "id": "v-peintn",
+   "dialect": "peint'n",
+   "english": "to doll up",
+   "dutch": "opsmukken, versieren",
+   "respelling": "PAYNT-n",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "From French 'peindre'. Listed under 'opsmukken, versieren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "versieren",
+    "peinten"
+   ]
+  },
+  {
+   "id": "v-smijeren",
+   "dialect": "smijeren",
+   "english": "to squash flat",
+   "dutch": "pletten",
+   "respelling": "SMAY-uh-ruhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'pletten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "pletten"
+   ]
+  },
+  {
+   "id": "v-triebleern",
+   "dialect": "triebleern",
+   "english": "to dribble (football)",
+   "dutch": "dribbelen (voetbal)",
+   "respelling": "tree-BLAYRN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'dribbelen (voetbal)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "dribbelen"
+   ]
+  },
+  {
+   "id": "v-ientjerolln",
+   "dialect": "ientje roll'n",
+   "english": "to roll a cigarette",
+   "dutch": "sigaret draaien",
+   "respelling": "EEN-tshuh ROL-n",
+   "category": "verbs",
+   "pos": "phrase",
+   "notes": "Also 'eeën vlicht'n'. Listed under 'sigaret draaien' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ee-diph"
+   ],
+   "asrHints": [
+    "eentje rollen"
+   ]
+  },
+  {
+   "id": "v-ipsulfren",
+   "dialect": "ipsulfren",
+   "english": "to foist on someone",
+   "dutch": "aansmeren, opdringen",
+   "respelling": "IP-sul-fruhn",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed for 'opdringen', 'aansmeren' and 'opzadelen'. Listed under 'opdringen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "opdringen",
+    "aansmeren"
+   ]
+  },
+  {
+   "id": "v-skeeefsloan",
+   "dialect": "skeeëfsloan",
+   "english": "to nick, to pinch",
+   "dutch": "jatten",
+   "respelling": "SKAY-uf-sloan",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Literally 'to strike crooked'. Listed under 'jatten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "ee-diph",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "jatten",
+    "scheefslaan"
+   ]
+  },
+  {
+   "id": "v-attakeern",
+   "dialect": "attakeern",
+   "english": "to have a go at someone",
+   "dutch": "iemand verbaal aanvallen",
+   "respelling": "at-tah-KAYRN",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "French 'attaquer'. Listed under 'iemand verbaal aanvallen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "attaqueren",
+    "aanvallen"
+   ]
+  },
+  {
+   "id": "v-skeesziitn",
+   "dialect": "in 't skèès zitt'n",
+   "english": "to be arguing",
+   "dutch": "discussiëren",
+   "respelling": "in tuh SKAIS ZIT-n",
+   "category": "verbs",
+   "pos": "phrase",
+   "notes": "Listed under 'discussiëren' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk"
+   ],
+   "asrHints": [
+    "discussiëren",
+    "in het scheer zitten"
+   ]
+  },
+  {
+   "id": "v-weurgen",
+   "dialect": "weurgen",
+   "english": "to gag",
+   "dutch": "kokhalzen",
+   "respelling": "WUR-hun",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Listed under 'kokhalzen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "kokhalzen",
+    "wurgen"
+   ]
+  },
+  {
+   "id": "v-kees",
+   "dialect": "'n kèès' omsteek'n",
+   "english": "to light a candle",
+   "dutch": "een kaars aansteken",
+   "respelling": "un KAIS OM-stayk-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Also 'een keiske brandn' (light a little candle). Listed under 'een kaars aansteken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "een keiske brandn",
+     "note": "listed under 'een kaarsje aansteken'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "reduced-en"
+   ],
+   "asrHints": [
+    "een kaars aansteken"
+   ]
+  },
+  {
+   "id": "v-pieske",
+   "dialect": "'n pieske doen",
+   "english": "to have a wee",
+   "dutch": "een plasje maken",
+   "respelling": "un PEES-kuh DOON",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Informal. Listed under 'een plasje maken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "een plasje doen"
+   ]
+  },
+  {
+   "id": "v-toerke",
+   "dialect": "'n toerke doen",
+   "english": "to go for a spin",
+   "dutch": "een rondritje maken",
+   "respelling": "un TOOR-kuh DOON",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "'Toer' from French 'tour'. Listed under 'een rondritje maken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "een toertje doen"
+   ]
+  },
+  {
+   "id": "v-sigrette",
+   "dialect": "'n sigrette smoor'n",
+   "english": "to smoke a cigarette",
+   "dutch": "een sigaret roken",
+   "respelling": "un see-HRET-tuh SMOAR-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Also ''n segritte smooërn'. Listed under 'een sigaret roken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'n segritte smooërn",
+     "note": "listed under 'sigaret roken'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oo-diph",
+    "french"
+   ],
+   "asrHints": [
+    "een sigaret smoren"
+   ]
+  },
+  {
+   "id": "v-kouwe",
+   "dialect": "een kouwe vang'n",
+   "english": "to catch a cold",
+   "dutch": "verkoudheid opdoen",
+   "respelling": "un KOW-uh VANG-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Also ''n vollinge betropn'. Listed under 'verkoudheid opdoen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "'n vollinge betropn",
+     "note": "listed under 'een verkoudheid opdoen'"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "een kou vangen"
+   ]
+  },
+  {
+   "id": "v-deuretertn",
+   "dialect": "goe deuretert'n",
+   "english": "to walk briskly",
+   "dutch": "flink doorstappen",
+   "respelling": "HOO DUH-ruh-tert-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'flink doorstappen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "goed doorstappen"
+   ]
+  },
+  {
+   "id": "v-vieznteern",
+   "dialect": "iets vieznteern",
+   "english": "to examine closely",
+   "dutch": "iets aandachtig bekijken",
+   "respelling": "eets veez-n-TAYRN",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "From French 'visiter' (inspect). Listed under 'iets aandachtig bekijken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "iets visenteren"
+   ]
+  },
+  {
+   "id": "v-ontouwn",
+   "dialect": "iets ontouwn",
+   "english": "to remember something",
+   "dutch": "iets onthouden (memorie)",
+   "respelling": "eets ont-OWN",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Also 'omtouwn'. Listed under 'iets onthouden (memorie)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "omtouwn",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "iets onthouden"
+   ]
+  },
+  {
+   "id": "v-inlichtingn",
+   "dialect": "achtr' éénlichting'n vroag'n",
+   "english": "to make enquiries",
+   "dutch": "inlichtingen inwinnen",
+   "respelling": "ACH-tur ayn-LICH-ting-n VROA-hn",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Literally 'ask after information'. Listed under 'inlichtingen inwinnen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "achter inlichtingen vragen"
+   ]
+  },
+  {
+   "id": "v-kloogun",
+   "dialect": "de kloogu'n loi'n",
+   "english": "to ring the bells",
+   "dutch": "de klokken luiden",
+   "respelling": "duh KLOH-hun LOY-un",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'de klokken luiden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "oo-diph"
+   ],
+   "asrHints": [
+    "de klokken luiden"
+   ]
+  },
+  {
+   "id": "v-koartn",
+   "dialect": "'n p'rtietje koart'n",
+   "english": "to play a game of cards",
+   "dutch": "een kaartje leggen (kaartspel)",
+   "respelling": "un pur-TEE-tshuh KOART-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Cards are big in West Flanders. Listed under 'een kaartje leggen (kaartspel)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "french"
+   ],
+   "asrHints": [
+    "een partijtje kaarten"
+   ]
+  },
+  {
+   "id": "v-sortietsje",
+   "dialect": "'n sortietsje placeren",
+   "english": "to go to the café",
+   "dutch": "op café gaan",
+   "respelling": "un sor-TEET-shuh plah-SAY-ruhn",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "French 'sortie' (outing) + 'placer'. Listed under 'op café gaan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "een sortietje placeren"
+   ]
+  },
+  {
+   "id": "v-ipskok",
+   "dialect": "ip skok goan",
+   "english": "to go out on the town",
+   "dutch": "op stap gaan",
+   "respelling": "ip SKOK HOAN",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Also 'ip zwier goan'. Listed under 'op stap gaan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "ip zwier goan",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk",
+    "g-h"
+   ],
+   "asrHints": [
+    "op schok gaan",
+    "op stap gaan"
+   ]
+  },
+  {
+   "id": "v-vejoizje",
+   "dialect": "ip (speel) vejoizje goan",
+   "english": "to go on a trip",
+   "dutch": "op reis gaan",
+   "respelling": "ip vuh-YOY-zhuh HOAN",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "French 'voyage'. 'Ip speelvejoizje goan' = go on honeymoon. Listed under 'op (huwelijks) reis gaan' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french",
+    "g-h"
+   ],
+   "asrHints": [
+    "op voyage gaan"
+   ]
+  },
+  {
+   "id": "v-skippe",
+   "dialect": "er 'n skippe bij doen",
+   "english": "to exaggerate",
+   "dutch": "overdrijven",
+   "respelling": "ur un SKIP-puh BAY doon",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Literally 'add a ship to it'. Listed under 'overdrijven' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "sk"
+   ],
+   "asrHints": [
+    "er een schip bij doen"
+   ]
+  },
+  {
+   "id": "v-stoizje",
+   "dialect": "stoizje doen",
+   "english": "to do an internship",
+   "dutch": "stage lopen",
+   "respelling": "STOY-zhuh DOON",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'stage lopen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "stage doen"
+   ]
+  },
+  {
+   "id": "v-toesteken",
+   "dialect": "dran toesteken",
+   "english": "to make a loss",
+   "dutch": "verlies maken",
+   "respelling": "dran TOO-stay-kun",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'verlies maken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "eraan toesteken"
+   ]
+  },
+  {
+   "id": "v-ipvliegn",
+   "dialect": "ipvlieg'n",
+   "english": "to fly off the handle",
+   "dutch": "zich boos maken",
+   "respelling": "IP-vlee-hn",
+   "category": "verb phrases",
+   "pos": "verb",
+   "notes": "One of six listed ways to get angry; another is 'spel moak'n'. Listed under 'zich boos maken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [
+    {
+     "form": "spel moak'n",
+     "note": "also listed"
+    }
+   ],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "opvliegen"
+   ]
+  },
+  {
+   "id": "v-wigspoottren",
+   "dialect": "wigspoottren",
+   "english": "to make yourself scarce",
+   "dutch": "zich uit de voeten maken",
+   "respelling": "WIG-spoat-truhn",
+   "category": "verb phrases",
+   "pos": "verb",
+   "notes": "Listed under 'zich uit de voeten maken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "wegspoteren"
+   ]
+  },
+  {
+   "id": "v-vertern",
+   "dialect": "zijn geld vertèrn",
+   "english": "to spend your money",
+   "dutch": "zijn geld opdoen",
+   "respelling": "zayn HELT vur-TAIRN",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'zijn geld opdoen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai",
+    "g-h"
+   ],
+   "asrHints": [
+    "zijn geld verteren"
+   ]
+  },
+  {
+   "id": "v-zwoai",
+   "dialect": "ne zwoai mok'n",
+   "english": "to take a bend",
+   "dutch": "bocht maken",
+   "respelling": "nuh ZWOY MOAK-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'bocht maken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "een zwaai maken"
+   ]
+  },
+  {
+   "id": "v-omverrevoln",
+   "dialect": "slaggelings omverre voln",
+   "english": "to fall flat on your back",
+   "dutch": "achterover vallen",
+   "respelling": "SLAH-huh-lings om-VER-ruh VOLN",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'achterover vallen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "achterover vallen"
+   ]
+  },
+  {
+   "id": "v-omme",
+   "dialect": "d'r omme doen",
+   "english": "to do it on purpose",
+   "dutch": "met opzet handelen",
+   "respelling": "dur OM-muh DOON",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'met opzet handelen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "erom doen"
+   ]
+  },
+  {
+   "id": "v-prietproat",
+   "dialect": "prietproat oitgoan",
+   "english": "to talk nonsense",
+   "dutch": "onzin verkopen",
+   "respelling": "PREET-proat OYT-hoan",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'onzin verkopen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "aa-oa",
+    "g-h"
+   ],
+   "asrHints": [
+    "prietpraat uitgaan"
+   ]
+  },
+  {
+   "id": "v-zetuirechte",
+   "dialect": "zet ui rechte",
+   "english": "sit up straight",
+   "dutch": "ga rechtop zitten",
+   "respelling": "ZET oy RECH-tuh",
+   "category": "verb phrases",
+   "pos": "sentence",
+   "notes": "Listed under 'ga rechtop zitten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "zet u recht"
+   ]
+  },
+  {
+   "id": "v-trouwf",
+   "dialect": "trouwf moak'n",
+   "english": "to call trumps",
+   "dutch": "troef maken (kaartspel)",
+   "respelling": "TROWF MOAK-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'troef maken (kaartspel)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "oe-ouw",
+    "aa-oa"
+   ],
+   "asrHints": [
+    "troef maken"
+   ]
+  },
+  {
+   "id": "v-slopeie",
+   "dialect": "slopeie geev'n",
+   "english": "to put someone up for the night",
+   "dutch": "onderdak verlenen",
+   "respelling": "sloh-PAY-yuh HAYV-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "'Slopeie' = a place to sleep. Listed under 'onderdak verlenen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "slaapplaats geven"
+   ]
+  },
+  {
+   "id": "v-toern",
+   "dialect": "toer'n doen",
+   "english": "to get up to mischief",
+   "dutch": "kwade streken uithalen",
+   "respelling": "TOOR-n DOON",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'kwade streken uithalen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "toeren doen"
+   ]
+  },
+  {
+   "id": "v-meulns",
+   "dialect": "droai'n link de meulns",
+   "english": "to keep changing your mind",
+   "dutch": "voortdurend van mening veranderen",
+   "respelling": "DROY-n link duh MUHL-ns",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Literally 'turn like the mills'. Listed under 'voortdurend van mening veranderen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "draaien lijk de molens"
+   ]
+  },
+  {
+   "id": "v-stoutspreekn",
+   "dialect": "stout spreekn",
+   "english": "to speak your mind",
+   "dutch": "vrank en vrij spreken",
+   "respelling": "STOWT SPRAYK-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'vrank en vrij spreken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "stout spreken"
+   ]
+  },
+  {
+   "id": "v-konkelfoezn",
+   "dialect": "konkelfoez'n",
+   "english": "to scheme behind the scenes",
+   "dutch": "zich beraden achter de schermen",
+   "respelling": "KON-kul-fooz-n",
+   "category": "verb phrases",
+   "pos": "verb",
+   "notes": "Listed under 'zich beraden achter de schermen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "konkelfoezen"
+   ]
+  },
+  {
+   "id": "v-uithoaln",
+   "dialect": "wa magge' k uithoaln",
+   "english": "what can I get you (to drink)?",
+   "dutch": "mag ik iets te drinken geven",
+   "respelling": "wah MAH-huhk OYT-hoal-n",
+   "category": "verb phrases",
+   "pos": "sentence",
+   "notes": "Hosting phrase, like 'wa goa j' anvèrd'n?'. Listed under 'mag ik iets te drinken geven' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi",
+    "h-drop"
+   ],
+   "asrHints": [
+    "wat mag ik uithalen"
+   ]
+  },
+  {
+   "id": "v-soldoat",
+   "dialect": "de flasse soldoat mokn",
+   "english": "to finish the bottle",
+   "dutch": "de fles uitdrinken",
+   "respelling": "duh FLAS-suh sol-DOAT MOAK-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "'Make the bottle a soldier' – stood empty. Listed under 'de fles uitdrinken' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "french"
+   ],
+   "asrHints": [
+    "de fles soldaat maken"
+   ]
+  },
+  {
+   "id": "v-woordse",
+   "dialect": "un woordse plaseern",
+   "english": "to get a word in",
+   "dutch": "even (kort) het woord nemen",
+   "respelling": "un WOORT-suh plah-SAYRN",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'even (kort) het woord nemen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french"
+   ],
+   "asrHints": [
+    "een woordje placeren"
+   ]
+  },
+  {
+   "id": "v-tramplen",
+   "dialect": "tramplen mee de voetn",
+   "english": "to stamp down (soil)",
+   "dutch": "losse aarde aanstampen",
+   "respelling": "TRAMP-luhn may duh VOOT-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'losse aarde aanstampen (tuinieren)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "trampelen met de voeten"
+   ]
+  },
+  {
+   "id": "v-outkliee",
+   "dialect": "out klieën'n",
+   "english": "to chop kindling",
+   "dutch": "aanmaakhout kappen",
+   "respelling": "OWT KLEE-un-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "'Veur de stove' = for the stove. Listed under 'aanmaakhout kappen (voor de kachel)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop",
+    "ee-diph"
+   ],
+   "asrHints": [
+    "hout klieven"
+   ]
+  },
+  {
+   "id": "v-inplan",
+   "dialect": "iemand (iets) in plan loat'n",
+   "english": "to leave someone in the lurch",
+   "dutch": "iemand in de steek laten",
+   "respelling": "EE-mant in PLAN LOAT-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "From French 'en plan'. Listed under 'iemand (iets) in de steek laten (qua werk, klus)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa"
+   ],
+   "asrHints": [
+    "iemand in plan laten"
+   ]
+  },
+  {
+   "id": "v-overoln",
+   "dialect": "iemand overoln",
+   "english": "to win someone over",
+   "dutch": "iemand aan zijn kant krijgen",
+   "respelling": "EE-mant OH-vur-oln",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'iemand aan zijn kant krijgen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "h-drop"
+   ],
+   "asrHints": [
+    "iemand overhalen"
+   ]
+  },
+  {
+   "id": "v-oitmeedn",
+   "dialect": "iets oitmeedn",
+   "english": "to do something silly",
+   "dutch": "iets doms, verkeerd (slecht) doen",
+   "respelling": "eets OYT-mayd-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'iets doms, verkeerd (slecht) doen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "ooi"
+   ],
+   "asrHints": [
+    "iets uitmeten"
+   ]
+  },
+  {
+   "id": "v-deemissie",
+   "dialect": "zijn'n deemissie geev'n",
+   "english": "to hand in your notice",
+   "dutch": "zijn ontslag aanbieden",
+   "respelling": "ZAYN-n day-MIS-see HAYV-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "French 'démission'. Listed under 'zijn ontslag aanbieden' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "french",
+    "g-h"
+   ],
+   "asrHints": [
+    "zijn demissie geven"
+   ]
+  },
+  {
+   "id": "v-pijgns",
+   "dialect": "van pijgns weedn",
+   "english": "to know nothing about it",
+   "dutch": "van niets weten",
+   "respelling": "van PAYHNS WAYD-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'van niets weten' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aai"
+   ],
+   "asrHints": [
+    "van niets weten"
+   ]
+  },
+  {
+   "id": "v-perre",
+   "dialect": "ol te perre li(g)'n",
+   "english": "to be all over the place",
+   "dutch": "overhoop liggen",
+   "respelling": "OL tuh PER-ruh LEE-n",
+   "category": "verb phrases",
+   "pos": "phrase",
+   "notes": "Listed under 'overhoop liggen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "al te perre liggen"
+   ]
+  },
+  {
+   "id": "v-zoe",
+   "dialect": "'k zoe, ge zoet, ie / ze / 't zoe, me zoen, ge zoet, ze zoen",
+   "english": "I would, you would, he would…",
+   "dutch": "ik zou, jij zou, hij zou…",
+   "respelling": "k-ZOO, huh ZOOT, ee ZOO, muh ZOON",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Full listed table of 'zouden'. Question form: 'zoe kik?', 'zoeje gij?', 'zoetiej ij?'. Listed under 'zouden (voorwaardelijke wijs)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "ik zou",
+    "jij zou",
+    "hij zou",
+    "we zouden"
+   ]
+  },
+  {
+   "id": "v-oae",
+   "dialect": "'k oaë, g' oaët, ie oaë, s' oaë, t' aoë, m' oaën, g' oaët, z' oaën",
+   "english": "I had, you had, he had…",
+   "dutch": "ik had, jij had, hij had…",
+   "respelling": "k-OA-uh, hoa-UT, ee OA-uh",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Past tense of 'hebben', listed in full. The h is gone. Listed under 'hebben (verl.tijd)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "aa-oa",
+    "h-drop"
+   ],
+   "asrHints": [
+    "ik had",
+    "jij had",
+    "hij had",
+    "we hadden"
+   ]
+  },
+  {
+   "id": "v-tort",
+   "dialect": "terten, tort, getorten",
+   "english": "to step, stepped, stepped",
+   "dutch": "stappen, stapte, gestapt",
+   "respelling": "TER-tun, TORT, huh-TOR-tun",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Principal parts of 'tert'n' (to walk). Listed under 'stappen' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [
+    "g-h"
+   ],
+   "asrHints": [
+    "stappen",
+    "stapte",
+    "gestapt"
+   ]
+  },
+  {
+   "id": "v-dorste",
+   "dialect": "ik dorste, ik 'n dorste nie",
+   "english": "I dared, I didn't dare",
+   "dutch": "ik durfde, ik durfde niet",
+   "respelling": "ik DOR-stuh, ik un DOR-stuh NEE",
+   "category": "verbs",
+   "pos": "verb",
+   "notes": "Past tense of 'durven'. Note the West Flemish negative ''n … nie'. Listed under 'durven (verleden tijd)' in the Waregems section of mijnwoordenboek.nl.",
+   "variants": [],
+   "example": null,
+   "sources": [
+    "mwb"
+   ],
+   "confidence": "community",
+   "nativeVerified": false,
+   "audio": [],
+   "focus": [],
+   "asrHints": [
+    "ik durfde",
+    "ik durfde niet"
    ]
   }
  ]

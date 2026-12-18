@@ -55,3 +55,11 @@ What could **not** be attested and is left for the family (Family Lab / awaiting
   handdoek, zeep, wasmachine, stofzuiger; verbs kuisen/poetsen/afwassen/strijken/koken;
 - daily: opstaan, ontbijt, avondeten, tv kijken, lezen, bellen, werken.
 Skipped on purpose: joke or crude entries and items that look like sayings mis-filed as words.
+
+## Verbs – 18 Dec 2026
+
+189 more entries from the same Waregems list: 106 verbs listed as headwords, 37 high-frequency verbs whose
+infinitive appears verbatim inside a listed phrase (that phrase is stored as the entry's `example`, and the note
+says the form was taken from it), 42 verb phrases and 4 conjugation tables (zouden; past of hebben; tert'n; durven).
+Not attested in any form, so left for the family: kopen, kijken (on its own), werken, wachten, horen, lopen
+(as distinct from tert'n), denken in the 'peizn' sense is attested; moeten, willen, mogen as full paradigms.

@@ -520,6 +520,182 @@
      ]
     },
     {
+     "id": "u-verbs-core",
+     "title": "Verbs you hear all day",
+     "subtitle": "go, do, make, say, know, come…",
+     "intro": "The most common verbs are rarely listed on their own, so most forms here are taken from a real listed phrase – you'll see it as the example. Typical changes: -en shrinks to -'n (zegn, koomn), h drops (ouwn = houden, oln = halen), and g between vowels vanishes (krij'n = krijgen, zwij'n = zwijgen). All verbs here come from the Waregems section of mijnwoordenboek.nl (community-contributed, not yet confirmed by a native speaker).",
+     "nodes": [
+      {
+       "id": "u-verbs-core-1",
+       "kind": "lesson",
+       "title": "go, do, make…",
+       "entries": [
+        "v-goan",
+        "v-doen",
+        "v-moakn",
+        "v-zegn"
+       ]
+      },
+      {
+       "id": "u-verbs-core-2",
+       "kind": "lesson",
+       "title": "know, come, sit…",
+       "entries": [
+        "v-weetn",
+        "v-koomn",
+        "v-zittn",
+        "v-loatn"
+       ]
+      },
+      {
+       "id": "u-verbs-core-3",
+       "kind": "lesson",
+       "title": "can, fetch, hit…",
+       "entries": [
+        "v-kuinn",
+        "v-oln",
+        "v-sloan",
+        "v-voln"
+       ]
+      },
+      {
+       "id": "u-verbs-core-speak-3",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-goan",
+        "v-zegn",
+        "v-zittn",
+        "v-oln"
+       ]
+      },
+      {
+       "id": "u-verbs-core-4",
+       "kind": "lesson",
+       "title": "get, pull, ride…",
+       "entries": [
+        "v-krijn",
+        "v-trekkn",
+        "v-rijn",
+        "v-speeln"
+       ]
+      },
+      {
+       "id": "u-verbs-core-5",
+       "kind": "lesson",
+       "title": "throw, be quiet, eat…",
+       "entries": [
+        "v-smijtn",
+        "v-zwijn",
+        "v-eetn",
+        "v-skietn"
+       ]
+      },
+      {
+       "id": "u-verbs-core-6",
+       "kind": "lesson",
+       "title": "hold, catch, put…",
+       "entries": [
+        "v-ouwn",
+        "v-vangn",
+        "v-zettn",
+        "v-kennn"
+       ]
+      },
+      {
+       "id": "u-verbs-core-speak-6",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-krijn",
+        "v-speeln",
+        "v-eetn",
+        "v-vangn"
+       ]
+      },
+      {
+       "id": "u-verbs-core-7",
+       "kind": "lesson",
+       "title": "become, laugh, learn…",
+       "entries": [
+        "v-werrn",
+        "v-laen",
+        "v-leeern",
+        "v-zien"
+       ]
+      },
+      {
+       "id": "u-verbs-core-8",
+       "kind": "lesson",
+       "title": "help, get up, wear…",
+       "entries": [
+        "v-helpn",
+        "v-ipeffn",
+        "v-droan",
+        "v-toedoen",
+        "v-weunn"
+       ]
+      },
+      {
+       "id": "u-verbs-core-9",
+       "kind": "lesson",
+       "title": "help, get up, wear…",
+       "entries": [
+        "v-helpn",
+        "v-ipeffn",
+        "v-droan",
+        "v-toedoen",
+        "v-weunn"
+       ]
+      },
+      {
+       "id": "u-verbs-core-speak-9",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-werrn",
+        "v-zien",
+        "v-droan",
+        "v-helpn",
+        "v-toedoen"
+       ]
+      },
+      {
+       "id": "u-verbs-core-conj",
+       "kind": "lesson",
+       "title": "Would, had, walked, dared",
+       "entries": [
+        "v-zoe",
+        "v-oae",
+        "v-tort",
+        "v-dorste"
+       ],
+       "grammar": "Four tables straight from the source: 'zouden' ('k zoe, ge zoet, ie zoe…), the past of 'hebben' ('k oaë, g' oaët…), 'tert'n' (terten, tort, getorten) and 'durven' (ik dorste, ik 'n dorste nie). Notice how 'hebben' loses its h in every person."
+      },
+      {
+       "id": "u-verbs-core-checkpoint",
+       "kind": "checkpoint",
+       "title": "Checkpoint: Verbs you hear all day",
+       "entries": [
+        "v-goan",
+        "v-moakn",
+        "v-weetn",
+        "v-zittn",
+        "v-kuinn",
+        "v-sloan",
+        "v-krijn",
+        "v-rijn",
+        "v-smijtn",
+        "v-eetn",
+        "v-ouwn",
+        "v-zettn",
+        "v-werrn",
+        "v-leeern"
+       ]
+      }
+     ]
+    },
+    {
      "id": "u-food",
      "title": "Food & drinks",
      "subtitle": "Bread, beans & a pintse",
@@ -1201,6 +1377,396 @@
      ]
     },
     {
+     "id": "u-verbs-more-1",
+     "title": "More verbs (1)",
+     "subtitle": "Everyday actions A–M",
+     "intro": "Lots of these come from French: rappeleern (se rappeler), riffezeern (refuser), ambeteern (embêter), frenn'n (freiner). All verbs here come from the Waregems section of mijnwoordenboek.nl (community-contributed, not yet confirmed by a native speaker).",
+     "nodes": [
+      {
+       "id": "u-verbs-more-1-1",
+       "kind": "lesson",
+       "title": "touch, foist on someone, talk someone out of…",
+       "entries": [
+        "v-genaokn",
+        "v-ipsulfren",
+        "v-ofklapn",
+        "v-beguinn",
+        "v-beloan"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-2",
+       "kind": "lesson",
+       "title": "tell off, pray, gather up…",
+       "entries": [
+        "v-vermoann",
+        "v-leezn",
+        "v-ruperop",
+        "v-bassen",
+        "v-bloejn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-3",
+       "kind": "lesson",
+       "title": "blush, burp, be sick…",
+       "entries": [
+        "v-bleuzn",
+        "v-puffn",
+        "v-overgeevn",
+        "v-dempn",
+        "v-skeesziitn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-speak-3",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-genaokn",
+        "v-beguinn",
+        "v-leezn",
+        "v-bloejn",
+        "v-overgeevn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-4",
+       "kind": "lesson",
+       "title": "dribble, drip, dare…",
+       "entries": [
+        "v-triebleern",
+        "v-leekn",
+        "v-angoan",
+        "v-dojn",
+        "v-veezlen"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-5",
+       "kind": "lesson",
+       "title": "whistle, slide, do tricks…",
+       "entries": [
+        "v-skoiflen",
+        "v-slieern",
+        "v-zjongleern",
+        "v-girneen",
+        "v-groejn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-6",
+       "kind": "lesson",
+       "title": "start again, remember, limp…",
+       "entries": [
+        "v-irbeguinn",
+        "v-rappeleern",
+        "v-spakkn",
+        "v-attakeern",
+        "v-arranzjeern"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-speak-6",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-triebleern",
+        "v-dojn",
+        "v-slieern",
+        "v-groejn",
+        "v-spakkn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-7",
+       "kind": "lesson",
+       "title": "nick, itch, bicker…",
+       "entries": [
+        "v-skeeefsloan",
+        "v-jokn",
+        "v-rotekootn",
+        "v-dieeflen",
+        "v-errebekkn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-8",
+       "kind": "lesson",
+       "title": "moan with pain, clamber, climb…",
+       "entries": [
+        "v-kriepn",
+        "v-kloavren",
+        "v-klemmn",
+        "v-booisn",
+        "v-bricoleern"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-9",
+       "kind": "lesson",
+       "title": "make a mess, tie knots, gag…",
+       "entries": [
+        "v-brieln",
+        "v-knobblen",
+        "v-weurgen",
+        "v-skartn",
+        "v-krokn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-speak-9",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-skeeefsloan",
+        "v-dieeflen",
+        "v-kloavren",
+        "v-bricoleern",
+        "v-weurgen"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-10",
+       "kind": "lesson",
+       "title": "cough, kiss, make a racket…",
+       "entries": [
+        "v-knuffen",
+        "v-pieperen",
+        "v-kotouwen",
+        "v-ofstrijen",
+        "v-tiern"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-11",
+       "kind": "lesson",
+       "title": "miss, grumble, spill…",
+       "entries": [
+        "v-rateern",
+        "v-ronsn",
+        "v-mooesn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-1-checkpoint",
+       "kind": "checkpoint",
+       "title": "Checkpoint: More verbs (1)",
+       "entries": [
+        "v-genaokn",
+        "v-beguinn",
+        "v-leezn",
+        "v-bloejn",
+        "v-overgeevn",
+        "v-triebleern",
+        "v-dojn",
+        "v-slieern",
+        "v-groejn",
+        "v-spakkn",
+        "v-skeeefsloan",
+        "v-dieeflen",
+        "v-kloavren",
+        "v-bricoleern"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u-verbs-more-2",
+     "title": "More verbs (2)",
+     "subtitle": "Everyday actions M–Z",
+     "intro": "All verbs here come from the Waregems section of mijnwoordenboek.nl (community-contributed, not yet confirmed by a native speaker).",
+     "nodes": [
+      {
+       "id": "u-verbs-more-2-1",
+       "kind": "lesson",
+       "title": "drizzle, imitate, repeat after someone…",
+       "entries": [
+        "v-smuikn",
+        "v-achterdoen",
+        "v-achterteinslen",
+        "v-kruijn",
+        "v-gardevoe"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-2",
+       "kind": "lesson",
+       "title": "show off, doll up, tease…",
+       "entries": [
+        "v-stoefen",
+        "v-peintn",
+        "v-kulln",
+        "v-smijeren",
+        "v-ploein"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-3",
+       "kind": "lesson",
+       "title": "guess, reason, arrange…",
+       "entries": [
+        "v-groan",
+        "v-rezonneern",
+        "v-rigleern",
+        "v-frennn",
+        "v-rouwpn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-speak-3",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-smuikn",
+        "v-kruijn",
+        "v-peintn",
+        "v-ploein",
+        "v-rigleern"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-4",
+       "kind": "lesson",
+       "title": "smoke, get together, skate…",
+       "entries": [
+        "v-smooern",
+        "v-tegoarekoomn",
+        "v-skoaverdijnn",
+        "v-skeln",
+        "v-riedsn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-5",
+       "kind": "lesson",
+       "title": "scream, roll a cigarette, prune…",
+       "entries": [
+        "v-skrooilen",
+        "v-ientjerolln",
+        "v-snoejn",
+        "v-verlezen",
+        "v-spoarn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-6",
+       "kind": "lesson",
+       "title": "splash, dig, spit…",
+       "entries": [
+        "v-spijtn",
+        "v-delvn",
+        "v-spieekn",
+        "v-ambeteern",
+        "v-tsjaffelen"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-speak-6",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-smooern",
+        "v-skeln",
+        "v-ientjerolln",
+        "v-spoarn",
+        "v-spieekn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-7",
+       "kind": "lesson",
+       "title": "scatter, mutter in protest, add…",
+       "entries": [
+        "v-stroein",
+        "v-roespeteren",
+        "v-drbijdoen",
+        "v-drentlen",
+        "v-trutselen"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-8",
+       "kind": "lesson",
+       "title": "hesitate, laugh at, grab hold…",
+       "entries": [
+        "v-dubbn",
+        "v-gredn",
+        "v-vastestekken",
+        "v-irdn",
+        "v-versmooern"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-9",
+       "kind": "lesson",
+       "title": "wreck, move, hide…",
+       "entries": [
+        "v-verdestreweern",
+        "v-verzetn",
+        "v-wigsteekn",
+        "v-vurwen",
+        "v-buzzegeevn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-speak-9",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-stroein",
+        "v-drentlen",
+        "v-gredn",
+        "v-versmooern",
+        "v-wigsteekn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-10",
+       "kind": "lesson",
+       "title": "wobble, whine, refuse…",
+       "entries": [
+        "v-lutsen",
+        "v-truintn",
+        "v-riffezeern",
+        "v-bletn",
+        "v-weinsn"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-11",
+       "kind": "lesson",
+       "title": "fiddle, talk big, toil…",
+       "entries": [
+        "v-klawieren",
+        "v-golfren",
+        "v-tsjooln"
+       ]
+      },
+      {
+       "id": "u-verbs-more-2-checkpoint",
+       "kind": "checkpoint",
+       "title": "Checkpoint: More verbs (2)",
+       "entries": [
+        "v-smuikn",
+        "v-kruijn",
+        "v-peintn",
+        "v-ploein",
+        "v-rigleern",
+        "v-smooern",
+        "v-skeln",
+        "v-ientjerolln",
+        "v-spoarn",
+        "v-spieekn",
+        "v-stroein",
+        "v-drentlen",
+        "v-gredn",
+        "v-versmooern"
+       ]
+      }
+     ]
+    },
+    {
      "id": "u-conv1",
      "title": "First conversations",
      "subtitle": "Put it together",
@@ -1311,6 +1877,159 @@
        "kind": "awaiting",
        "title": "Invitations & visits",
        "need": "'Kom binnen', 'tot de volgende keer' and how they'd say goodbye at the door. (The app now has 'stoeld oy', 'speeld uit' and 'wa goa j' anvèrd'n?' from the dictionary – please confirm.)"
+      }
+     ]
+    },
+    {
+     "id": "u-verb-phrases",
+     "title": "Verb phrases",
+     "subtitle": "Going out, playing cards, getting angry",
+     "intro": "All verbs here come from the Waregems section of mijnwoordenboek.nl (community-contributed, not yet confirmed by a native speaker).",
+     "nodes": [
+      {
+       "id": "u-verb-phrases-1",
+       "kind": "lesson",
+       "title": "light a candle, have a wee, go for a spin…",
+       "entries": [
+        "v-kees",
+        "v-pieske",
+        "v-toerke",
+        "v-sigrette",
+        "v-kouwe"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-2",
+       "kind": "lesson",
+       "title": "walk briskly, examine closely, remember something…",
+       "entries": [
+        "v-deuretertn",
+        "v-vieznteern",
+        "v-ontouwn",
+        "v-inlichtingn",
+        "v-kloogun"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-3",
+       "kind": "lesson",
+       "title": "play a game of cards, go to the café, go out on the town…",
+       "entries": [
+        "v-koartn",
+        "v-sortietsje",
+        "v-ipskok",
+        "v-vejoizje",
+        "v-skippe"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-speak-3",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-kees",
+        "v-sigrette",
+        "v-vieznteern",
+        "v-kloogun",
+        "v-ipskok"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-4",
+       "kind": "lesson",
+       "title": "do an internship, make a loss, fly off the handle…",
+       "entries": [
+        "v-stoizje",
+        "v-toesteken",
+        "v-ipvliegn",
+        "v-wigspoottren",
+        "v-vertern"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-5",
+       "kind": "lesson",
+       "title": "take a bend, fall flat on your back, do it on purpose…",
+       "entries": [
+        "v-zwoai",
+        "v-omverrevoln",
+        "v-omme",
+        "v-prietproat",
+        "v-zetuirechte"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-6",
+       "kind": "lesson",
+       "title": "call trumps, put someone up for the night, get up to mischief…",
+       "entries": [
+        "v-trouwf",
+        "v-slopeie",
+        "v-toern",
+        "v-meulns",
+        "v-stoutspreekn"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-speak-6",
+       "kind": "speaking",
+       "title": "Say them out loud",
+       "entries": [
+        "v-stoizje",
+        "v-wigspoottren",
+        "v-omverrevoln",
+        "v-zetuirechte",
+        "v-toern"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-7",
+       "kind": "lesson",
+       "title": "chop kindling, leave someone in the lurch, win someone over…",
+       "entries": [
+        "v-outkliee",
+        "v-inplan",
+        "v-overoln",
+        "v-oitmeedn",
+        "v-deemissie",
+        "v-pijgns",
+        "v-perre"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-8",
+       "kind": "lesson",
+       "title": "chop kindling, leave someone in the lurch, win someone over…",
+       "entries": [
+        "v-outkliee",
+        "v-inplan",
+        "v-overoln",
+        "v-oitmeedn",
+        "v-deemissie",
+        "v-pijgns",
+        "v-perre"
+       ]
+      },
+      {
+       "id": "u-verb-phrases-checkpoint",
+       "kind": "checkpoint",
+       "title": "Checkpoint: Verb phrases",
+       "entries": [
+        "v-kees",
+        "v-sigrette",
+        "v-vieznteern",
+        "v-kloogun",
+        "v-ipskok",
+        "v-stoizje",
+        "v-wigspoottren",
+        "v-omverrevoln",
+        "v-zetuirechte",
+        "v-toern",
+        "v-konkelfoezn",
+        "v-woordse",
+        "v-inplan",
+        "v-deemissie"
+       ]
       }
      ]
     }
